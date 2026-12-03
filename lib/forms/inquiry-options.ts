@@ -22,12 +22,10 @@ export const COMPANY_TYPES = [
 ] as const;
 
 export const INTERESTS = [
-  'Team training',
-  'Cohort class seat',
-  '1:1 working session',
   'Project setup',
+  'Training',
+  '1:1 working session',
   'Custom skills',
-  'Ongoing support',
   'AgentCM commercial license',
   'Not sure yet',
 ] as const;

@@ -51,7 +51,7 @@ describe('/api/inquiry', () => {
     expect(res.status).toBe(200);
     expect(send).toHaveBeenCalledTimes(2);
     const [lead, reply] = send.mock.calls.map((c) => c[0]);
-    expect(lead).toMatchObject({ to: 'owner@site.example', replyTo: 'pat@example.com', subject: '[Inquiry] Team training | Example Builders | github' });
+    expect(lead).toMatchObject({ to: 'owner@site.example', replyTo: 'pat@example.com', subject: '[Inquiry] Project setup | Example Builders | github' });
     expect(lead.text).toBeTruthy();
     expect(reply).toMatchObject({ to: 'pat@example.com', replyTo: 'owner@site.example', from: 'hello@site.example' });
     expect(createContact).toHaveBeenCalledWith(expect.objectContaining({ email: 'pat@example.com', segments: [{ id: 'seg_leads' }] }));

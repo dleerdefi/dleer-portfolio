@@ -286,3 +286,5 @@ RESEND_SEGMENT_UPDATES=<segment id>
 | 8 | Keep "I reply within one business day" |
 | 9 | No tutorial videos yet: the Tutorials section stays hidden, and the hero's second button points at the Writing section while it has posts (hidden when neither shows) |
 | 1, 2 | The booking link and the Resend segment IDs are Railway variables David sets; the code reads them by name |
+| Order | Project setup leads: the offer cards run setup, training, custom skills. The inquiry's interests are Project setup, Training, 1:1 working session, Custom skills, AgentCM commercial license, Not sure yet |
+| Phone | No phone number on the site or in the form |
