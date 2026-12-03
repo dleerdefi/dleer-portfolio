@@ -2,6 +2,7 @@ import 'server-only';
 import { allBlogs, allProjects } from 'content-collections';
 import type { PostSummary, ProjectSummary } from './content-types';
 import { effectiveStatus } from './projects';
+import { linkAvailable } from './site-paths';
 
 /**
  * Every project, in content-collections order, without its MDX or HTML. Metrics are as written:
@@ -27,7 +28,7 @@ export function projectSummaries(today?: string): ProjectSummary[] {
     ...(p.coverText ? { coverText: p.coverText } : {}),
     ...(p.audience ? { audience: p.audience } : {}),
     metrics: p.metrics,
-    links: p.links,
+    links: p.links.filter((l) => linkAvailable(l.url)),
   }));
 }
 

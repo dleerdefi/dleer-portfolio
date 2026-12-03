@@ -1,0 +1,62 @@
+---
+title: "This Site, Open Source"
+slug: "dleer-portfolio"
+summary: "The source of dleer.ai: a Next.js portfolio laid out like a tiled Linux desktop, with a live homelab, built with Claude Code and made to be forked."
+date: "2025-09-25"
+updated: "2026-12-03"
+tags: ["nextjs", "claude-code", "open-source", "portfolio"]
+tech: ["Next.js", "TypeScript", "Tailwind CSS", "MDX", "Claude Code"]
+status: "production"
+github: "https://github.com/dleerdefi/dleer-portfolio"
+featured_rank: 3
+audience: "developers who want a portfolio they can fork"
+metrics:
+  - { label: "stars", value: "github" }
+  - { label: "forks", value: "github" }
+links:
+  - { label: "GitHub", url: "https://github.com/dleerdefi/dleer-portfolio" }
+  - { label: "Quick start", url: "https://github.com/dleerdefi/dleer-portfolio#-quick-start" }
+  - { label: "Live telemetry", url: "/lab" }
+---
+
+## What it is
+
+The site you are on. A Next.js portfolio that looks like a tiled Hyprland desktop: neofetch, a
+contents tree, a stage for the page you open and a polybar with workspaces, themes and a clock. On
+a phone it becomes one scrolling column.
+
+<Terminal cmd="tree dleer-portfolio">{`
+|dleer-portfolio/
+|├── CLAUDE.md        how Claude Code works in this repo
+|├── content/         projects, posts and page copy, in MDX
+|├── app/             routes and 17 CSS modules
+|├── components/      tiles, projects, the lab, services
+|├── lib/             schemas, loaders and feature flags
+|├── docs/            the spec and the audit scripts
+|└── .env.example     every personal setting
+`}</Terminal>
+
+## Made to be forked
+
+Nothing personal is in the code. Your name, bio, links and SEO text are environment variables;
+your projects and posts are MDX files checked by a schema. The parts that are mine, the live
+homelab and the services page, sit behind flags that are off by default, so a fork starts as a
+clean portfolio. The lab ships with demo data to try it without a homelab.
+
+## How it's built
+
+- **One page, two layouts.** The home page is rendered once on the server, and CSS lays it out as
+  tiles from 1024 px and one column below.
+- **Measured, not guessed.** Every text color is checked at 4.5:1 over every wallpaper from
+  rendered pixels, and each change is held to a Lighthouse budget on a phone.
+- **Small.** Self-hosted font subsets, pre-blurred wallpapers, no animation library.
+- **`~/lab`.** Power, load and GPUs from my homelab, and a honeypot's attacks on a 3D globe, read
+  from documents the homelab pushes.
+
+## Built with Claude Code
+
+Most of the code was written with Claude Code. The repo's `CLAUDE.md` tells it how the project
+fits together and what never to do, and a written spec splits the work into phases of one pull
+request each, with before and after screenshots and Lighthouse runs. It's the same setup I bring
+to construction teams: the instructions and the structure that let Claude Code work on real
+projects.

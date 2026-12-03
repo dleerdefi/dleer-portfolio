@@ -6,6 +6,12 @@ function social(platform: string, url?: string, username?: string, followers?: s
   return { platform, url, username: username || url.replace(/\/+$/, '').split('/').pop() || url, followers: followers || undefined };
 }
 
+/** A comma-separated list (NEXT_PUBLIC_SEO_KEYWORDS) as keywords, or undefined when it has none */
+export function keywordList(value?: string): string[] | undefined {
+  const words = (value ?? '').split(',').map((w) => w.trim()).filter(Boolean);
+  return words.length > 0 ? words : undefined;
+}
+
 // Main portfolio configuration
 // Replace values with your own information
 export const portfolioConfig: PortfolioConfig = {
@@ -82,7 +88,8 @@ export const portfolioConfig: PortfolioConfig = {
     title: process.env.NEXT_PUBLIC_SEO_TITLE || "Portfolio | Terminal Style",
     description: process.env.NEXT_PUBLIC_SEO_DESCRIPTION ||
       "A modern, terminal-inspired portfolio showcasing projects and expertise in web development and software engineering.",
-    keywords: ["Web Development", "Software Engineering", "React", "TypeScript", "Node.js", "Full Stack", "Portfolio"],
+    // NEXT_PUBLIC_SEO_KEYWORDS: comma-separated, replacing this list
+    keywords: keywordList(process.env.NEXT_PUBLIC_SEO_KEYWORDS) ?? ["Web Development", "Software Engineering", "React", "TypeScript", "Node.js", "Full Stack", "Portfolio"],
     author: process.env.NEXT_PUBLIC_NAME || "Your Name",
     twitterHandle: process.env.NEXT_PUBLIC_TWITTER_USERNAME || "@username"
   },
