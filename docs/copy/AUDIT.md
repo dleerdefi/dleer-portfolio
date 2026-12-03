@@ -34,10 +34,26 @@ David reads the top ten and approves or rejects each fact proposed for dropping.
     tools that read drawings, specs and submittals. See the projects, or work with me."
 - **Every fact proposed for dropping** in the table below is approved for dropping (2026-12-03).
   The rewrite PR that removes a fact marks it `dropped (approved 2026-12-03)` in `facts.tsv`.
-- **The project numbers.**
-  - Today's numbers stand.
-  - Where David gave no year, the sentence goes without one.
-  - The homelab drops its R730 inference clause unless David names the projects that use it.
+- **The project numbers** (David's answers, 2026-12-03; group 3 writes them in). Today's numbers
+  stand, and where David gave no year, the sentence goes without one.
+  - agent-state-machine: no numbers. The tools and the examples are named without a count, and
+    the state-transition timing goes.
+  - consumer-score-engine: in 2025.
+  - homelab: "about 1.5 KB" (measured). CI runs on the R720xd. No project runs local models on the
+    R730, so that clause goes.
+  - llm-security-auditor: no numbers, and as few words as will do. The attack counts, success
+    rates, timings and setup times go.
+  - peak-ai-agent-stack: 18,000+ messages, in 2025.
+  - play-to-airdrop: over 36,000 people took part, in 2025. The page's "50K+" is wrong.
+  - rin-streams: no batch length was given, so "30-second" goes. Whether it is still in
+    development is still open.
+  - rinai-multimodal-vtuber: "24/7" goes. In 2025 it streamed unattended for 3+ hours at a time.
+  - token-economy-simulator: "$300M+ in token economies" is right. No years and no accuracy rate.
+    The "10+ foundations" count was not confirmed, so it goes.
+  - kinsu-savings: Kinsu is no longer live, so the kinsu.fi links come off and the page speaks in
+    the past tense.
+  - peak-ai-agent-stack and rinai-multimodal-vtuber: the live GitHub stars metric replaces the
+    typed-in star counts.
 - **The LICENSE file.** Yes: MIT for the code, plus a line that the posts, project write-ups,
   photos and audio are David's and forks replace them. It gets its own PR (licensing words: David
   reviews them there).
@@ -284,6 +300,8 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
 - The Open Graph card cuts the template's default description at 110 characters
   (template-defaults-011).
 - The repo has no LICENSE file.
+- A project that has ended shows a "production" chip: Kinsu, which is no longer live, and the
+  ConsumerFi-era projects. The schema has no status for it (`lib/content-schema.ts`).
 - On a phone the home page's first screen shows no next step. At 390 x 844 the section rail
   (770 to 816 px) covered the "Work with me" button (748 to 795 px) with the old bio. The approved
   bio is 16 words longer and puts the button at 823 px, just below the screen. No bio short enough
