@@ -154,6 +154,13 @@ Run these five checks on every PR in phase 4. A change that fails any of them do
 
 When all six groups are merged, write `docs/copy/REPORT.md`: for each surface, words and reading grade before and after, the facts dropped with approval, and open questions. Then switch the lint from reporting to failing the build, so new copy has to meet the same rules.
 
+**Cleanup for template users** (the last PR, after David reads the report). This repo is a public template, so David-specific working files go once the review is done:
+
+- Remove `docs/COPY_REVIEW.md` and `docs/copy/` (inventory, facts, baseline, report); the report's numbers go in that PR's body.
+- Make `docs/VOICE.md` generic (the rules, without David's message, readers or product names), or remove it.
+- Decide with David whether `scripts/copy/` stays as a tool for template users. If it stays, move its site-specific lists (the plain-language pages, the construction projects and readers in `surfaces.mjs`) into one small config, keep its tests free of David's facts, and keep `npm test` from failing on a fork's own copy: strict only when that config says so. If it goes, drop it from `npm test` and `package.json`.
+- Update the CLAUDE.md "Copy" section to match.
+
 ## Boundaries
 
 - **No invented facts.** No new numbers, clients, results, quotes or testimonials. If a sentence needs a fact you don't have, ask.
