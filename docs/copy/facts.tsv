@@ -6,7 +6,7 @@ F0004	/	name	Chief Product Officer	1	railway:NEXT_PUBLIC_BIO_SUMMARY	lopment as 
 F0005	/	name	Seattle, WA	1	railway:NEXT_PUBLIC_LOCATION	Seattle, WA	
 F0006	/	name	David	1	railway:NEXT_PUBLIC_PROFILE_ALT	David in Tokyo	
 F0007	/	name	Tokyo	1	railway:NEXT_PUBLIC_PROFILE_ALT	David in Tokyo	
-F0008	/	name	Founder & Engineer	1	railway:NEXT_PUBLIC_TITLE	Founder & Engineer	
+F0008	/	name	Founder & Engineer	1	railway:NEXT_PUBLIC_TITLE	Founder & Engineer	dropped (approved 2026-12-03): replaced by 'Founder & Software Engineer'
 F0009	app/lab/opengraph-image.tsx	name	PowerEdge	1	app/lab/opengraph-image.tsx:15	r, load and temperatures from the three PowerEdge servers in my homelab.	
 F0010	app/lab/threats/opengraph-image.tsx	name	IP	1	app/lab/threats/opengraph-image.tsx:15	a globe: every arc is a real attack. No IP addresses are shown.	
 F0011	/construction	number	20	3	components/services/InquiryForm.tsx:107	Book a 20-minute call	

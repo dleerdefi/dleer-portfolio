@@ -3,47 +3,45 @@ home-001	app/page.tsx:43	home	buyer	label	1	Profile
 home-002	app/page.tsx:46	home	buyer	label	1	Contents
 home-003	app/page.tsx:54	home	buyer	label	1	Featured
 home-004	app/page.tsx:61	home	buyer	label	1	Lab
-home-005	components/home/HeroPhoto.tsx:30	home	buyer	tooltip	4	Toggle RF-DETR object detection
+home-005	components/home/HeroPhoto.tsx:30	home	buyer	tooltip	7	Show what the RF-DETR object detector finds
 home-006	components/home/HeroPhoto.tsx:56	home	buyer	text	1	RF-DETR
 home-007	components/home/HomeView.tsx:21	home	buyer	heading	2	Hi, I'm {…}
 home-008	components/home/HomeView.tsx:26	home	buyer	label	3	Work with me
 home-009	components/home/HomeView.tsx:34	home	buyer	heading	2	Featured projects
-home-010	components/home/HomeView.tsx:42	home	buyer	aria	1	More
+home-010	components/home/HomeView.tsx:42	home	buyer	aria	2	More pages
 home-011	components/home/HomeView.tsx:43	home	buyer	label	2	all projects →
 home-012	components/home/HomeView.tsx:44	home	buyer	label	1	writing →
 home-013	components/home/Neofetch.tsx:33	home	buyer	text	1	portfolio
 home-014	components/home/ProjectsView.tsx:14	home	buyer	heading	1	Projects
-home-015	components/home/ProjectsView.tsx:15	home	buyer	label	2	full page →
+home-015	components/home/ProjectsView.tsx:15	home	buyer	label	2	all projects →
 home-016	components/home/sections/PhoneSections.tsx:15	home	buyer	heading	1	Writing
 home-017	components/home/sections/PhoneSections.tsx:29	home	buyer	label	2	all {…} posts →
 home-018	components/home/sections/PhoneSections.tsx:29	home	buyer	label	2	all writing →
 home-019	railway:NEXT_PUBLIC_BIO_INTRO	home	buyer	paragraph	6	I integrate AI with construction management.
-home-020	railway:NEXT_PUBLIC_BIO_SUMMARY	home	buyer	paragraph	42	I started my career in construction management as a project engineer where I managed $63M of scope on a hospital campus. Later, I moved into software development as a founder and CEO, and later Chief Product Officer at a consumer AI startup.
+home-020	railway:NEXT_PUBLIC_BIO_SUMMARY	home	buyer	paragraph	58	I started my career as a construction project engineer, managing $63M of scope on a hospital campus. I then moved into software as a founder and CEO, and later became Chief Product Officer at a consumer AI startup. Now I build open-source AI tools that read drawing sets and specs, and help construction teams put them to work.
 home-021	railway:NEXT_PUBLIC_GREETING	home	buyer	heading	4	Hi, I'm David Leer
 home-022	railway:NEXT_PUBLIC_LOCATION	home	buyer	text	2	Seattle, WA
 home-023	railway:NEXT_PUBLIC_PROFILE_ALT	home	buyer	alt	3	David in Tokyo
-home-024	railway:NEXT_PUBLIC_TITLE	home	buyer	text	2	Founder & Engineer
-metadata-001	app/blog/[slug]/page.tsx:49	metadata	buyer	page-title	4	Blog Post Not Found
-metadata-002	app/blog/[slug]/page.tsx:50	metadata	buyer	description	8	The requested blog post could not be found.
-metadata-003	app/blog/page.tsx:12	metadata	buyer	page-title	1	Writing
-metadata-004	app/blog/page.tsx:13	metadata	buyer	description	7	Posts on AI, agents and building software.
-metadata-005	app/feed.json/route.ts:16	metadata	buyer	page-title	2	Portfolio Blog
-metadata-006	app/feed.json/route.ts:19	metadata	buyer	description	11	Technical articles and insights on software engineering, AI, and web development
-metadata-007	app/lab/opengraph-image.tsx:14	metadata	buyer	heading	2	Lab: telemetry
-metadata-008	app/lab/opengraph-image.tsx:15	metadata	buyer	text	13	Live power, load and temperatures from the three PowerEdge servers in my homelab.
-metadata-009	app/lab/threats/opengraph-image.tsx:14	metadata	buyer	heading	3	Lab: threat map
-metadata-010	app/lab/threats/opengraph-image.tsx:15	metadata	buyer	text	19	A honeypot I run, live on a globe: every arc is a real attack. No IP addresses are shown.
-metadata-011	app/not-found.tsx:6	metadata	buyer	page-title	2	Not found
-metadata-012	app/projects/[slug]/page.tsx:37	metadata	buyer	page-title	3	Project Not Found
-metadata-013	app/projects/[slug]/page.tsx:38	metadata	buyer	description	7	The requested project could not be found.
-metadata-014	app/projects/page.tsx:11	metadata	buyer	page-title	1	Projects
-metadata-015	app/projects/page.tsx:12	metadata	buyer	description	8	What I build, and who it is for.
-metadata-016	app/rss.xml/route.ts:13	metadata	buyer	page-title	2	Portfolio Blog
-metadata-017	app/rss.xml/route.ts:13	metadata	buyer	description	11	Technical articles and insights on software engineering, AI, and web development
-metadata-018	lib/og/card.tsx:84	metadata	buyer	text	1	portfolio
-metadata-019	lib/og/card.tsx:119	metadata	buyer	text	1	portfolio
-metadata-020	railway:NEXT_PUBLIC_SEO_DESCRIPTION	metadata	buyer	description	20	Former construction project engineer building open-source AI tools for construction management. Training, project setup and custom skills for construction teams.
-metadata-021	railway:NEXT_PUBLIC_SEO_TITLE	metadata	buyer	page-title	3	David Leer | Portfolio
+home-024	railway:NEXT_PUBLIC_TITLE	home	buyer	text	3	Founder & Software Engineer
+metadata-001	app/blog/[slug]/page.tsx:48	metadata	buyer	page-title	3	Post not found
+metadata-002	app/blog/page.tsx:12	metadata	buyer	page-title	1	Writing
+metadata-003	app/blog/page.tsx:13	metadata	buyer	description	7	Posts on AI, agents and building software.
+metadata-004	app/feed.json/route.ts:17	metadata	buyer	page-title	1	{…} | Writing
+metadata-005	app/feed.json/route.ts:20	metadata	buyer	description	7	Posts on AI, agents and building software.
+metadata-006	app/lab/opengraph-image.tsx:14	metadata	buyer	heading	2	Lab: telemetry
+metadata-007	app/lab/opengraph-image.tsx:15	metadata	buyer	text	13	Live power, load and temperatures from the three PowerEdge servers in my homelab.
+metadata-008	app/lab/threats/opengraph-image.tsx:14	metadata	buyer	heading	3	Lab: threat map
+metadata-009	app/lab/threats/opengraph-image.tsx:15	metadata	buyer	text	19	A honeypot I run, live on a globe: every arc is a real attack. No IP addresses are shown.
+metadata-010	app/not-found.tsx:6	metadata	buyer	page-title	2	Not found
+metadata-011	app/projects/[slug]/page.tsx:36	metadata	buyer	page-title	3	Project not found
+metadata-012	app/projects/page.tsx:11	metadata	buyer	page-title	1	Projects
+metadata-013	app/projects/page.tsx:12	metadata	buyer	description	8	What I build, and who it is for.
+metadata-014	app/rss.xml/route.ts:14	metadata	buyer	page-title	1	{…} | Writing
+metadata-015	app/rss.xml/route.ts:14	metadata	buyer	description	7	Posts on AI, agents and building software.
+metadata-016	lib/og/card.tsx:84	metadata	buyer	text	1	portfolio
+metadata-017	lib/og/card.tsx:119	metadata	buyer	text	1	portfolio
+metadata-018	railway:NEXT_PUBLIC_SEO_DESCRIPTION	metadata	buyer	description	22	Former construction project engineer, now building open-source AI tools that read drawings, specs and submittals. See the projects, or work with me.
+metadata-019	railway:NEXT_PUBLIC_SEO_TITLE	metadata	buyer	page-title	6	David Leer | AI for construction management
 services-001	components/services/InquiryForm.tsx:45	services	buyer	text	6	Message must be at least {…} characters
 services-002	components/services/InquiryForm.tsx:46	services	buyer	text	5	Message must not exceed {…} characters
 services-003	components/services/InquiryForm.tsx:104	services	buyer	text	7	Thanks, I'll reply within one business day.
@@ -412,10 +410,10 @@ microcopy-020	app/api/inquiry/route.ts:32	microcopy	all	message	7	Submission too
 microcopy-021	app/api/inquiry/route.ts:42	microcopy	all	message	8	Email is not configured. Please try again later.
 microcopy-022	app/api/inquiry/route.ts:52	microcopy	all	message	7	Failed to send. Please try again later.
 microcopy-023	app/api/inquiry/route.ts:56	microcopy	all	message	7	Failed to send. Please try again later.
-microcopy-024	app/blog/[slug]/page.tsx:113	microcopy	all	label	1	← Back
-microcopy-025	app/blog/[slug]/page.tsx:141	microcopy	all	tooltip	2	Listen to "{…}"
-microcopy-026	app/blog/[slug]/page.tsx:170	microcopy	all	text	1	Updated {…}
-microcopy-027	app/blog/[slug]/page.tsx:228	microcopy	all	label	3	← Back to Blog
+microcopy-024	app/blog/[slug]/page.tsx:110	microcopy	all	label	1	← Back
+microcopy-025	app/blog/[slug]/page.tsx:138	microcopy	all	tooltip	2	Listen to "{…}"
+microcopy-026	app/blog/[slug]/page.tsx:167	microcopy	all	text	1	Updated {…}
+microcopy-027	app/blog/[slug]/page.tsx:225	microcopy	all	label	3	← Back to Blog
 microcopy-028	app/blog/page.tsx:28	microcopy	all	text	11	An archive of earlier writing. The current work is in projects.
 microcopy-029	app/blog/page.tsx:38	microcopy	all	heading	1	Writing
 microcopy-030	app/blog/page.tsx:39	microcopy	all	text	7	Posts on AI, agents and building software.
@@ -428,11 +426,11 @@ microcopy-036	app/not-found.tsx:22	microcopy	all	text	6	The page moved, or never
 microcopy-037	app/not-found.tsx:25	microcopy	all	aria	4	Close and return home
 microcopy-038	app/not-found.tsx:32	microcopy	all	label	1	~ home
 microcopy-039	app/not-found.tsx:35	microcopy	all	label	1	projects
-microcopy-040	app/projects/[slug]/page.tsx:92	microcopy	all	label	2	← all projects
-microcopy-041	app/projects/[slug]/page.tsx:104	microcopy	all	text	1	For {…}
-microcopy-042	app/projects/[slug]/page.tsx:109	microcopy	all	aria	1	Stack
-microcopy-043	app/projects/[slug]/page.tsx:133	microcopy	all	label	2	← all projects
-microcopy-044	app/projects/[slug]/page.tsx:136	microcopy	all	text	2	next project
+microcopy-040	app/projects/[slug]/page.tsx:89	microcopy	all	label	2	← all projects
+microcopy-041	app/projects/[slug]/page.tsx:101	microcopy	all	text	1	For {…}
+microcopy-042	app/projects/[slug]/page.tsx:106	microcopy	all	aria	1	Stack
+microcopy-043	app/projects/[slug]/page.tsx:130	microcopy	all	label	2	← all projects
+microcopy-044	app/projects/[slug]/page.tsx:133	microcopy	all	text	2	next project
 microcopy-045	app/projects/page.tsx:32	microcopy	all	heading	1	Projects
 microcopy-046	app/projects/page.tsx:33	microcopy	all	text	8	What I build, and who it is for.
 microcopy-047	app/projects/page.tsx:36	microcopy	all	text	6	j/k move · Enter open · Esc back

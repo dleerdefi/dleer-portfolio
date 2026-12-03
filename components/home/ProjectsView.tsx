@@ -12,7 +12,7 @@ export function ProjectsView({ projects }: { projects: ProjectSummary[] }) {
     <div className="stage-projects">
       <header className="stage-projects-head">
         <h2>Projects</h2>
-        <Link href="/projects">full page →</Link>
+        <Link href="/projects">all projects →</Link>
       </header>
       <div className="card-grid">
         {projects.map((project) => (

@@ -284,6 +284,34 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
 - The Open Graph card cuts the template's default description at 110 characters
   (template-defaults-011).
 - The repo has no LICENSE file.
+- On a phone the home page's first screen shows no next step. At 390 x 844 the section rail
+  (770 to 816 px) covered the "Work with me" button (748 to 795 px) with the old bio. The approved
+  bio is 16 words longer and puts the button at 823 px, just below the screen. No bio short enough
+  to keep the approved facts clears the rail, so the fix is in the layout: hide the rail while the
+  first section is on screen, or lift the button. At 430 x 932 the button shows.
+
+## For later groups, from group 1's blind reviews
+
+Two blind reviewers (a buyer and a project engineer) read the home page's new text. Group 1 fixed
+or answered what is its own; these points belong to the groups that own the text.
+
+- **Group 2 (construction pages).**
+  - The AgentCM card's audience line and summary say the same thing.
+  - "navigate like a codebase" is a software comparison a construction reader won't follow.
+  - "Claude Code" is not explained where a buyer first meets it.
+  - A buyer still needs what they get, how it is priced, why it is safe, proof on a real
+    project, and what happens on the click. `/construction` carries these; group 2 checks that
+    it does.
+- **Group 3 (other projects).** This Site's card says "made to be forked" after the audience line
+  "a portfolio they can fork".
+- **Group 4 (microcopy).**
+  - The "production" status chip is a software word that tells a buyer nothing.
+  - The lab card's "open telemetry →", "~/lab" and "3/3 hosts up" are jargon to a buyer, and
+    "≈ $5.08/day now" is the only price on the first screen.
+  - "work with me" shows three times on the desktop's first screen (top bar, contents, button),
+    with "contact" beside it and no stated difference.
+- **Group 5 (blog).** The feeds' description, "Posts on AI, agents and building software.", leaves
+  out construction. It can name construction once the AgentCM posts are live (December 4).
 
 ## What changed in the tooling
 

@@ -1,4 +1,5 @@
 import { allBlogs } from 'content-collections';
+import { getPortfolioConfig } from '@/config/portfolio.config';
 
 /**
  * JSON Feed 1.1
@@ -13,10 +14,10 @@ export async function GET() {
 
   const feed = {
     version: 'https://jsonfeed.org/version/1.1',
-    title: 'Portfolio Blog',
+    title: `${getPortfolioConfig().personal.name} | Writing`,
     home_page_url: siteUrl,
     feed_url: `${siteUrl}/feed.json`,
-    description: 'Technical articles and insights on software engineering, AI, and web development',
+    description: 'Posts on AI, agents and building software.',
     language: 'en',
     items: publishedBlogs.map((blog) => ({
       id: `${siteUrl}${blog.url}`,
