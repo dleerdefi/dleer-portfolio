@@ -7,8 +7,8 @@ const inquiry = (change: object = {}) => inquirySchema.parse({ ...validBody(), .
 
 describe('inquiry emails', () => {
   it('subjects the lead with the first interest, the company and the source', async () => {
-    expect((await leadEmail(inquiry())).subject).toBe('[Inquiry] Team training | Example Builders | github');
-    expect((await leadEmail(inquiry({ source: {} }))).subject).toBe('[Inquiry] Team training | Example Builders | direct');
+    expect((await leadEmail(inquiry())).subject).toBe('[Inquiry] Project setup | Example Builders | github');
+    expect((await leadEmail(inquiry({ source: {} }))).subject).toBe('[Inquiry] Project setup | Example Builders | direct');
   });
 
   it('escapes what the visitor typed, in every field', async () => {

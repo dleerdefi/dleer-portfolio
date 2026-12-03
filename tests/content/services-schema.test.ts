@@ -12,7 +12,7 @@ describe('services content', () => {
   it('parses the construction page', () => {
     expect(page.slug).toBe('construction');
     expect(page.hero.primary.href).toBe('#inquiry');
-    expect(page.offers.items.map((o) => o.id)).toEqual(['training', 'setup', 'custom']);
+    expect(page.offers.items.map((o) => o.id)).toEqual(['setup', 'training', 'custom']);
     expect(page.steps.items).toHaveLength(4);
     expect(page.faq.items.length).toBeGreaterThan(0);
   });
