@@ -24,6 +24,7 @@ describe('inquiry schema', () => {
     ['companyType', { companyType: '' }],
     ['interests', { interests: [] }],
     ['interests', { interests: ['Free lunch'] }],
+    ['interests', { interests: ['Team training'] }],
     ['timeline', { timeline: 'Someday' }],
     ['message', { message: 'too short' }],
     ['message', { message: 'x'.repeat(5001) }],

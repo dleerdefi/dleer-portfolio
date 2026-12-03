@@ -5,7 +5,7 @@ export const validBody = () => ({
   company: 'Example Builders',
   role: 'Project Engineer',
   companyType: 'General contractor',
-  interests: ['Team training', 'Project setup'],
+  interests: ['Project setup', 'Training'],
   timeline: 'This month',
   message: 'We have a 300-sheet set and a submittal log to build.',
   updates: false,
