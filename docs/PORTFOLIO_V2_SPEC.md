@@ -65,6 +65,16 @@ Priorities, when they conflict, in this order:
 | 4 | **The rice stays** | tiles, the polybar, JetBrains Mono, the three presets and the accent picker are the identity. Refine, do not replace. Visitors who liked the site should recognise it |
 | 5 | **The blog recedes** | it is not maintained and will not be. Posts stay reachable at their URLs, nothing links to them from the first screen |
 
+**Amended 2026-12-03** ([CONSTRUCTION_FUNNEL_SPEC.md](CONSTRUCTION_FUNNEL_SPEC.md)): visitors now
+also include construction practitioners and the people who buy services for them (project
+engineers and managers, VDC and operations leads, owners' reps), who arrive from the AgentCM and
+Construction Skills READMEs, videos and posts and should find a way to hire David in one click.
+With the services flag on, the home page carries a "Work with me" button to `/construction`, and
+the homelab moves up to the third featured project (the LLM security toolkit to fourth).
+Priority 5 now reads: **the blog recedes, except for construction**. Posts tagged `construction`
+are surfaced on `/construction` and on the project pages they describe; the older posts stay an
+archive, reachable at their URLs and still off the first screen.
+
 Non-goals: a CMS, user accounts, analytics beyond what exists, a redesign away from the window
 manager aesthetic, any new route outside `/lab` and `/api/lab/` for lab data, anything that
 connects the site to the homelab directly.
