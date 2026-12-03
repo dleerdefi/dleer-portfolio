@@ -96,7 +96,10 @@ export const portfolioConfig: PortfolioConfig = {
     contact: true,
     neofetch: true,
     // ~/lab: homelab telemetry and the honeypot threat map (docs/lab). Inlined at build time.
-    lab: process.env.NEXT_PUBLIC_FEATURE_LAB === 'true'
+    lab: process.env.NEXT_PUBLIC_FEATURE_LAB === 'true',
+    // The services page, /construction (content/services/construction.mdx): its entry points in the
+    // polybar, the contents tree and the phone column. Off by default. Inlined at build time.
+    services: process.env.NEXT_PUBLIC_FEATURE_SERVICES === 'true'
   }
 };
 

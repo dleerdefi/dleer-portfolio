@@ -12,7 +12,8 @@ import { LabTile } from '@/components/home/LabIslands';
 import NavTree from '@/components/home/NavTree';
 import { Neofetch } from '@/components/home/Neofetch';
 import { Stage } from '@/components/home/Stage';
-import { ContactSection, WritingSection } from '@/components/home/sections/PhoneSections';
+import { ContactSection, WorkSection, WritingSection } from '@/components/home/sections/PhoneSections';
+import { servicesEnabled, servicesPage } from '@/lib/services';
 
 /**
  * The home page, server-rendered as one document (docs/PORTFOLIO_V2_SPEC.md §4.3). CSS lays the
@@ -28,11 +29,12 @@ export default async function Home() {
   const featured = featuredProjects(projects);
   const others = otherProjects(projects, featured);
   const lab = labEnabled();
+  const services = servicesEnabled() ? servicesPage() : null;
   // The blog's entry points, with NEXT_PUBLIC_FEATURE_BLOG on: blog/ in the tree, a phone section
   const posts = getPortfolioConfig().features?.blog
     ? postSummaries().sort((a, b) => b.date.localeCompare(a.date))
     : [];
-  const sectionIds = ['top', 'home', ...(lab ? ['lab'] : []), ...(posts.length ? ['writing'] : []), 'contact'];
+  const sectionIds = ['top', 'home', ...(lab ? ['lab'] : []), ...(services ? ['work'] : []), ...(posts.length ? ['writing'] : []), 'contact'];
   const link = ({ slug, title, url }: { slug: string; title: string; url: string }) => ({ slug, title, url });
 
   return (
@@ -60,6 +62,7 @@ export default async function Home() {
             <LabTile />
           </FocusTile>
         )}
+        {services && <WorkSection title={services.hero.title} pitch={services.hero.pitch} link={services.offers.heading} />}
         {posts.length > 0 && <WritingSection posts={posts.slice(0, 4)} total={posts.length} />}
         <ContactSection />
       </HomeShell>

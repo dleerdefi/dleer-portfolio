@@ -59,7 +59,8 @@ export function useFeatureFlags() {
     projects: true,
     contact: true,
     neofetch: true,
-    lab: false
+    lab: false,
+    services: false
   };
 }
 
