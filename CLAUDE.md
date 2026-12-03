@@ -84,6 +84,25 @@ Lab colors come only from CSS variables (`13-lab.css`; a chart's line takes `--a
 hover color, while pointed at or focused); `null` renders as a dash; the globe chunk
 loads only when a threats view shows it (on phones, after a tap).
 
+## Services (`/construction`)
+
+The services page for construction teams, behind `NEXT_PUBLIC_FEATURE_SERVICES` (off by default;
+off, `/construction`, its Open Graph card and `/api/inquiry` 404 and no entry point shows). Spec and
+David's answers: [docs/CONSTRUCTION_FUNNEL_SPEC.md](docs/CONSTRUCTION_FUNNEL_SPEC.md).
+
+| Where | What |
+|---|---|
+| `content/services/construction.mdx` | every word of the page, all frontmatter, checked by `lib/services-schema.ts`; read through `lib/services.ts` (`servicesEnabled()`, `servicesPage()`, `servicesLinks()`) |
+| `app/construction/`, `components/services/` | the page (`ServicesView`, `ServicesSections`, `LiteYouTube`), the inquiry form (`InquiryForm`, with `components/ui/ChoiceFields.tsx`) and `VisitSource` |
+| `app/api/inquiry/route.ts`, `lib/forms/` | the inquiry: the spam layers shared with `/api/contact` (`spam.ts`), the zod schema and its choices, the two React Email emails, the Resend contact (`leads.ts`), and where the visit came from (`source.ts`, kept in sessionStorage by `hooks/useVisitSource.ts`) |
+| entry points | the polybar `work with me` item, `work with me →` in the contents tree, the phone `work` section and rail word, the home page's "Work with me" button; project links to `/construction` (or `/lab`) drop out with their flag off (`lib/site-paths.ts`) |
+
+Variables, all optional: `NEXT_PUBLIC_BOOKING_URL` (the auto-reply's and the thanks screen's call
+link), `RESEND_SEGMENT_LEADS` and `RESEND_SEGMENT_UPDATES` (the Resend segments a lead is filed
+in; their contact properties `company`, `role`, `company_type`, `interests`, `source` are created
+in Resend), `NEXT_PUBLIC_SEO_KEYWORDS` (comma-separated, replacing the default keywords). Words
+stay in the content file and the hero, bio and SEO text in Railway variables; never hard-code them.
+
 ## Project Architecture
 
 This is a **Next.js 15.5** portfolio application with App Router, designed as a Hyprland/Arch Linux rice-inspired website with a tiled window manager aesthetic.
