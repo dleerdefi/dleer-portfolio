@@ -7,6 +7,27 @@ David reads the top ten and approves or rejects each fact proposed for dropping.
 
 - The hard-coded `[DLEER]` in the polybar stays.
 - The hard-coded electricity rate in `COST_NOTE` stays.
+- **The lab.** Visitors read "honeypot". Counts say "events"; "attacks" only where it is true.
+- **The contact form's success message.** "Thanks. I'll reply within one business day." It makes
+  the same promise as `/construction`.
+- **The README.**
+  - dleer-homelab stays private: drop the links, and keep the description and the photo.
+  - The account is "X" everywhere.
+  - Local images are the default; the CDN is optional.
+  - The site runs on Railway; Vercel goes.
+- **The blog.**
+  - The CPO line moves to the past tense.
+  - The founder story stays, with its numbers.
+  - The 2025 tables get an "as of" label. What was wrong when the post went up is corrected: the
+    M4 Ultra, Mixtral, 70B on 32 GB, and 180B against 400B.
+  - The prepper post stays at its URL.
+  - The narration goes: the four MP3s leave `public/audio/blog/` in the blog PR. On dleer.ai the
+    player reads them from the CDN, so they also have to leave the R2 bucket (David).
+- **Still open:**
+  - the title, the bio and the SEO title and description (proposed, not yet approved);
+  - the numbers on the project pages;
+  - the facts proposed for dropping;
+  - the LICENSE file.
 
 **How it was made.** `node scripts/copy/audit.mjs --env <file> --judgments <dir>` writes
 [audit.tsv](audit.tsv): every string in the inventory (1,688), in the order visitors see it. For each
