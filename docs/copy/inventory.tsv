@@ -44,90 +44,92 @@ metadata-018	lib/og/card.tsx:84	metadata	buyer	text	1	portfolio
 metadata-019	lib/og/card.tsx:119	metadata	buyer	text	1	portfolio
 metadata-020	railway:NEXT_PUBLIC_SEO_DESCRIPTION	metadata	buyer	description	20	Former construction project engineer building open-source AI tools for construction management. Training, project setup and custom skills for construction teams.
 metadata-021	railway:NEXT_PUBLIC_SEO_TITLE	metadata	buyer	page-title	3	David Leer | Portfolio
-services-001	components/services/InquiryForm.tsx:104	services	buyer	text	7	Thanks, I'll reply within one business day.
-services-002	components/services/InquiryForm.tsx:107	services	buyer	label	4	Book a 20-minute call
-services-003	components/services/InquiryForm.tsx:120	services	buyer	field-label	3	Website (leave blank)
-services-004	components/services/InquiryForm.tsx:125	services	buyer	label	1	Name
-services-005	components/services/InquiryForm.tsx:126	services	buyer	label	1	Email
-services-006	components/services/InquiryForm.tsx:128	services	buyer	label	1	Company
-services-007	components/services/InquiryForm.tsx:130	services	buyer	label	2	Your role
-services-008	components/services/InquiryForm.tsx:131	services	buyer	label	2	Company type
-services-009	components/services/InquiryForm.tsx:133	services	buyer	label	5	What are you interested in?
-services-010	components/services/InquiryForm.tsx:133	services	buyer	text	4	Choose all that apply.
-services-011	components/services/InquiryForm.tsx:134	services	buyer	label	1	Timeline
-services-012	components/services/InquiryForm.tsx:135	services	buyer	label	1	Message
-services-013	components/services/InquiryForm.tsx:135	services	buyer	placeholder	8	Your projects, your team, what's slowing you down
-services-014	components/services/InquiryForm.tsx:136	services	buyer	label	7	Email me about new tutorials and releases
-services-015	components/services/InquiryForm.tsx:140	services	buyer	label	1	Sending…
-services-016	components/services/InquiryForm.tsx:140	services	buyer	label	1	Send
-services-017	components/services/LiteYouTube.tsx:22	services	buyer	aria	1	Play: {…}
-services-018	components/services/LiteYouTube.tsx:32	services	buyer	text	1	· {…} min
-services-019	components/services/ServicesView.tsx:49	services	buyer	aria	1	Background
-services-020	components/services/ServicesView.tsx:105	services	buyer	label	1	← home
-services-021	content/services/construction.mdx:5	services	buyer	page-title	4	AI for construction documents
-services-022	content/services/construction.mdx:6	services	buyer	description	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
-services-023	content/services/construction.mdx:9	services	buyer	heading	4	AI for construction documents
-services-024	content/services/construction.mdx:10	services	buyer	paragraph	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
-services-025	content/services/construction.mdx:11	services	buyer	label	5	Tell me about your project
-services-026	content/services/construction.mdx:12	services	buyer	label	3	Watch the tutorials
-services-027	content/services/construction.mdx:15	services	buyer	list-item	19	Former commercial construction project engineer: $63M of scope and a team of 12+ engineers on a $548M hospital campus.
-services-028	content/services/construction.mdx:16	services	buyer	list-item	14	Author of Construction Skills for Claude Code (MIT) and AgentCM (AGPL-3.0), both open source.
-services-029	content/services/construction.mdx:17	services	buyer	list-item	11	Tested on real, publicly posted bid sets, with the evals published.
-services-030	content/services/construction.mdx:20	services	buyer	heading	2	The tools
-services-031	content/services/construction.mdx:24	services	buyer	heading	4	Ways to work together
-services-032	content/services/construction.mdx:27	services	buyer	heading	2	Project setup
-services-033	content/services/construction.mdx:28	services	buyer	text	8	One live project, AI-ready in about two weeks.
-services-034	content/services/construction.mdx:30	services	buyer	list-item	4	Folder audit and structure
-services-035	content/services/construction.mdx:31	services	buyer	list-item	6	Drawings and specs processed in AgentCM
-services-036	content/services/construction.mdx:32	services	buyer	list-item	6	Construction Skills configured to your templates
-services-037	content/services/construction.mdx:33	services	buyer	list-item	6	A runbook and two team sessions
-services-038	content/services/construction.mdx:34	services	buyer	text	4	Fixed scope, fixed price
-services-039	content/services/construction.mdx:35	services	buyer	label	4	Start with one project
-services-040	content/services/construction.mdx:37	services	buyer	heading	1	Training
-services-041	content/services/construction.mdx:38	services	buyer	text	8	Your team, working with AI on real documents.
-services-042	content/services/construction.mdx:40	services	buyer	list-item	20	A half-day, hands-on workshop for a project team, on your documents or a public bid set, with a follow-up Q&A
-services-043	content/services/construction.mdx:41	services	buyer	list-item	10	A small-group class for project engineers: two live 2-hour sessions
-services-044	content/services/construction.mdx:42	services	buyer	text	3	Remote or on-site
-services-045	content/services/construction.mdx:43	services	buyer	label	3	Ask about training
-services-046	content/services/construction.mdx:45	services	buyer	heading	4	Custom skills and support
-services-047	content/services/construction.mdx:46	services	buyer	text	4	Your procedures, built in.
-services-048	content/services/construction.mdx:48	services	buyer	list-item	11	Skills built on your firm's standards: submittal review, subcontract templates, reports
-services-049	content/services/construction.mdx:49	services	buyer	list-item	3	New projects onboarded
-services-050	content/services/construction.mdx:50	services	buyer	list-item	6	Skills kept current as Claude changes
-services-051	content/services/construction.mdx:51	services	buyer	list-item	6	Monthly office hours for your team
-services-052	content/services/construction.mdx:52	services	buyer	text	7	Scoped per skill, or a monthly retainer
-services-053	content/services/construction.mdx:53	services	buyer	label	4	Talk about your process
-services-054	content/services/construction.mdx:54	services	buyer	paragraph	21	Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call.
-services-055	content/services/construction.mdx:57	services	buyer	heading	4	How an engagement runs
-services-056	content/services/construction.mdx:59	services	buyer	heading	2	Fit call
-services-057	content/services/construction.mdx:59	services	buyer	paragraph	11	20 minutes, free: your projects, your team, what's slowing you down.
-services-058	content/services/construction.mdx:60	services	buyer	heading	1	Scope
-services-059	content/services/construction.mdx:60	services	buyer	paragraph	11	A one-page proposal with a fixed price and a named outcome.
-services-060	content/services/construction.mdx:61	services	buyer	heading	2	The work
-services-061	content/services/construction.mdx:61	services	buyer	paragraph	17	On your computers and your Claude plan, over screen share or on a project copy you approve.
-services-062	content/services/construction.mdx:62	services	buyer	heading	1	Handoff
-services-063	content/services/construction.mdx:62	services	buyer	paragraph	12	A runbook and recorded sessions, so your team runs it without me.
-services-064	content/services/construction.mdx:65	services	buyer	heading	1	Tutorials
-services-065	content/services/construction.mdx:66	services	buyer	paragraph	16	Step-by-step walkthroughs on real, publicly posted bid sets. Start here if you'd rather try it yourself.
-services-066	content/services/construction.mdx:70	services	buyer	heading	1	Writing
-services-067	content/services/construction.mdx:71	services	buyer	paragraph	11	How the tools work, in plain words and in technical detail.
-services-068	content/services/construction.mdx:74	services	buyer	heading	3	Construction and AI
-services-069	content/services/construction.mdx:75	services	buyer	label	2	Earlier writing
-services-070	content/services/construction.mdx:78	services	buyer	heading	1	Questions
-services-071	content/services/construction.mdx:80	services	buyer	text	5	Where do our documents go?
-services-072	content/services/construction.mdx:81	services	buyer	paragraph	40	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic under your firm's Claude plan and its data terms. I work on your machines and don't need copies of your documents. NDA on request.
-services-073	content/services/construction.mdx:82	services	buyer	text	6	Does this replace our project engineers?
-services-074	content/services/construction.mdx:83	services	buyer	paragraph	29	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out. Nothing is sent on its own.
-services-075	content/services/construction.mdx:84	services	buyer	text	9	Do we have to give up Bluebeam or Procore?
-services-076	content/services/construction.mdx:85	services	buyer	paragraph	30	No. You keep marking up in Bluebeam and controlling documents in Procore or ACC. The tools work on the files in your project folder, alongside the software you already use.
-services-077	content/services/construction.mdx:86	services	buyer	text	6	What do we need to start?
-services-078	content/services/construction.mdx:87	services	buyer	paragraph	21	A Claude plan that includes Claude Code, Windows or Mac computers, and your project folder. I'll help you choose the plan.
-services-079	content/services/construction.mdx:88	services	buyer	text	10	If the tools are free, what am I paying for?
-services-080	content/services/construction.mdx:89	services	buyer	paragraph	24	Time and judgment: training your people, setting it up on your projects, building your procedures in, and keeping it working. The software stays free.
-services-081	content/services/construction.mdx:92	services	buyer	heading	2	Commercial licensing
-services-082	content/services/construction.mdx:93	services	buyer	paragraph	33	AgentCM is free under the AGPL-3.0 for firms using it on their own projects. To build it into a product or hosted service without the AGPL's source-sharing terms, ask about a commercial license.
-services-083	content/services/construction.mdx:96	services	buyer	heading	5	Tell me about your project
-services-084	content/services/construction.mdx:97	services	buyer	paragraph	13	A few details help me come prepared. I reply within one business day.
+services-001	components/services/InquiryForm.tsx:45	services	buyer	text	6	Message must be at least {…} characters
+services-002	components/services/InquiryForm.tsx:46	services	buyer	text	5	Message must not exceed {…} characters
+services-003	components/services/InquiryForm.tsx:104	services	buyer	text	7	Thanks, I'll reply within one business day.
+services-004	components/services/InquiryForm.tsx:107	services	buyer	label	4	Book a 20-minute call
+services-005	components/services/InquiryForm.tsx:120	services	buyer	field-label	3	Website (leave blank)
+services-006	components/services/InquiryForm.tsx:125	services	buyer	label	1	Name
+services-007	components/services/InquiryForm.tsx:126	services	buyer	label	1	Email
+services-008	components/services/InquiryForm.tsx:128	services	buyer	label	1	Company
+services-009	components/services/InquiryForm.tsx:130	services	buyer	label	2	Your role
+services-010	components/services/InquiryForm.tsx:131	services	buyer	label	2	Company type
+services-011	components/services/InquiryForm.tsx:133	services	buyer	label	5	What are you interested in?
+services-012	components/services/InquiryForm.tsx:133	services	buyer	text	4	Choose all that apply.
+services-013	components/services/InquiryForm.tsx:134	services	buyer	label	1	Timeline
+services-014	components/services/InquiryForm.tsx:135	services	buyer	label	1	Message
+services-015	components/services/InquiryForm.tsx:135	services	buyer	placeholder	8	Your projects, your team, what's slowing you down
+services-016	components/services/InquiryForm.tsx:136	services	buyer	label	7	Email me about new tutorials and releases
+services-017	components/services/InquiryForm.tsx:140	services	buyer	label	1	Sending…
+services-018	components/services/InquiryForm.tsx:140	services	buyer	label	1	Send
+services-019	components/services/LiteYouTube.tsx:22	services	buyer	aria	1	Play: {…}
+services-020	components/services/LiteYouTube.tsx:32	services	buyer	text	1	· {…} min
+services-021	components/services/ServicesView.tsx:49	services	buyer	aria	1	Background
+services-022	components/services/ServicesView.tsx:105	services	buyer	label	1	← home
+services-023	content/services/construction.mdx:5	services	buyer	page-title	4	AI for construction documents
+services-024	content/services/construction.mdx:6	services	buyer	description	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
+services-025	content/services/construction.mdx:9	services	buyer	heading	4	AI for construction documents
+services-026	content/services/construction.mdx:10	services	buyer	paragraph	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
+services-027	content/services/construction.mdx:11	services	buyer	label	5	Tell me about your project
+services-028	content/services/construction.mdx:12	services	buyer	label	3	Watch the tutorials
+services-029	content/services/construction.mdx:15	services	buyer	list-item	19	Former commercial construction project engineer: $63M of scope and a team of 12+ engineers on a $548M hospital campus.
+services-030	content/services/construction.mdx:16	services	buyer	list-item	14	Author of Construction Skills for Claude Code (MIT) and AgentCM (AGPL-3.0), both open source.
+services-031	content/services/construction.mdx:17	services	buyer	list-item	11	Tested on real, publicly posted bid sets, with the evals published.
+services-032	content/services/construction.mdx:20	services	buyer	heading	2	The tools
+services-033	content/services/construction.mdx:24	services	buyer	heading	4	Ways to work together
+services-034	content/services/construction.mdx:27	services	buyer	heading	2	Project setup
+services-035	content/services/construction.mdx:28	services	buyer	text	8	One live project, AI-ready in about two weeks.
+services-036	content/services/construction.mdx:30	services	buyer	list-item	4	Folder audit and structure
+services-037	content/services/construction.mdx:31	services	buyer	list-item	6	Drawings and specs processed in AgentCM
+services-038	content/services/construction.mdx:32	services	buyer	list-item	6	Construction Skills configured to your templates
+services-039	content/services/construction.mdx:33	services	buyer	list-item	6	A runbook and two team sessions
+services-040	content/services/construction.mdx:34	services	buyer	text	4	Fixed scope, fixed price
+services-041	content/services/construction.mdx:35	services	buyer	label	4	Start with one project
+services-042	content/services/construction.mdx:37	services	buyer	heading	1	Training
+services-043	content/services/construction.mdx:38	services	buyer	text	8	Your team, working with AI on real documents.
+services-044	content/services/construction.mdx:40	services	buyer	list-item	20	A half-day, hands-on workshop for a project team, on your documents or a public bid set, with a follow-up Q&A
+services-045	content/services/construction.mdx:41	services	buyer	list-item	10	A small-group class for project engineers: two live 2-hour sessions
+services-046	content/services/construction.mdx:42	services	buyer	text	3	Remote or on-site
+services-047	content/services/construction.mdx:43	services	buyer	label	3	Ask about training
+services-048	content/services/construction.mdx:45	services	buyer	heading	4	Custom skills and support
+services-049	content/services/construction.mdx:46	services	buyer	text	4	Your procedures, built in.
+services-050	content/services/construction.mdx:48	services	buyer	list-item	11	Skills built on your firm's standards: submittal review, subcontract templates, reports
+services-051	content/services/construction.mdx:49	services	buyer	list-item	3	New projects onboarded
+services-052	content/services/construction.mdx:50	services	buyer	list-item	6	Skills kept current as Claude changes
+services-053	content/services/construction.mdx:51	services	buyer	list-item	6	Monthly office hours for your team
+services-054	content/services/construction.mdx:52	services	buyer	text	7	Scoped per skill, or a monthly retainer
+services-055	content/services/construction.mdx:53	services	buyer	label	4	Talk about your process
+services-056	content/services/construction.mdx:54	services	buyer	paragraph	21	Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call.
+services-057	content/services/construction.mdx:57	services	buyer	heading	4	How an engagement runs
+services-058	content/services/construction.mdx:59	services	buyer	heading	2	Fit call
+services-059	content/services/construction.mdx:59	services	buyer	paragraph	11	20 minutes, free: your projects, your team, what's slowing you down.
+services-060	content/services/construction.mdx:60	services	buyer	heading	1	Scope
+services-061	content/services/construction.mdx:60	services	buyer	paragraph	11	A one-page proposal with a fixed price and a named outcome.
+services-062	content/services/construction.mdx:61	services	buyer	heading	2	The work
+services-063	content/services/construction.mdx:61	services	buyer	paragraph	17	On your computers and your Claude plan, over screen share or on a project copy you approve.
+services-064	content/services/construction.mdx:62	services	buyer	heading	1	Handoff
+services-065	content/services/construction.mdx:62	services	buyer	paragraph	12	A runbook and recorded sessions, so your team runs it without me.
+services-066	content/services/construction.mdx:65	services	buyer	heading	1	Tutorials
+services-067	content/services/construction.mdx:66	services	buyer	paragraph	16	Step-by-step walkthroughs on real, publicly posted bid sets. Start here if you'd rather try it yourself.
+services-068	content/services/construction.mdx:70	services	buyer	heading	1	Writing
+services-069	content/services/construction.mdx:71	services	buyer	paragraph	11	How the tools work, in plain words and in technical detail.
+services-070	content/services/construction.mdx:74	services	buyer	heading	3	Construction and AI
+services-071	content/services/construction.mdx:75	services	buyer	label	2	Earlier writing
+services-072	content/services/construction.mdx:78	services	buyer	heading	1	Questions
+services-073	content/services/construction.mdx:80	services	buyer	text	5	Where do our documents go?
+services-074	content/services/construction.mdx:81	services	buyer	paragraph	40	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic under your firm's Claude plan and its data terms. I work on your machines and don't need copies of your documents. NDA on request.
+services-075	content/services/construction.mdx:82	services	buyer	text	6	Does this replace our project engineers?
+services-076	content/services/construction.mdx:83	services	buyer	paragraph	29	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out. Nothing is sent on its own.
+services-077	content/services/construction.mdx:84	services	buyer	text	9	Do we have to give up Bluebeam or Procore?
+services-078	content/services/construction.mdx:85	services	buyer	paragraph	30	No. You keep marking up in Bluebeam and controlling documents in Procore or ACC. The tools work on the files in your project folder, alongside the software you already use.
+services-079	content/services/construction.mdx:86	services	buyer	text	6	What do we need to start?
+services-080	content/services/construction.mdx:87	services	buyer	paragraph	21	A Claude plan that includes Claude Code, Windows or Mac computers, and your project folder. I'll help you choose the plan.
+services-081	content/services/construction.mdx:88	services	buyer	text	10	If the tools are free, what am I paying for?
+services-082	content/services/construction.mdx:89	services	buyer	paragraph	24	Time and judgment: training your people, setting it up on your projects, building your procedures in, and keeping it working. The software stays free.
+services-083	content/services/construction.mdx:92	services	buyer	heading	2	Commercial licensing
+services-084	content/services/construction.mdx:93	services	buyer	paragraph	33	AgentCM is free under the AGPL-3.0 for firms using it on their own projects. To build it into a product or hosted service without the AGPL's source-sharing terms, ask about a commercial license.
+services-085	content/services/construction.mdx:96	services	buyer	heading	5	Tell me about your project
+services-086	content/services/construction.mdx:97	services	buyer	paragraph	13	A few details help me come prepared. I reply within one business day.
 construction-projects-001	content/projects/agentcm/index.mdx:2	construction-projects	practitioner	page-title	1	AgentCM
 construction-projects-002	content/projects/agentcm/index.mdx:4	construction-projects	practitioner	description	22	Turns a construction project folder into something Claude Code can navigate like a codebase: every sheet, spec section, schedule and callout indexed.
 construction-projects-003	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	TypeScript
@@ -395,198 +397,235 @@ microcopy-005	app/api/contact/route.ts:70	microcopy	all	message	7	Name must be a
 microcopy-006	app/api/contact/route.ts:98	microcopy	all	message	6	Message must not exceed 5000 characters
 microcopy-007	app/api/contact/route.ts:108	microcopy	all	message	7	Message must be at least 10 characters
 microcopy-008	app/api/contact/route.ts:128	microcopy	all	subject	2	Portfolio Contact: {…}
-microcopy-009	app/api/contact/route.ts:168	microcopy	all	message	6	Email configuration error. Please contact support.
-microcopy-010	app/api/contact/route.ts:176	microcopy	all	message	4	Email service configuration error.
-microcopy-011	app/api/contact/route.ts:183	microcopy	all	message	8	Failed to send email. Please try again later.
-microcopy-012	app/api/contact/route.ts:192	microcopy	all	message	6	Email sending failed. No confirmation received.
-microcopy-013	app/api/contact/route.ts:217	microcopy	all	message	8	Failed to send email. Please try again later.
-microcopy-014	app/api/contact/route.ts:223	microcopy	all	message	4	An unexpected error occurred
-microcopy-015	app/api/inquiry/route.ts:18	microcopy	all	message	2	Not found
-microcopy-016	app/api/inquiry/route.ts:21	microcopy	all	message	10	Too many messages. Please try again in a few minutes.
-microcopy-017	app/api/inquiry/route.ts:28	microcopy	all	message	2	Invalid request
-microcopy-018	app/api/inquiry/route.ts:30	microcopy	all	message	2	Spam detected
-microcopy-019	app/api/inquiry/route.ts:32	microcopy	all	message	7	Submission too fast. Please take your time.
-microcopy-020	app/api/inquiry/route.ts:42	microcopy	all	message	8	Email is not configured. Please try again later.
-microcopy-021	app/api/inquiry/route.ts:52	microcopy	all	message	7	Failed to send. Please try again later.
-microcopy-022	app/api/inquiry/route.ts:56	microcopy	all	message	7	Failed to send. Please try again later.
-microcopy-023	app/blog/[slug]/page.tsx:113	microcopy	all	label	1	← Back
-microcopy-024	app/blog/[slug]/page.tsx:141	microcopy	all	tooltip	2	Listen to "{…}"
-microcopy-025	app/blog/[slug]/page.tsx:170	microcopy	all	text	1	Updated {…}
-microcopy-026	app/blog/[slug]/page.tsx:228	microcopy	all	label	3	← Back to Blog
-microcopy-027	app/blog/page.tsx:28	microcopy	all	text	11	An archive of earlier writing. The current work is in projects.
-microcopy-028	app/blog/page.tsx:38	microcopy	all	heading	1	Writing
-microcopy-029	app/blog/page.tsx:39	microcopy	all	text	7	Posts on AI, agents and building software.
-microcopy-030	app/blog/page.tsx:42	microcopy	all	text	6	j/k move · Enter open · Esc back
-microcopy-031	app/blog/page.tsx:43	microcopy	all	aria	4	Close and return home
-microcopy-032	app/blog/page.tsx:49	microcopy	all	text	3	No posts yet.
-microcopy-033	app/blog/page.tsx:63	microcopy	all	text	1	{…} post{…}
-microcopy-034	app/not-found.tsx:21	microcopy	all	heading	3	404: nothing here
-microcopy-035	app/not-found.tsx:22	microcopy	all	text	6	The page moved, or never existed.
-microcopy-036	app/not-found.tsx:25	microcopy	all	aria	4	Close and return home
-microcopy-037	app/not-found.tsx:32	microcopy	all	label	1	~ home
-microcopy-038	app/not-found.tsx:35	microcopy	all	label	1	projects
-microcopy-039	app/projects/[slug]/page.tsx:92	microcopy	all	label	2	← all projects
-microcopy-040	app/projects/[slug]/page.tsx:104	microcopy	all	text	1	For {…}
-microcopy-041	app/projects/[slug]/page.tsx:109	microcopy	all	aria	1	Stack
-microcopy-042	app/projects/[slug]/page.tsx:133	microcopy	all	label	2	← all projects
-microcopy-043	app/projects/[slug]/page.tsx:136	microcopy	all	text	2	next project
-microcopy-044	app/projects/page.tsx:32	microcopy	all	heading	1	Projects
-microcopy-045	app/projects/page.tsx:33	microcopy	all	text	8	What I build, and who it is for.
-microcopy-046	app/projects/page.tsx:36	microcopy	all	text	6	j/k move · Enter open · Esc back
-microcopy-047	app/projects/page.tsx:37	microcopy	all	aria	4	Close and return home
-microcopy-048	app/projects/page.tsx:47	microcopy	all	text	1	{…} project{…}
-microcopy-049	components/blog/AutoPostAudio.tsx:47	microcopy	all	tooltip	2	Listen to "{…}"
-microcopy-050	components/blog/PostCard.tsx:17	microcopy	all	text	1	~/blog/{…}
-microcopy-051	components/home/NavTree.tsx:71	microcopy	all	aria	1	Collapse {…}
-microcopy-052	components/home/NavTree.tsx:71	microcopy	all	aria	1	Expand {…}
-microcopy-053	components/home/NavTree.tsx:91	microcopy	all	label	1	└── {…} more
-microcopy-054	components/home/NavTree.tsx:135	microcopy	all	heading	1	Contents
-microcopy-055	components/home/NavTree.tsx:139	microcopy	all	label	1	home
-microcopy-056	components/home/NavTree.tsx:160	microcopy	all	label	3	├── work with me →
-microcopy-057	components/home/NavTree.tsx:168	microcopy	all	label	1	contact
-microcopy-058	components/home/SectionRail.tsx:53	microcopy	all	aria	1	Sections
-microcopy-059	components/home/sections/ContactForm.tsx:79	microcopy	all	heading	1	Contact
-microcopy-060	components/home/sections/ContactForm.tsx:87	microcopy	all	field-label	3	Website (leave blank)
-microcopy-061	components/home/sections/ContactForm.tsx:102	microcopy	all	label	1	Name
-microcopy-062	components/home/sections/ContactForm.tsx:109	microcopy	all	placeholder	2	Your name
-microcopy-063	components/home/sections/ContactForm.tsx:113	microcopy	all	label	1	Email
-microcopy-064	components/home/sections/ContactForm.tsx:120	microcopy	all	placeholder	1	your.email@example.com
-microcopy-065	components/home/sections/ContactForm.tsx:124	microcopy	all	label	1	Message
-microcopy-066	components/home/sections/ContactForm.tsx:134	microcopy	all	placeholder	2	Your message...
-microcopy-067	components/home/sections/ContactForm.tsx:186	microcopy	all	label	1	Sending...
-microcopy-068	components/home/sections/ContactForm.tsx:186	microcopy	all	label	2	Send Message
-microcopy-069	components/home/sections/ContactForm.tsx:192	microcopy	all	text	3	✓ Message sent successfully!
-microcopy-070	components/home/sections/ContactForm.tsx:215	microcopy	all	aria	1	Twitter/X
-microcopy-071	components/home/sections/ContactForm.tsx:216	microcopy	all	tooltip	1	Twitter/X
-microcopy-072	components/home/sections/ContactForm.tsx:238	microcopy	all	aria	1	GitHub
-microcopy-073	components/home/sections/ContactForm.tsx:239	microcopy	all	tooltip	1	GitHub
-microcopy-074	components/home/sections/ContactForm.tsx:261	microcopy	all	aria	1	LinkedIn
-microcopy-075	components/home/sections/ContactForm.tsx:262	microcopy	all	tooltip	1	LinkedIn
-microcopy-076	components/layout/Polybar.tsx:39	microcopy	all	label	1	home
-microcopy-077	components/layout/Polybar.tsx:40	microcopy	all	label	1	projects
-microcopy-078	components/layout/Polybar.tsx:41	microcopy	all	label	1	lab
-microcopy-079	components/layout/Polybar.tsx:42	microcopy	all	label	1	blog
-microcopy-080	components/layout/Polybar.tsx:43	microcopy	all	label	3	work with me
-microcopy-081	components/layout/Polybar.tsx:44	microcopy	all	label	1	contact
-microcopy-082	components/layout/Polybar.tsx:62	microcopy	all	text	1	[DLEER]
-microcopy-083	components/layout/Polybar.tsx:65	microcopy	all	text	1	portfolio
-microcopy-084	components/layout/Polybar.tsx:68	microcopy	all	aria	1	Workspaces
-microcopy-085	components/layout/Polybar.tsx:91	microcopy	all	aria	2	Local time
-microcopy-086	components/layout/polybar/ThemeTray.tsx:12	microcopy	all	label	2	Tokyo Night
-microcopy-087	components/layout/polybar/ThemeTray.tsx:13	microcopy	all	label	1	Nord
-microcopy-088	components/layout/polybar/ThemeTray.tsx:14	microcopy	all	label	2	Solarized Light
-microcopy-089	components/layout/polybar/ThemeTray.tsx:29	microcopy	all	aria	1	Theme
-microcopy-090	components/layout/polybar/ThemeTray.tsx:35	microcopy	all	aria	1	{…} theme
-microcopy-091	components/layout/polybar/ThemeTray.tsx:44	microcopy	all	label	2	Accent color
-microcopy-092	components/layout/polybar/ThemeTray.tsx:66	microcopy	all	label	1	Wallpaper
-microcopy-093	components/layout/polybar/ThemeTray.tsx:82	microcopy	all	label	1	none
-microcopy-094	components/layout/polybar/ThemeTray.tsx:91	microcopy	all	label	1	orbs: {…}
-microcopy-095	components/layout/polybar/ThemeTray.tsx:92	microcopy	all	label	1	on
-microcopy-096	components/layout/polybar/ThemeTray.tsx:92	microcopy	all	label	1	off
-microcopy-097	components/layout/polybar/ThemeTray.tsx:98	microcopy	all	label	2	Keyboard shortcuts
-microcopy-098	components/layout/polybar/ThemeTray.tsx:101	microcopy	all	text	1	Tab
-microcopy-099	components/layout/polybar/ThemeTray.tsx:102	microcopy	all	text	12	move through links and buttons; the tile you are in lights up
-microcopy-100	components/layout/polybar/ThemeTray.tsx:103	microcopy	all	text	4	h j k l
-microcopy-101	components/layout/polybar/ThemeTray.tsx:104	microcopy	all	text	3	jump between tiles
-microcopy-102	components/layout/polybar/ThemeTray.tsx:105	microcopy	all	text	1	Esc
-microcopy-103	components/layout/polybar/ThemeTray.tsx:106	microcopy	all	text	5	close this; back to home
-microcopy-104	components/layout/polybar/ThemeTray.tsx:107	microcopy	all	text	3	j k Enter
-microcopy-105	components/layout/polybar/ThemeTray.tsx:108	microcopy	all	text	9	move and open in the /projects and /blog lists
-microcopy-106	components/mdx/Code.tsx:123	microcopy	all	aria	1	Copied!
-microcopy-107	components/mdx/Code.tsx:123	microcopy	all	aria	2	Copy code
-microcopy-108	components/mdx/Code.tsx:125	microcopy	all	label	1	✓ Copied
-microcopy-109	components/mdx/Code.tsx:125	microcopy	all	label	1	Copy
-microcopy-110	components/mdx/PostAudio.tsx:252	microcopy	all	aria	1	Pause
-microcopy-111	components/mdx/PostAudio.tsx:252	microcopy	all	aria	1	Play
-microcopy-112	components/mdx/PostAudio.tsx:346	microcopy	all	aria	1	Seek
-microcopy-113	components/mdx/PostAudio.tsx:400	microcopy	all	aria	2	Playback speed: {…}×
-microcopy-114	components/mdx/PostAudio.tsx:426	microcopy	all	aria	2	Download audio
-microcopy-115	components/mdx/PostAudio.tsx:427	microcopy	all	tooltip	2	Download audio
-microcopy-116	components/mdx/PostAudio.tsx:455	microcopy	all	label	1	Transcript
-microcopy-117	components/mdx/PostAudio.tsx:457	microcopy	all	aria	2	View transcript
-microcopy-118	components/mdx/PostAudio.tsx:458	microcopy	all	tooltip	2	View transcript
-microcopy-119	components/mdx/Terminal.tsx:72	microcopy	all	aria	1	Copied!
-microcopy-120	components/mdx/Terminal.tsx:72	microcopy	all	aria	2	Copy code
-microcopy-121	components/mdx/Terminal.tsx:74	microcopy	all	label	1	✓ Copied
-microcopy-122	components/mdx/Terminal.tsx:74	microcopy	all	label	1	Copy
-microcopy-123	components/mdx/Window.tsx:65	microcopy	all	aria	1	Copied!
-microcopy-124	components/mdx/Window.tsx:65	microcopy	all	aria	2	Copy code
-microcopy-125	components/mdx/Window.tsx:67	microcopy	all	label	1	✓ Copied
-microcopy-126	components/mdx/Window.tsx:67	microcopy	all	label	1	Copy
-microcopy-127	components/projects/LinkRow.tsx:8	microcopy	all	label	1	GitHub
-microcopy-128	components/projects/LinkRow.tsx:9	microcopy	all	label	1	Live
-microcopy-129	components/projects/MetricsRow.tsx:17	microcopy	all	text	1	updated
-microcopy-130	components/projects/ProjectCard.tsx:30	microcopy	all	option	1	updated {…}
-microcopy-131	components/projects/ProjectCard.tsx:37	microcopy	all	text	1	~/projects/{…}
-microcopy-132	components/projects/ProjectCard.tsx:43	microcopy	all	text	1	for {…}
-microcopy-133	components/projects/ProjectCard.tsx:55	microcopy	all	text	2	{…} more project{…}
-microcopy-134	components/projects/ProjectCard.tsx:59	microcopy	all	text	1	~/projects
-microcopy-135	components/projects/ProjectCard.tsx:68	microcopy	all	text	2	all projects →
-microcopy-136	components/projects/ProjectCover.tsx:28	microcopy	all	text	1	●●● ~/projects/{…}
-microcopy-137	components/tiles/content/ContactContent.tsx:68	microcopy	all	heading	1	Contact
-microcopy-138	components/tiles/content/ContactContent.tsx:73	microcopy	all	field-label	3	Website (leave blank)
-microcopy-139	components/tiles/content/ContactContent.tsx:88	microcopy	all	label	1	Name:
-microcopy-140	components/tiles/content/ContactContent.tsx:95	microcopy	all	placeholder	2	John Doe
-microcopy-141	components/tiles/content/ContactContent.tsx:99	microcopy	all	label	1	Email:
-microcopy-142	components/tiles/content/ContactContent.tsx:106	microcopy	all	placeholder	1	john@example.com
-microcopy-143	components/tiles/content/ContactContent.tsx:110	microcopy	all	label	1	Message:
-microcopy-144	components/tiles/content/ContactContent.tsx:120	microcopy	all	placeholder	3	Your message here...
-microcopy-145	components/tiles/content/ContactContent.tsx:156	microcopy	all	label	1	Sending...
-microcopy-146	components/tiles/content/ContactContent.tsx:156	microcopy	all	label	2	Send Message
-microcopy-147	components/tiles/content/ContactContent.tsx:162	microcopy	all	text	3	✓ Message sent successfully!
-microcopy-148	components/tiles/nav/LabDirectory.tsx:30	microcopy	all	label	1	telemetry
-microcopy-149	components/tiles/nav/LabDirectory.tsx:35	microcopy	all	label	1	threats
-microcopy-150	components/tiles/nav/LabDirectory.tsx:41	microcopy	all	label	1	├── lab/
-microcopy-151	components/tiles/nav/LabDirectory.tsx:56	microcopy	all	aria	2	Collapse lab
-microcopy-152	components/tiles/nav/LabDirectory.tsx:56	microcopy	all	aria	2	Expand lab
-microcopy-153	components/ui/ChoiceFields.tsx:24	microcopy	all	aria	1	required
-microcopy-154	components/ui/ChoiceFields.tsx:63	microcopy	all	option	2	Choose one
-microcopy-155	components/ui/FormField.tsx:104	microcopy	all	aria	1	required
-microcopy-156	components/ui/FormField.tsx:154	microcopy	all	text	1	{…} / {…} characters
-microcopy-157	lib/cover-text.ts:36	microcopy	all	heading	1	terminal
-microcopy-158	lib/cover-text.ts:36	microcopy	all	heading	1	code
-microcopy-159	lib/forms/inquiry-emails.tsx:55	microcopy	all	option	1	Updates
-microcopy-160	lib/forms/inquiry-emails.tsx:55	microcopy	all	option	8	Yes, email me about new tutorials and releases
-microcopy-161	lib/forms/inquiry-emails.tsx:70	microcopy	all	heading	3	New inquiry from {…}
-microcopy-162	lib/forms/inquiry-emails.tsx:83	microcopy	all	text	7	Reply to this email to answer {…} directly.
-microcopy-163	lib/forms/inquiry-emails.tsx:107	microcopy	all	text	1	Hi {…},
-microcopy-164	lib/forms/inquiry-emails.tsx:108	microcopy	all	text	15	Thanks for writing. I read every inquiry myself and I'll reply within one business day.
-microcopy-165	lib/forms/inquiry-emails.tsx:110	microcopy	all	text	14	If you'd rather talk it through, pick a time for a free 20-minute call: {…}
-microcopy-166	lib/forms/inquiry-emails.tsx:119	microcopy	all	text	3	In the meantime:
-microcopy-167	lib/forms/inquiry-emails.tsx:131	microcopy	all	text	2	Talk soon, {…}
-microcopy-168	lib/forms/inquiry-options.ts:6	microcopy	all	option	2	Project Engineer
-microcopy-169	lib/forms/inquiry-options.ts:7	microcopy	all	option	2	Project Manager
-microcopy-170	lib/forms/inquiry-options.ts:8	microcopy	all	option	1	Superintendent
-microcopy-171	lib/forms/inquiry-options.ts:9	microcopy	all	option	3	VDC or innovation
-microcopy-172	lib/forms/inquiry-options.ts:10	microcopy	all	option	3	Operations or executive
-microcopy-173	lib/forms/inquiry-options.ts:11	microcopy	all	option	2	Owner's rep
-microcopy-174	lib/forms/inquiry-options.ts:12	microcopy	all	option	1	Other
-microcopy-175	lib/forms/inquiry-options.ts:16	microcopy	all	option	2	General contractor
-microcopy-176	lib/forms/inquiry-options.ts:17	microcopy	all	option	2	Specialty contractor
-microcopy-177	lib/forms/inquiry-options.ts:18	microcopy	all	option	4	Owner or owner's rep
-microcopy-178	lib/forms/inquiry-options.ts:19	microcopy	all	option	3	Architect or engineer
-microcopy-179	lib/forms/inquiry-options.ts:20	microcopy	all	option	2	Construction tech
-microcopy-180	lib/forms/inquiry-options.ts:21	microcopy	all	option	1	Other
-microcopy-181	lib/forms/inquiry-options.ts:25	microcopy	all	option	2	Project setup
-microcopy-182	lib/forms/inquiry-options.ts:26	microcopy	all	option	1	Training
-microcopy-183	lib/forms/inquiry-options.ts:27	microcopy	all	option	3	1:1 working session
-microcopy-184	lib/forms/inquiry-options.ts:28	microcopy	all	option	2	Custom skills
-microcopy-185	lib/forms/inquiry-options.ts:29	microcopy	all	option	3	AgentCM commercial license
-microcopy-186	lib/forms/inquiry-options.ts:30	microcopy	all	option	3	Not sure yet
-microcopy-187	lib/forms/inquiry-options.ts:33	microcopy	all	option	2	This month
-microcopy-188	lib/forms/inquiry-options.ts:33	microcopy	all	option	5	In 1 to 3 months
-microcopy-189	lib/forms/inquiry-options.ts:33	microcopy	all	option	2	Just exploring
-microcopy-190	lib/forms/inquiry-schema.ts:29	microcopy	all	message	7	Name must be at least 2 characters
-microcopy-191	lib/forms/inquiry-schema.ts:30	microcopy	all	message	6	Please enter a valid email address
-microcopy-192	lib/forms/inquiry-schema.ts:31	microcopy	all	message	3	Company is required
-microcopy-193	lib/forms/inquiry-schema.ts:32	microcopy	all	message	3	Choose your role
-microcopy-194	lib/forms/inquiry-schema.ts:33	microcopy	all	message	4	Choose your company type
-microcopy-195	lib/forms/inquiry-schema.ts:34	microcopy	all	message	4	Choose at least one
-microcopy-196	lib/forms/inquiry-schema.ts:35	microcopy	all	message	3	Choose a timeline
-microcopy-197	lib/forms/inquiry-schema.ts:39	microcopy	all	message	6	Message must be at least {…} characters
-microcopy-198	lib/forms/inquiry-schema.ts:40	microcopy	all	message	5	Message must not exceed {…} characters
-microcopy-199	lib/forms/inquiry-schema.ts:53	microcopy	all	message	4	Please check the form
-microcopy-200	lib/services.ts:31	microcopy	all	label	2	{…} on GitHub
+microcopy-009	app/api/contact/route.ts:129	microcopy	all	text	13	New Contact Form Submission From: {…} Email: {…} Message: {…} Sent from your portfolio contact form
+microcopy-010	app/api/contact/route.ts:168	microcopy	all	message	6	Email configuration error. Please contact support.
+microcopy-011	app/api/contact/route.ts:176	microcopy	all	message	4	Email service configuration error.
+microcopy-012	app/api/contact/route.ts:183	microcopy	all	message	8	Failed to send email. Please try again later.
+microcopy-013	app/api/contact/route.ts:192	microcopy	all	message	6	Email sending failed. No confirmation received.
+microcopy-014	app/api/contact/route.ts:217	microcopy	all	message	8	Failed to send email. Please try again later.
+microcopy-015	app/api/contact/route.ts:223	microcopy	all	message	4	An unexpected error occurred
+microcopy-016	app/api/inquiry/route.ts:18	microcopy	all	message	2	Not found
+microcopy-017	app/api/inquiry/route.ts:21	microcopy	all	message	10	Too many messages. Please try again in a few minutes.
+microcopy-018	app/api/inquiry/route.ts:28	microcopy	all	message	2	Invalid request
+microcopy-019	app/api/inquiry/route.ts:30	microcopy	all	message	2	Spam detected
+microcopy-020	app/api/inquiry/route.ts:32	microcopy	all	message	7	Submission too fast. Please take your time.
+microcopy-021	app/api/inquiry/route.ts:42	microcopy	all	message	8	Email is not configured. Please try again later.
+microcopy-022	app/api/inquiry/route.ts:52	microcopy	all	message	7	Failed to send. Please try again later.
+microcopy-023	app/api/inquiry/route.ts:56	microcopy	all	message	7	Failed to send. Please try again later.
+microcopy-024	app/blog/[slug]/page.tsx:113	microcopy	all	label	1	← Back
+microcopy-025	app/blog/[slug]/page.tsx:141	microcopy	all	tooltip	2	Listen to "{…}"
+microcopy-026	app/blog/[slug]/page.tsx:170	microcopy	all	text	1	Updated {…}
+microcopy-027	app/blog/[slug]/page.tsx:228	microcopy	all	label	3	← Back to Blog
+microcopy-028	app/blog/page.tsx:28	microcopy	all	text	11	An archive of earlier writing. The current work is in projects.
+microcopy-029	app/blog/page.tsx:38	microcopy	all	heading	1	Writing
+microcopy-030	app/blog/page.tsx:39	microcopy	all	text	7	Posts on AI, agents and building software.
+microcopy-031	app/blog/page.tsx:42	microcopy	all	text	6	j/k move · Enter open · Esc back
+microcopy-032	app/blog/page.tsx:43	microcopy	all	aria	4	Close and return home
+microcopy-033	app/blog/page.tsx:49	microcopy	all	text	3	No posts yet.
+microcopy-034	app/blog/page.tsx:63	microcopy	all	text	1	{…} post{…}
+microcopy-035	app/not-found.tsx:21	microcopy	all	heading	3	404: nothing here
+microcopy-036	app/not-found.tsx:22	microcopy	all	text	6	The page moved, or never existed.
+microcopy-037	app/not-found.tsx:25	microcopy	all	aria	4	Close and return home
+microcopy-038	app/not-found.tsx:32	microcopy	all	label	1	~ home
+microcopy-039	app/not-found.tsx:35	microcopy	all	label	1	projects
+microcopy-040	app/projects/[slug]/page.tsx:92	microcopy	all	label	2	← all projects
+microcopy-041	app/projects/[slug]/page.tsx:104	microcopy	all	text	1	For {…}
+microcopy-042	app/projects/[slug]/page.tsx:109	microcopy	all	aria	1	Stack
+microcopy-043	app/projects/[slug]/page.tsx:133	microcopy	all	label	2	← all projects
+microcopy-044	app/projects/[slug]/page.tsx:136	microcopy	all	text	2	next project
+microcopy-045	app/projects/page.tsx:32	microcopy	all	heading	1	Projects
+microcopy-046	app/projects/page.tsx:33	microcopy	all	text	8	What I build, and who it is for.
+microcopy-047	app/projects/page.tsx:36	microcopy	all	text	6	j/k move · Enter open · Esc back
+microcopy-048	app/projects/page.tsx:37	microcopy	all	aria	4	Close and return home
+microcopy-049	app/projects/page.tsx:47	microcopy	all	text	1	{…} project{…}
+microcopy-050	components/blog/AutoPostAudio.tsx:47	microcopy	all	tooltip	2	Listen to "{…}"
+microcopy-051	components/blog/PostCard.tsx:17	microcopy	all	text	1	~/blog/{…}
+microcopy-052	components/home/NavTree.tsx:71	microcopy	all	aria	1	Collapse {…}
+microcopy-053	components/home/NavTree.tsx:71	microcopy	all	aria	1	Expand {…}
+microcopy-054	components/home/NavTree.tsx:91	microcopy	all	label	1	└── {…} more
+microcopy-055	components/home/NavTree.tsx:135	microcopy	all	heading	1	Contents
+microcopy-056	components/home/NavTree.tsx:139	microcopy	all	label	1	home
+microcopy-057	components/home/NavTree.tsx:160	microcopy	all	label	3	├── work with me →
+microcopy-058	components/home/NavTree.tsx:168	microcopy	all	label	1	contact
+microcopy-059	components/home/SectionRail.tsx:6	microcopy	all	label	1	top
+microcopy-060	components/home/SectionRail.tsx:7	microcopy	all	label	1	featured
+microcopy-061	components/home/SectionRail.tsx:8	microcopy	all	label	1	lab
+microcopy-062	components/home/SectionRail.tsx:9	microcopy	all	label	1	work
+microcopy-063	components/home/SectionRail.tsx:10	microcopy	all	label	1	writing
+microcopy-064	components/home/SectionRail.tsx:11	microcopy	all	label	1	contact
+microcopy-065	components/home/SectionRail.tsx:53	microcopy	all	aria	1	Sections
+microcopy-066	components/home/sections/ContactForm.tsx:79	microcopy	all	heading	1	Contact
+microcopy-067	components/home/sections/ContactForm.tsx:87	microcopy	all	field-label	3	Website (leave blank)
+microcopy-068	components/home/sections/ContactForm.tsx:102	microcopy	all	label	1	Name
+microcopy-069	components/home/sections/ContactForm.tsx:109	microcopy	all	placeholder	2	Your name
+microcopy-070	components/home/sections/ContactForm.tsx:113	microcopy	all	label	1	Email
+microcopy-071	components/home/sections/ContactForm.tsx:120	microcopy	all	placeholder	1	your.email@example.com
+microcopy-072	components/home/sections/ContactForm.tsx:124	microcopy	all	label	1	Message
+microcopy-073	components/home/sections/ContactForm.tsx:134	microcopy	all	placeholder	2	Your message...
+microcopy-074	components/home/sections/ContactForm.tsx:186	microcopy	all	label	1	Sending...
+microcopy-075	components/home/sections/ContactForm.tsx:186	microcopy	all	label	2	Send Message
+microcopy-076	components/home/sections/ContactForm.tsx:192	microcopy	all	text	3	✓ Message sent successfully!
+microcopy-077	components/home/sections/ContactForm.tsx:215	microcopy	all	aria	1	Twitter/X
+microcopy-078	components/home/sections/ContactForm.tsx:216	microcopy	all	tooltip	1	Twitter/X
+microcopy-079	components/home/sections/ContactForm.tsx:238	microcopy	all	aria	1	GitHub
+microcopy-080	components/home/sections/ContactForm.tsx:239	microcopy	all	tooltip	1	GitHub
+microcopy-081	components/home/sections/ContactForm.tsx:261	microcopy	all	aria	1	LinkedIn
+microcopy-082	components/home/sections/ContactForm.tsx:262	microcopy	all	tooltip	1	LinkedIn
+microcopy-083	components/layout/Polybar.tsx:39	microcopy	all	label	1	home
+microcopy-084	components/layout/Polybar.tsx:40	microcopy	all	label	1	projects
+microcopy-085	components/layout/Polybar.tsx:41	microcopy	all	label	1	lab
+microcopy-086	components/layout/Polybar.tsx:42	microcopy	all	label	1	blog
+microcopy-087	components/layout/Polybar.tsx:43	microcopy	all	label	3	work with me
+microcopy-088	components/layout/Polybar.tsx:44	microcopy	all	label	1	contact
+microcopy-089	components/layout/Polybar.tsx:62	microcopy	all	text	1	[DLEER]
+microcopy-090	components/layout/Polybar.tsx:65	microcopy	all	text	1	portfolio
+microcopy-091	components/layout/Polybar.tsx:68	microcopy	all	aria	1	Workspaces
+microcopy-092	components/layout/Polybar.tsx:91	microcopy	all	aria	2	Local time
+microcopy-093	components/layout/polybar/ThemeTray.tsx:12	microcopy	all	label	2	Tokyo Night
+microcopy-094	components/layout/polybar/ThemeTray.tsx:13	microcopy	all	label	1	Nord
+microcopy-095	components/layout/polybar/ThemeTray.tsx:14	microcopy	all	label	2	Solarized Light
+microcopy-096	components/layout/polybar/ThemeTray.tsx:29	microcopy	all	aria	1	Theme
+microcopy-097	components/layout/polybar/ThemeTray.tsx:35	microcopy	all	aria	1	{…} theme
+microcopy-098	components/layout/polybar/ThemeTray.tsx:44	microcopy	all	label	2	Accent color
+microcopy-099	components/layout/polybar/ThemeTray.tsx:66	microcopy	all	label	1	Wallpaper
+microcopy-100	components/layout/polybar/ThemeTray.tsx:82	microcopy	all	label	1	none
+microcopy-101	components/layout/polybar/ThemeTray.tsx:91	microcopy	all	label	1	orbs: {…}
+microcopy-102	components/layout/polybar/ThemeTray.tsx:92	microcopy	all	label	1	on
+microcopy-103	components/layout/polybar/ThemeTray.tsx:92	microcopy	all	label	1	off
+microcopy-104	components/layout/polybar/ThemeTray.tsx:98	microcopy	all	label	2	Keyboard shortcuts
+microcopy-105	components/layout/polybar/ThemeTray.tsx:101	microcopy	all	text	1	Tab
+microcopy-106	components/layout/polybar/ThemeTray.tsx:102	microcopy	all	text	12	move through links and buttons; the tile you are in lights up
+microcopy-107	components/layout/polybar/ThemeTray.tsx:103	microcopy	all	text	4	h j k l
+microcopy-108	components/layout/polybar/ThemeTray.tsx:104	microcopy	all	text	3	jump between tiles
+microcopy-109	components/layout/polybar/ThemeTray.tsx:105	microcopy	all	text	1	Esc
+microcopy-110	components/layout/polybar/ThemeTray.tsx:106	microcopy	all	text	5	close this; back to home
+microcopy-111	components/layout/polybar/ThemeTray.tsx:107	microcopy	all	text	3	j k Enter
+microcopy-112	components/layout/polybar/ThemeTray.tsx:108	microcopy	all	text	9	move and open in the /projects and /blog lists
+microcopy-113	components/mdx/Code.tsx:123	microcopy	all	aria	1	Copied!
+microcopy-114	components/mdx/Code.tsx:123	microcopy	all	aria	2	Copy code
+microcopy-115	components/mdx/Code.tsx:125	microcopy	all	label	1	✓ Copied
+microcopy-116	components/mdx/Code.tsx:125	microcopy	all	label	1	Copy
+microcopy-117	components/mdx/PostAudio.tsx:201	microcopy	all	text	2	{…} (Audio Edition)
+microcopy-118	components/mdx/PostAudio.tsx:252	microcopy	all	aria	1	Pause
+microcopy-119	components/mdx/PostAudio.tsx:252	microcopy	all	aria	1	Play
+microcopy-120	components/mdx/PostAudio.tsx:346	microcopy	all	aria	1	Seek
+microcopy-121	components/mdx/PostAudio.tsx:400	microcopy	all	aria	2	Playback speed: {…}×
+microcopy-122	components/mdx/PostAudio.tsx:426	microcopy	all	aria	2	Download audio
+microcopy-123	components/mdx/PostAudio.tsx:427	microcopy	all	tooltip	2	Download audio
+microcopy-124	components/mdx/PostAudio.tsx:455	microcopy	all	label	1	Transcript
+microcopy-125	components/mdx/PostAudio.tsx:457	microcopy	all	aria	2	View transcript
+microcopy-126	components/mdx/PostAudio.tsx:458	microcopy	all	tooltip	2	View transcript
+microcopy-127	components/mdx/Terminal.tsx:72	microcopy	all	aria	1	Copied!
+microcopy-128	components/mdx/Terminal.tsx:72	microcopy	all	aria	2	Copy code
+microcopy-129	components/mdx/Terminal.tsx:74	microcopy	all	label	1	✓ Copied
+microcopy-130	components/mdx/Terminal.tsx:74	microcopy	all	label	1	Copy
+microcopy-131	components/mdx/Window.tsx:65	microcopy	all	aria	1	Copied!
+microcopy-132	components/mdx/Window.tsx:65	microcopy	all	aria	2	Copy code
+microcopy-133	components/mdx/Window.tsx:67	microcopy	all	label	1	✓ Copied
+microcopy-134	components/mdx/Window.tsx:67	microcopy	all	label	1	Copy
+microcopy-135	components/projects/LinkRow.tsx:8	microcopy	all	label	1	GitHub
+microcopy-136	components/projects/LinkRow.tsx:9	microcopy	all	label	1	Live
+microcopy-137	components/projects/MetricsRow.tsx:17	microcopy	all	text	1	updated
+microcopy-138	components/projects/ProjectCard.tsx:30	microcopy	all	option	1	updated {…}
+microcopy-139	components/projects/ProjectCard.tsx:37	microcopy	all	text	1	~/projects/{…}
+microcopy-140	components/projects/ProjectCard.tsx:43	microcopy	all	text	1	for {…}
+microcopy-141	components/projects/ProjectCard.tsx:55	microcopy	all	text	2	{…} more project{…}
+microcopy-142	components/projects/ProjectCard.tsx:59	microcopy	all	text	1	~/projects
+microcopy-143	components/projects/ProjectCard.tsx:68	microcopy	all	text	2	all projects →
+microcopy-144	components/projects/ProjectCover.tsx:28	microcopy	all	text	1	●●● ~/projects/{…}
+microcopy-145	components/projects/StatusChip.tsx:5	microcopy	all	label	1	production
+microcopy-146	components/projects/StatusChip.tsx:6	microcopy	all	label	1	beta
+microcopy-147	components/projects/StatusChip.tsx:7	microcopy	all	label	2	in development
+microcopy-148	components/projects/StatusChip.tsx:8	microcopy	all	label	2	coming soon
+microcopy-149	components/projects/StatusChip.tsx:9	microcopy	all	label	1	concept
+microcopy-150	components/tiles/content/ContactContent.tsx:68	microcopy	all	heading	1	Contact
+microcopy-151	components/tiles/content/ContactContent.tsx:73	microcopy	all	field-label	3	Website (leave blank)
+microcopy-152	components/tiles/content/ContactContent.tsx:88	microcopy	all	label	1	Name:
+microcopy-153	components/tiles/content/ContactContent.tsx:95	microcopy	all	placeholder	2	John Doe
+microcopy-154	components/tiles/content/ContactContent.tsx:99	microcopy	all	label	1	Email:
+microcopy-155	components/tiles/content/ContactContent.tsx:106	microcopy	all	placeholder	1	john@example.com
+microcopy-156	components/tiles/content/ContactContent.tsx:110	microcopy	all	label	1	Message:
+microcopy-157	components/tiles/content/ContactContent.tsx:120	microcopy	all	placeholder	3	Your message here...
+microcopy-158	components/tiles/content/ContactContent.tsx:156	microcopy	all	label	1	Sending...
+microcopy-159	components/tiles/content/ContactContent.tsx:156	microcopy	all	label	2	Send Message
+microcopy-160	components/tiles/content/ContactContent.tsx:162	microcopy	all	text	3	✓ Message sent successfully!
+microcopy-161	components/tiles/nav/LabDirectory.tsx:30	microcopy	all	label	1	telemetry
+microcopy-162	components/tiles/nav/LabDirectory.tsx:35	microcopy	all	label	1	threats
+microcopy-163	components/tiles/nav/LabDirectory.tsx:41	microcopy	all	label	1	├── lab/
+microcopy-164	components/tiles/nav/LabDirectory.tsx:56	microcopy	all	aria	2	Collapse lab
+microcopy-165	components/tiles/nav/LabDirectory.tsx:56	microcopy	all	aria	2	Expand lab
+microcopy-166	components/ui/ChoiceFields.tsx:24	microcopy	all	aria	1	required
+microcopy-167	components/ui/ChoiceFields.tsx:63	microcopy	all	option	2	Choose one
+microcopy-168	components/ui/FormField.tsx:104	microcopy	all	aria	1	required
+microcopy-169	components/ui/FormField.tsx:154	microcopy	all	text	1	{…} / {…} characters
+microcopy-170	hooks/useContactFormValidation.ts:45	microcopy	all	message	3	Name is required
+microcopy-171	hooks/useContactFormValidation.ts:49	microcopy	all	message	6	Name must be at least {…} characters
+microcopy-172	hooks/useContactFormValidation.ts:62	microcopy	all	message	3	Email is required
+microcopy-173	hooks/useContactFormValidation.ts:70	microcopy	all	message	4	Email must include @ symbol
+microcopy-174	hooks/useContactFormValidation.ts:73	microcopy	all	message	8	Email must include a domain (e.g., .com, .org)
+microcopy-175	hooks/useContactFormValidation.ts:76	microcopy	all	message	5	Email cannot start with @ symbol
+microcopy-176	hooks/useContactFormValidation.ts:79	microcopy	all	message	7	Email must include a domain after @ symbol
+microcopy-177	hooks/useContactFormValidation.ts:81	microcopy	all	message	6	Please enter a valid email address
+microcopy-178	hooks/useContactFormValidation.ts:94	microcopy	all	message	3	Message is required
+microcopy-179	hooks/useContactFormValidation.ts:98	microcopy	all	message	6	Message must be at least {…} characters
+microcopy-180	hooks/useContactFormValidation.ts:102	microcopy	all	message	5	Message must not exceed {…} characters
+microcopy-181	hooks/useContactFormValidation.ts:146	microcopy	all	message	6	Name must be at least {…} characters
+microcopy-182	hooks/useContactFormValidation.ts:153	microcopy	all	message	4	Email must include @ symbol
+microcopy-183	hooks/useContactFormValidation.ts:156	microcopy	all	message	8	Email must include a domain (e.g., .com, .org)
+microcopy-184	hooks/useContactFormValidation.ts:159	microcopy	all	message	5	Email cannot start with @ symbol
+microcopy-185	hooks/useContactFormValidation.ts:162	microcopy	all	message	7	Email must include a domain after @ symbol
+microcopy-186	hooks/useContactFormValidation.ts:164	microcopy	all	message	6	Please enter a valid email address
+microcopy-187	hooks/useContactFormValidation.ts:169	microcopy	all	message	6	Message must be at least {…} characters
+microcopy-188	hooks/useContactFormValidation.ts:172	microcopy	all	message	5	Message must not exceed {…} characters
+microcopy-189	lib/cover-text.ts:36	microcopy	all	heading	1	terminal
+microcopy-190	lib/cover-text.ts:36	microcopy	all	heading	1	code
+microcopy-191	lib/forms/inquiry-emails.tsx:55	microcopy	all	option	1	Updates
+microcopy-192	lib/forms/inquiry-emails.tsx:55	microcopy	all	option	8	Yes, email me about new tutorials and releases
+microcopy-193	lib/forms/inquiry-emails.tsx:66	microcopy	all	subject	1	[Inquiry] {…} | {…} | {…}
+microcopy-194	lib/forms/inquiry-emails.tsx:70	microcopy	all	heading	3	New inquiry from {…}
+microcopy-195	lib/forms/inquiry-emails.tsx:83	microcopy	all	text	7	Reply to this email to answer {…} directly.
+microcopy-196	lib/forms/inquiry-emails.tsx:102	microcopy	all	subject	2	Thanks, {…} here
+microcopy-197	lib/forms/inquiry-emails.tsx:107	microcopy	all	text	1	Hi {…},
+microcopy-198	lib/forms/inquiry-emails.tsx:108	microcopy	all	text	15	Thanks for writing. I read every inquiry myself and I'll reply within one business day.
+microcopy-199	lib/forms/inquiry-emails.tsx:110	microcopy	all	text	14	If you'd rather talk it through, pick a time for a free 20-minute call: {…}
+microcopy-200	lib/forms/inquiry-emails.tsx:119	microcopy	all	text	3	In the meantime:
+microcopy-201	lib/forms/inquiry-emails.tsx:131	microcopy	all	text	2	Talk soon, {…}
+microcopy-202	lib/forms/inquiry-options.ts:6	microcopy	all	option	2	Project Engineer
+microcopy-203	lib/forms/inquiry-options.ts:7	microcopy	all	option	2	Project Manager
+microcopy-204	lib/forms/inquiry-options.ts:8	microcopy	all	option	1	Superintendent
+microcopy-205	lib/forms/inquiry-options.ts:9	microcopy	all	option	3	VDC or innovation
+microcopy-206	lib/forms/inquiry-options.ts:10	microcopy	all	option	3	Operations or executive
+microcopy-207	lib/forms/inquiry-options.ts:11	microcopy	all	option	2	Owner's rep
+microcopy-208	lib/forms/inquiry-options.ts:12	microcopy	all	option	1	Other
+microcopy-209	lib/forms/inquiry-options.ts:16	microcopy	all	option	2	General contractor
+microcopy-210	lib/forms/inquiry-options.ts:17	microcopy	all	option	2	Specialty contractor
+microcopy-211	lib/forms/inquiry-options.ts:18	microcopy	all	option	4	Owner or owner's rep
+microcopy-212	lib/forms/inquiry-options.ts:19	microcopy	all	option	3	Architect or engineer
+microcopy-213	lib/forms/inquiry-options.ts:20	microcopy	all	option	2	Construction tech
+microcopy-214	lib/forms/inquiry-options.ts:21	microcopy	all	option	1	Other
+microcopy-215	lib/forms/inquiry-options.ts:25	microcopy	all	option	2	Project setup
+microcopy-216	lib/forms/inquiry-options.ts:26	microcopy	all	option	1	Training
+microcopy-217	lib/forms/inquiry-options.ts:27	microcopy	all	option	3	1:1 working session
+microcopy-218	lib/forms/inquiry-options.ts:28	microcopy	all	option	2	Custom skills
+microcopy-219	lib/forms/inquiry-options.ts:29	microcopy	all	option	3	AgentCM commercial license
+microcopy-220	lib/forms/inquiry-options.ts:30	microcopy	all	option	3	Not sure yet
+microcopy-221	lib/forms/inquiry-options.ts:33	microcopy	all	option	2	This month
+microcopy-222	lib/forms/inquiry-options.ts:33	microcopy	all	option	5	In 1 to 3 months
+microcopy-223	lib/forms/inquiry-options.ts:33	microcopy	all	option	2	Just exploring
+microcopy-224	lib/forms/inquiry-schema.ts:29	microcopy	all	message	7	Name must be at least 2 characters
+microcopy-225	lib/forms/inquiry-schema.ts:30	microcopy	all	message	6	Please enter a valid email address
+microcopy-226	lib/forms/inquiry-schema.ts:31	microcopy	all	message	3	Company is required
+microcopy-227	lib/forms/inquiry-schema.ts:32	microcopy	all	message	3	Choose your role
+microcopy-228	lib/forms/inquiry-schema.ts:33	microcopy	all	message	4	Choose your company type
+microcopy-229	lib/forms/inquiry-schema.ts:34	microcopy	all	message	4	Choose at least one
+microcopy-230	lib/forms/inquiry-schema.ts:35	microcopy	all	message	3	Choose a timeline
+microcopy-231	lib/forms/inquiry-schema.ts:39	microcopy	all	message	6	Message must be at least {…} characters
+microcopy-232	lib/forms/inquiry-schema.ts:40	microcopy	all	message	5	Message must not exceed {…} characters
+microcopy-233	lib/forms/inquiry-schema.ts:53	microcopy	all	message	4	Please check the form
+microcopy-234	lib/projects.ts:56	microcopy	all	text	2	{…} day{…} ago
+microcopy-235	lib/projects.ts:58	microcopy	all	text	2	{…} month{…} ago
+microcopy-236	lib/projects.ts:60	microcopy	all	text	2	{…} year{…} ago
+microcopy-237	lib/services.ts:31	microcopy	all	label	2	{…} on GitHub
 blog-001	content/blog/ai-productivity-terminal-agents/index.mdx:2	blog	peer	page-title	8	You Should Be Using Claude Code for Everything
 blog-002	content/blog/ai-productivity-terminal-agents/index.mdx:4	blog	peer	description	28	Stop copy-pasting into ChatGPT. Terminal AI agents like Claude Code and Codex CLI actually do the work while you focus on strategy. Here's why you're working too hard.
 blog-003	content/blog/ai-productivity-terminal-agents/index.mdx:12	blog	peer	paragraph	17	If you're still copy-pasting between ChatGPT and your work, you're living in 2023. Terminal agents are here.
@@ -1206,178 +1245,209 @@ lab-036	components/lab/LabFramedHeader.tsx:23	lab	peer	label	1	← Back
 lab-037	components/lab/LabFramedHeader.tsx:31	lab	peer	aria	2	Lab views
 lab-038	components/lab/LabFramedHeader.tsx:52	lab	peer	text	2	esc closes
 lab-039	components/lab/shared/LabAttribution.tsx:7	lab	peer	text	14	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0
-lab-040	components/lab/shared/LabStatusBadge.tsx:69	lab	peer	text	2	◇ demo data
-lab-041	components/lab/telemetry/HostCard.tsx:60	lab	peer	text	1	power
-lab-042	components/lab/telemetry/HostCard.tsx:65	lab	peer	text	1	cpu
-lab-043	components/lab/telemetry/HostCard.tsx:70	lab	peer	text	1	mem
-lab-044	components/lab/telemetry/HostCard.tsx:74	lab	peer	text	1	inlet
-lab-045	components/lab/telemetry/HostCard.tsx:78	lab	peer	text	1	exhaust
-lab-046	components/lab/telemetry/HostCard.tsx:81	lab	peer	text	1	Δt {…}
-lab-047	components/lab/telemetry/HostCard.tsx:81	lab	peer	tooltip	4	airflow: exhaust minus inlet
-lab-048	components/lab/telemetry/HostCard.tsx:87	lab	peer	text	1	fan
-lab-049	components/lab/telemetry/HostCard.tsx:89	lab	peer	text	2	psu in
-lab-050	components/lab/telemetry/HostCard.tsx:93	lab	peer	text	1	pool
-lab-051	components/lab/telemetry/HostCard.tsx:96	lab	peer	text	1	{…} / {…} TB
-lab-052	components/lab/telemetry/HostCard.tsx:104	lab	peer	text	1	plex
-lab-053	components/lab/telemetry/HostCard.tsx:110	lab	peer	text	1	{…} transcoding
-lab-054	components/lab/telemetry/LabExtras.tsx:48	lab	peer	text	3	≈ {…} at this draw
-lab-055	components/lab/telemetry/LabExtras.tsx:96	lab	peer	text	1	transcoding
-lab-056	components/lab/telemetry/LabExtras.tsx:96	lab	peer	tooltip	13	the Quadro's video encoder is busy (a load, not a count of streams)
-lab-057	components/lab/telemetry/LabExtras.tsx:106	lab	peer	text	1	healthy
-lab-058	components/lab/telemetry/LabExtras.tsx:106	lab	peer	text	1	degraded
-lab-059	components/lab/telemetry/LabExtras.tsx:134	lab	peer	label	1	nas
-lab-060	components/lab/telemetry/LabExtras.tsx:135	lab	peer	text	1	pool
-lab-061	components/lab/telemetry/LabExtras.tsx:139	lab	peer	text	1	{…} / {…} TB
-lab-062	components/lab/telemetry/LabExtras.tsx:149	lab	peer	text	1	read
-lab-063	components/lab/telemetry/LabExtras.tsx:154	lab	peer	text	1	write
-lab-064	components/lab/telemetry/LabExtras.tsx:159	lab	peer	text	2	ARC hit
-lab-065	components/lab/telemetry/LabExtras.tsx:170	lab	peer	label	1	ci
-lab-066	components/lab/telemetry/LabExtras.tsx:171	lab	peer	text	1	runners
-lab-067	components/lab/telemetry/LabExtras.tsx:172	lab	peer	text	1	{…} online
-lab-068	components/lab/telemetry/LabExtras.tsx:173	lab	peer	text	1	busy
-lab-069	components/lab/telemetry/LabExtras.tsx:175	lab	peer	text	1	{…} now
-lab-070	components/lab/telemetry/LabExtras.tsx:178	lab	peer	text	2	24 h
-lab-071	components/lab/telemetry/LabExtras.tsx:179	lab	peer	text	1	{…} runner-hours
-lab-072	components/lab/telemetry/LabExtras.tsx:182	lab	peer	text	1	queue
-lab-073	components/lab/telemetry/LabExtras.tsx:183	lab	peer	text	3	oldest job waiting {…}
-lab-074	components/lab/telemetry/LabHowItWorks.tsx:22	lab	peer	heading	3	how this works
-lab-075	components/lab/telemetry/LabHowItWorks.tsx:29	lab	peer	text	61	Nothing at home serves this page. Two small programs on the homelab push JSON documents to a private bucket on a timer; this site reads them with a read-only token, on the server, checks every key against a schema, and caches them, so most visitors are answered by the edge. When the pushes stop, the badge says so. The full story →
-lab-076	components/lab/telemetry/LivePanel.tsx:35	lab	peer	aria	4	Lab, last 10 minutes
-lab-077	components/lab/telemetry/LivePanel.tsx:37	lab	peer	heading	1	Last {…}
-lab-078	components/lab/telemetry/LivePanel.tsx:38	lab	peer	heading	2	10 minutes
-lab-079	components/lab/telemetry/LivePanel.tsx:42	lab	peer	text	14	The live feed is offline; the 24 h charts above still show the day.
-lab-080	components/lab/telemetry/LivePanel.tsx:58	lab	peer	text	2	lab power {…}
-lab-081	components/lab/telemetry/LivePanel.tsx:73	lab	peer	tooltip	3	CPU by host
-lab-082	components/lab/telemetry/LivePanel.tsx:84	lab	peer	tooltip	2	GPU utilisation
-lab-083	components/lab/telemetry/LivePanel.tsx:112	lab	peer	text	1	{…}, 0–100 %
-lab-084	components/lab/telemetry/TelemetryPage.tsx:52	lab	peer	aria	2	Lab telemetry
-lab-085	components/lab/telemetry/TelemetryPage.tsx:54	lab	peer	tooltip	1	~/lab
-lab-086	components/lab/telemetry/TelemetryPage.tsx:66	lab	peer	text	29	Three PowerEdge servers in my homelab, live: power from each server's iDRAC, load from Prometheus. Pushed every 30 s; nothing at home accepts a connection to serve this page.
-lab-087	components/lab/telemetry/TelemetryPage.tsx:71	lab	peer	text	1	loading…
-lab-088	components/lab/telemetry/TelemetryPage.tsx:72	lab	peer	text	2	lab offline
-lab-089	components/lab/telemetry/TelemetryPage.tsx:81	lab	peer	text	4	at the wall, now
-lab-090	components/lab/telemetry/TelemetryPage.tsx:88	lab	peer	text	1	kWh
-lab-091	components/lab/telemetry/TelemetryPage.tsx:94	lab	peer	text	3	last 24 h
-lab-092	components/lab/telemetry/TelemetryPage.tsx:98	lab	peer	text	2	hosts up
-lab-093	components/lab/telemetry/TelemetryPage.tsx:103	lab	peer	text	5	lab power, last 24 h
-lab-094	components/lab/telemetry/TelemetryPage.tsx:154	lab	peer	text	3	* ≈ $ per 24 h: {…}.
-lab-095	components/lab/telemetry/TelemetryPage.tsx:165	lab	peer	text	7	❯ honeypot: {…} events in 24 h from {…} countries
-lab-096	components/lab/telemetry/TelemetryPage.tsx:172	lab	peer	label	1	~/lab/threats →
-lab-097	components/lab/telemetry/TelemetryPhone.tsx:23	lab	peer	text	1	loading…
-lab-098	components/lab/telemetry/TelemetryPhone.tsx:24	lab	peer	text	2	lab offline
-lab-099	components/lab/telemetry/TelemetryPhone.tsx:32	lab	peer	text	4	at the wall, now
-lab-100	components/lab/telemetry/TelemetryPhone.tsx:38	lab	peer	text	3	{…} last 24 h
-lab-101	components/lab/telemetry/TelemetryPhone.tsx:43	lab	peer	text	2	{…}/{…} hosts up
-lab-102	components/lab/telemetry/TelemetryPhone.tsx:53	lab	peer	text	4	power, last 24 h
-lab-103	components/lab/telemetry/TelemetryPhone.tsx:69	lab	peer	text	1	cpu
-lab-104	components/lab/telemetry/TelemetryPhone.tsx:71	lab	peer	text	1	mem
-lab-105	components/lab/telemetry/TelemetryPhone.tsx:79	lab	peer	option	1	exhaust {…}
-lab-106	components/lab/telemetry/TelemetryPhone.tsx:79	lab	peer	option	1	Δt {…}
-lab-107	components/lab/telemetry/TelemetryPhone.tsx:102	lab	peer	aria	1	GPUs
-lab-108	components/lab/telemetry/TelemetryPhone.tsx:110	lab	peer	text	2	enc {…} · dec {…}
-lab-109	components/lab/telemetry/TelemetryPhone.tsx:110	lab	peer	tooltip	4	video encoder / decoder load
-lab-110	components/lab/telemetry/TelemetryPhone.tsx:132	lab	peer	text	3	* ≈ $ per 24 h: {…}.
-lab-111	components/lab/telemetry/TelemetryPhone.tsx:139	lab	peer	text	2	honeypot · {…} events
-lab-112	components/lab/telemetry/TelemetryPhone.tsx:140	lab	peer	label	1	threats →
-lab-113	components/lab/telemetry/TelemetryTables.tsx:22	lab	peer	table-cell	1	host
-lab-114	components/lab/telemetry/TelemetryTables.tsx:23	lab	peer	table-cell	1	power
-lab-115	components/lab/telemetry/TelemetryTables.tsx:24	lab	peer	table-cell	1	cpu
-lab-116	components/lab/telemetry/TelemetryTables.tsx:25	lab	peer	table-cell	1	mem
-lab-117	components/lab/telemetry/TelemetryTables.tsx:26	lab	peer	table-cell	1	air
-lab-118	components/lab/telemetry/TelemetryTables.tsx:26	lab	peer	tooltip	7	inlet → exhaust; Δt is exhaust minus inlet
-lab-119	components/lab/telemetry/TelemetryTables.tsx:40	lab	peer	text	2	fan {…} · psu {…}
-lab-120	components/lab/telemetry/TelemetryTables.tsx:57	lab	peer	text	1	Δt {…}
-lab-121	components/lab/telemetry/TelemetryTables.tsx:73	lab	peer	text	1	○ down
-lab-122	components/lab/telemetry/TelemetryTables.tsx:102	lab	peer	table-cell	1	gpu
-lab-123	components/lab/telemetry/TelemetryTables.tsx:103	lab	peer	table-cell	1	in
-lab-124	components/lab/telemetry/TelemetryTables.tsx:104	lab	peer	table-cell	1	util
-lab-125	components/lab/telemetry/TelemetryTables.tsx:105	lab	peer	table-cell	1	vram
-lab-126	components/lab/telemetry/TelemetryTables.tsx:108	lab	peer	table-cell	1	enc
-lab-127	components/lab/telemetry/TelemetryTables.tsx:108	lab	peer	tooltip	4	video encoder load (NVENC)
-lab-128	components/lab/telemetry/TelemetryTables.tsx:109	lab	peer	table-cell	1	dec
-lab-129	components/lab/telemetry/TelemetryTables.tsx:109	lab	peer	tooltip	4	video decoder load (NVDEC)
-lab-130	components/lab/telemetry/TelemetryTables.tsx:112	lab	peer	table-cell	1	enc/dec
-lab-131	components/lab/telemetry/TelemetryTables.tsx:112	lab	peer	tooltip	6	video encoder / decoder load (NVENC / NVDEC)
-lab-132	components/lab/telemetry/TelemetryTables.tsx:116	lab	peer	table-cell	1	power
-lab-133	components/lab/telemetry/TelemetryTables.tsx:117	lab	peer	table-cell	1	temp
-lab-134	components/lab/telemetry/TelemetryTables.tsx:118	lab	peer	table-cell	3	util, 24 h
-lab-135	components/lab/telemetry/TelemetryTables.tsx:119	lab	peer	table-cell	3	enc, 24 h
-lab-136	components/lab/telemetry/TelemetryTile.tsx:44	lab	peer	aria	2	Lab telemetry
-lab-137	components/lab/telemetry/TelemetryTile.tsx:46	lab	peer	tooltip	1	~/lab/telemetry
-lab-138	components/lab/telemetry/TelemetryTile.tsx:54	lab	peer	text	14	Three PowerEdge servers in my homelab, live. Power is read from each server's iDRAC.
-lab-139	components/lab/telemetry/TelemetryTile.tsx:58	lab	peer	text	1	loading…
-lab-140	components/lab/telemetry/TelemetryTile.tsx:59	lab	peer	text	2	lab offline
-lab-141	components/lab/telemetry/TelemetryTile.tsx:68	lab	peer	text	4	at the wall, now
-lab-142	components/lab/telemetry/TelemetryTile.tsx:72	lab	peer	text	3	last 24 h
-lab-143	components/lab/telemetry/TelemetryTile.tsx:77	lab	peer	text	1	hosts
-lab-144	components/lab/telemetry/TelemetryTile.tsx:78	lab	peer	text	1	{…} up
-lab-145	components/lab/telemetry/TelemetryTile.tsx:88	lab	peer	text	4	power, last 24 h
-lab-146	components/lab/telemetry/TelemetryTile.tsx:101	lab	peer	text	7	power by host, 24 h · same scale
-lab-147	components/lab/telemetry/TelemetryTile.tsx:112	lab	peer	label	3	full page → /lab
-lab-148	components/lab/telemetry/TelemetryTile.tsx:116	lab	peer	label	4	honeypot: {…} events / 24 h →
-lab-149	components/lab/telemetry/TelemetryTile.tsx:146	lab	peer	text	2	history unavailable
-lab-150	components/lab/threats/CategoryLegend.tsx:32	lab	peer	aria	4	Filter by attack type
-lab-151	components/lab/threats/GlobeSlot.tsx:70	lab	peer	label	2	■ stop globe
-lab-152	components/lab/threats/GlobeSlot.tsx:98	lab	peer	label	1	▶ ./render-globe
-lab-153	components/lab/threats/GlobeSlot.tsx:102	lab	peer	text	3	WebGL not available
-lab-154	components/lab/threats/GlobeSlot.tsx:102	lab	peer	text	8	loads the 3D map (about {…} KB) on tap
-lab-155	components/lab/threats/GlobeSlot.tsx:114	lab	peer	text	10	Live map: {…} attacks in the last 24 hours from {…} countries
-lab-156	components/lab/threats/GlobeSlot.tsx:123	lab	peer	text	3	live feed paused
-lab-157	components/lab/threats/stats/Activity.tsx:20	lab	peer	text	4	what intruders did · sessions
-lab-158	components/lab/threats/stats/Activity.tsx:43	lab	peer	table-cell	1	id
-lab-159	components/lab/threats/stats/Activity.tsx:44	lab	peer	table-cell	1	hits
-lab-160	components/lab/threats/stats/Activity.tsx:47	lab	peer	table-cell	1	sources
-lab-161	components/lab/threats/stats/Activity.tsx:77	lab	peer	text	2	malware pushed
-lab-162	components/lab/threats/stats/Activity.tsx:83	lab	peer	table-cell	1	sha256
-lab-163	components/lab/threats/stats/Activity.tsx:84	lab	peer	table-cell	1	via
-lab-164	components/lab/threats/stats/Activity.tsx:85	lab	peer	table-cell	2	first seen
-lab-165	components/lab/threats/stats/Activity.tsx:87	lab	peer	text	1	lookups
-lab-166	components/lab/threats/stats/Activity.tsx:106	lab	peer	label	1	VirusTotal
-lab-167	components/lab/threats/stats/Activity.tsx:109	lab	peer	label	1	MalwareBazaar
-lab-168	components/lab/threats/stats/Activity.tsx:127	lab	peer	text	2	ai agents
-lab-169	components/lab/threats/stats/Activity.tsx:130	lab	peer	text	1	suspected
-lab-170	components/lab/threats/stats/Activity.tsx:133	lab	peer	text	1	likely
-lab-171	components/lab/threats/stats/Activity.tsx:136	lab	peer	text	22	Sessions that followed an instruction planted where only an AI agent would act on it. Likely: it also answered at machine speed.
-lab-172	components/lab/threats/stats/Lists.tsx:14	lab	peer	text	2	top countries
-lab-173	components/lab/threats/stats/Lists.tsx:18	lab	peer	table-cell	1	country
-lab-174	components/lab/threats/stats/Lists.tsx:19	lab	peer	table-cell	1	share
-lab-175	components/lab/threats/stats/Lists.tsx:20	lab	peer	table-cell	1	events
-lab-176	components/lab/threats/stats/Lists.tsx:21	lab	peer	table-cell	1	sources
-lab-177	components/lab/threats/stats/Lists.tsx:34	lab	peer	table-cell	1	{…} src
-lab-178	components/lab/threats/stats/Lists.tsx:47	lab	peer	text	2	top networks
-lab-179	components/lab/threats/stats/Lists.tsx:51	lab	peer	table-cell	1	network
-lab-180	components/lab/threats/stats/Lists.tsx:52	lab	peer	table-cell	1	events
-lab-181	components/lab/threats/stats/Lists.tsx:53	lab	peer	table-cell	1	sources
-lab-182	components/lab/threats/stats/Lists.tsx:59	lab	peer	table-cell	1	AS{…} {…}
-lab-183	components/lab/threats/stats/Lists.tsx:83	lab	peer	text	1	attempts
-lab-184	components/lab/threats/stats/Lists.tsx:90	lab	peer	table-cell	1	none
-lab-185	components/lab/threats/stats/Lists.tsx:105	lab	peer	text	6	credentials tried · seen from 5+ sources
-lab-186	components/lab/threats/stats/Lists.tsx:118	lab	peer	text	6	top pairs · seen from 5+ sources
-lab-187	components/lab/threats/stats/Lists.tsx:122	lab	peer	table-cell	2	username / password
-lab-188	components/lab/threats/stats/Lists.tsx:123	lab	peer	table-cell	1	attempts
-lab-189	components/lab/threats/stats/StatBox.tsx:20	lab	peer	text	6	none in the last 24 h
-lab-190	components/lab/threats/stats/Summary.tsx:23	lab	peer	label	3	last 24 hours
-lab-191	components/lab/threats/stats/Summary.tsx:32	lab	peer	text	4	events / hour, 24 h
-lab-192	components/lab/threats/stats/Summary.tsx:44	lab	peer	text	3	last 24 h
-lab-193	components/lab/threats/stats/Summary.tsx:47	lab	peer	label	5	last 24 hours, part 1
-lab-194	components/lab/threats/stats/Summary.tsx:55	lab	peer	label	5	last 24 hours, part 2
-lab-195	components/lab/threats/stats/Summary.tsx:70	lab	peer	text	12	events / hour by category · -24 h → now · each row its own scale
-lab-196	components/lab/threats/ThreatFeed.tsx:71	lab	peer	text	1	honeypot
-lab-197	components/lab/threats/ThreatGlobe.tsx:214	lab	peer	text	4	globe failed to load
-lab-198	components/lab/threats/ThreatGlobe.tsx:214	lab	peer	text	4	loading the 3D map…
-lab-199	components/lab/threats/ThreatsPage.tsx:40	lab	peer	aria	3	Lab threat map
-lab-200	components/lab/threats/ThreatsPage.tsx:42	lab	peer	tooltip	1	~/lab/threats
-lab-201	components/lab/threats/ThreatsPage.tsx:50	lab	peer	text	31	A honeypot I run on a small cloud VM, plus decoy paths on this site. Every arc is a real attack from {…}. No IP addresses are shown. How it is built →
-lab-202	components/lab/threats/ThreatsPage.tsx:59	lab	peer	text	1	loading…
-lab-203	components/lab/threats/ThreatsPage.tsx:60	lab	peer	text	2	honeynet offline
-lab-204	components/lab/threats/ThreatsTile.tsx:29	lab	peer	aria	3	Lab threat map
-lab-205	components/lab/threats/ThreatsTile.tsx:31	lab	peer	tooltip	1	~/lab/threats
-lab-206	components/lab/threats/ThreatsTile.tsx:39	lab	peer	text	21	A honeypot I run on a small cloud VM. Every arc is a real attack from {…}. No IP addresses are shown.
-lab-207	components/lab/threats/ThreatsTile.tsx:44	lab	peer	text	1	loading…
-lab-208	components/lab/threats/ThreatsTile.tsx:45	lab	peer	text	2	honeynet offline
-lab-209	components/lab/threats/ThreatsTile.tsx:55	lab	peer	text	6	last 24 h · tap to filter
-lab-210	components/lab/threats/ThreatsTile.tsx:69	lab	peer	text	4	$ journalctl -u honeynet -f
-lab-211	components/lab/threats/ThreatsTile.tsx:74	lab	peer	label	3	full page → /lab/threats
+lab-040	components/lab/shared/LabStatusBadge.tsx:55	lab	peer	text	2	as of {…}
+lab-041	components/lab/shared/LabStatusBadge.tsx:69	lab	peer	text	2	◇ demo data
+lab-042	components/lab/telemetry/HostCard.tsx:60	lab	peer	text	1	power
+lab-043	components/lab/telemetry/HostCard.tsx:65	lab	peer	text	1	cpu
+lab-044	components/lab/telemetry/HostCard.tsx:70	lab	peer	text	1	mem
+lab-045	components/lab/telemetry/HostCard.tsx:74	lab	peer	text	1	inlet
+lab-046	components/lab/telemetry/HostCard.tsx:78	lab	peer	text	1	exhaust
+lab-047	components/lab/telemetry/HostCard.tsx:81	lab	peer	text	1	Δt {…}
+lab-048	components/lab/telemetry/HostCard.tsx:81	lab	peer	tooltip	4	airflow: exhaust minus inlet
+lab-049	components/lab/telemetry/HostCard.tsx:87	lab	peer	text	1	fan
+lab-050	components/lab/telemetry/HostCard.tsx:89	lab	peer	text	2	psu in
+lab-051	components/lab/telemetry/HostCard.tsx:93	lab	peer	text	1	pool
+lab-052	components/lab/telemetry/HostCard.tsx:96	lab	peer	text	1	{…} / {…} TB
+lab-053	components/lab/telemetry/HostCard.tsx:104	lab	peer	text	1	plex
+lab-054	components/lab/telemetry/HostCard.tsx:110	lab	peer	text	1	{…} transcoding
+lab-055	components/lab/telemetry/LabExtras.tsx:48	lab	peer	text	3	≈ {…} at this draw
+lab-056	components/lab/telemetry/LabExtras.tsx:62	lab	peer	text	2	{…} targets up
+lab-057	components/lab/telemetry/LabExtras.tsx:69	lab	peer	text	2	{…} disks healthy
+lab-058	components/lab/telemetry/LabExtras.tsx:70	lab	peer	text	2	hottest disk {…}
+lab-059	components/lab/telemetry/LabExtras.tsx:96	lab	peer	text	1	transcoding
+lab-060	components/lab/telemetry/LabExtras.tsx:96	lab	peer	tooltip	13	the Quadro's video encoder is busy (a load, not a count of streams)
+lab-061	components/lab/telemetry/LabExtras.tsx:106	lab	peer	text	1	healthy
+lab-062	components/lab/telemetry/LabExtras.tsx:106	lab	peer	text	1	degraded
+lab-063	components/lab/telemetry/LabExtras.tsx:134	lab	peer	label	1	nas
+lab-064	components/lab/telemetry/LabExtras.tsx:135	lab	peer	text	1	pool
+lab-065	components/lab/telemetry/LabExtras.tsx:139	lab	peer	text	1	{…} / {…} TB
+lab-066	components/lab/telemetry/LabExtras.tsx:149	lab	peer	text	1	read
+lab-067	components/lab/telemetry/LabExtras.tsx:154	lab	peer	text	1	write
+lab-068	components/lab/telemetry/LabExtras.tsx:159	lab	peer	text	2	ARC hit
+lab-069	components/lab/telemetry/LabExtras.tsx:170	lab	peer	label	1	ci
+lab-070	components/lab/telemetry/LabExtras.tsx:171	lab	peer	text	1	runners
+lab-071	components/lab/telemetry/LabExtras.tsx:172	lab	peer	text	1	{…} online
+lab-072	components/lab/telemetry/LabExtras.tsx:173	lab	peer	text	1	busy
+lab-073	components/lab/telemetry/LabExtras.tsx:175	lab	peer	text	1	{…} now
+lab-074	components/lab/telemetry/LabExtras.tsx:178	lab	peer	text	2	24 h
+lab-075	components/lab/telemetry/LabExtras.tsx:179	lab	peer	text	1	{…} runner-hours
+lab-076	components/lab/telemetry/LabExtras.tsx:182	lab	peer	text	1	queue
+lab-077	components/lab/telemetry/LabExtras.tsx:183	lab	peer	text	3	oldest job waiting {…}
+lab-078	components/lab/telemetry/LabHowItWorks.tsx:22	lab	peer	heading	3	how this works
+lab-079	components/lab/telemetry/LabHowItWorks.tsx:29	lab	peer	text	61	Nothing at home serves this page. Two small programs on the homelab push JSON documents to a private bucket on a timer; this site reads them with a read-only token, on the server, checks every key against a schema, and caches them, so most visitors are answered by the edge. When the pushes stop, the badge says so. The full story →
+lab-080	components/lab/telemetry/LivePanel.tsx:35	lab	peer	aria	4	Lab, last 10 minutes
+lab-081	components/lab/telemetry/LivePanel.tsx:37	lab	peer	heading	1	Last {…}
+lab-082	components/lab/telemetry/LivePanel.tsx:38	lab	peer	heading	2	10 minutes
+lab-083	components/lab/telemetry/LivePanel.tsx:42	lab	peer	text	14	The live feed is offline; the 24 h charts above still show the day.
+lab-084	components/lab/telemetry/LivePanel.tsx:58	lab	peer	text	2	lab power {…}
+lab-085	components/lab/telemetry/LivePanel.tsx:73	lab	peer	tooltip	3	CPU by host
+lab-086	components/lab/telemetry/LivePanel.tsx:84	lab	peer	tooltip	2	GPU utilisation
+lab-087	components/lab/telemetry/LivePanel.tsx:112	lab	peer	text	1	{…}, 0–100 %
+lab-088	components/lab/telemetry/LivePanel.tsx:151	lab	peer	text	4	{…}, last {…} minutes: no data
+lab-089	components/lab/telemetry/LivePanel.tsx:152	lab	peer	text	5	{…}, last {…} minutes: between {…} and {…}, latest {…}
+lab-090	components/lab/telemetry/TelemetryPage.tsx:52	lab	peer	aria	2	Lab telemetry
+lab-091	components/lab/telemetry/TelemetryPage.tsx:54	lab	peer	tooltip	1	~/lab
+lab-092	components/lab/telemetry/TelemetryPage.tsx:66	lab	peer	text	29	Three PowerEdge servers in my homelab, live: power from each server's iDRAC, load from Prometheus. Pushed every 30 s; nothing at home accepts a connection to serve this page.
+lab-093	components/lab/telemetry/TelemetryPage.tsx:71	lab	peer	text	1	loading…
+lab-094	components/lab/telemetry/TelemetryPage.tsx:72	lab	peer	text	2	lab offline
+lab-095	components/lab/telemetry/TelemetryPage.tsx:81	lab	peer	text	4	at the wall, now
+lab-096	components/lab/telemetry/TelemetryPage.tsx:88	lab	peer	text	1	kWh
+lab-097	components/lab/telemetry/TelemetryPage.tsx:94	lab	peer	text	3	last 24 h
+lab-098	components/lab/telemetry/TelemetryPage.tsx:98	lab	peer	text	2	hosts up
+lab-099	components/lab/telemetry/TelemetryPage.tsx:103	lab	peer	text	5	lab power, last 24 h
+lab-100	components/lab/telemetry/TelemetryPage.tsx:154	lab	peer	text	3	* ≈ $ per 24 h: {…}.
+lab-101	components/lab/telemetry/TelemetryPage.tsx:165	lab	peer	text	7	❯ honeypot: {…} events in 24 h from {…} countries
+lab-102	components/lab/telemetry/TelemetryPage.tsx:172	lab	peer	label	1	~/lab/threats →
+lab-103	components/lab/telemetry/TelemetryPage.tsx:191	lab	peer	text	8	Lab power, last 24 hours: between {…} and {…}, latest {…}
+lab-104	components/lab/telemetry/TelemetryPhone.tsx:23	lab	peer	text	1	loading…
+lab-105	components/lab/telemetry/TelemetryPhone.tsx:24	lab	peer	text	2	lab offline
+lab-106	components/lab/telemetry/TelemetryPhone.tsx:32	lab	peer	text	4	at the wall, now
+lab-107	components/lab/telemetry/TelemetryPhone.tsx:38	lab	peer	text	3	{…} last 24 h
+lab-108	components/lab/telemetry/TelemetryPhone.tsx:43	lab	peer	text	2	{…}/{…} hosts up
+lab-109	components/lab/telemetry/TelemetryPhone.tsx:53	lab	peer	text	4	power, last 24 h
+lab-110	components/lab/telemetry/TelemetryPhone.tsx:69	lab	peer	text	1	cpu
+lab-111	components/lab/telemetry/TelemetryPhone.tsx:71	lab	peer	text	1	mem
+lab-112	components/lab/telemetry/TelemetryPhone.tsx:79	lab	peer	option	1	exhaust {…}
+lab-113	components/lab/telemetry/TelemetryPhone.tsx:79	lab	peer	option	1	Δt {…}
+lab-114	components/lab/telemetry/TelemetryPhone.tsx:102	lab	peer	aria	1	GPUs
+lab-115	components/lab/telemetry/TelemetryPhone.tsx:110	lab	peer	text	2	enc {…} · dec {…}
+lab-116	components/lab/telemetry/TelemetryPhone.tsx:110	lab	peer	tooltip	4	video encoder / decoder load
+lab-117	components/lab/telemetry/TelemetryPhone.tsx:132	lab	peer	text	3	* ≈ $ per 24 h: {…}.
+lab-118	components/lab/telemetry/TelemetryPhone.tsx:139	lab	peer	text	2	honeypot · {…} events
+lab-119	components/lab/telemetry/TelemetryPhone.tsx:140	lab	peer	label	1	threats →
+lab-120	components/lab/telemetry/TelemetryTables.tsx:22	lab	peer	table-cell	1	host
+lab-121	components/lab/telemetry/TelemetryTables.tsx:23	lab	peer	table-cell	1	power
+lab-122	components/lab/telemetry/TelemetryTables.tsx:24	lab	peer	table-cell	1	cpu
+lab-123	components/lab/telemetry/TelemetryTables.tsx:25	lab	peer	table-cell	1	mem
+lab-124	components/lab/telemetry/TelemetryTables.tsx:26	lab	peer	table-cell	1	air
+lab-125	components/lab/telemetry/TelemetryTables.tsx:26	lab	peer	tooltip	7	inlet → exhaust; Δt is exhaust minus inlet
+lab-126	components/lab/telemetry/TelemetryTables.tsx:40	lab	peer	text	2	fan {…} · psu {…}
+lab-127	components/lab/telemetry/TelemetryTables.tsx:57	lab	peer	text	1	Δt {…}
+lab-128	components/lab/telemetry/TelemetryTables.tsx:73	lab	peer	text	1	○ down
+lab-129	components/lab/telemetry/TelemetryTables.tsx:102	lab	peer	table-cell	1	gpu
+lab-130	components/lab/telemetry/TelemetryTables.tsx:103	lab	peer	table-cell	1	in
+lab-131	components/lab/telemetry/TelemetryTables.tsx:104	lab	peer	table-cell	1	util
+lab-132	components/lab/telemetry/TelemetryTables.tsx:105	lab	peer	table-cell	1	vram
+lab-133	components/lab/telemetry/TelemetryTables.tsx:108	lab	peer	table-cell	1	enc
+lab-134	components/lab/telemetry/TelemetryTables.tsx:108	lab	peer	tooltip	4	video encoder load (NVENC)
+lab-135	components/lab/telemetry/TelemetryTables.tsx:109	lab	peer	table-cell	1	dec
+lab-136	components/lab/telemetry/TelemetryTables.tsx:109	lab	peer	tooltip	4	video decoder load (NVDEC)
+lab-137	components/lab/telemetry/TelemetryTables.tsx:112	lab	peer	table-cell	1	enc/dec
+lab-138	components/lab/telemetry/TelemetryTables.tsx:112	lab	peer	tooltip	6	video encoder / decoder load (NVENC / NVDEC)
+lab-139	components/lab/telemetry/TelemetryTables.tsx:116	lab	peer	table-cell	1	power
+lab-140	components/lab/telemetry/TelemetryTables.tsx:117	lab	peer	table-cell	1	temp
+lab-141	components/lab/telemetry/TelemetryTables.tsx:118	lab	peer	table-cell	3	util, 24 h
+lab-142	components/lab/telemetry/TelemetryTables.tsx:119	lab	peer	table-cell	3	enc, 24 h
+lab-143	components/lab/telemetry/TelemetryTile.tsx:44	lab	peer	aria	2	Lab telemetry
+lab-144	components/lab/telemetry/TelemetryTile.tsx:46	lab	peer	tooltip	1	~/lab/telemetry
+lab-145	components/lab/telemetry/TelemetryTile.tsx:54	lab	peer	text	14	Three PowerEdge servers in my homelab, live. Power is read from each server's iDRAC.
+lab-146	components/lab/telemetry/TelemetryTile.tsx:58	lab	peer	text	1	loading…
+lab-147	components/lab/telemetry/TelemetryTile.tsx:59	lab	peer	text	2	lab offline
+lab-148	components/lab/telemetry/TelemetryTile.tsx:68	lab	peer	text	4	at the wall, now
+lab-149	components/lab/telemetry/TelemetryTile.tsx:72	lab	peer	text	3	last 24 h
+lab-150	components/lab/telemetry/TelemetryTile.tsx:77	lab	peer	text	1	hosts
+lab-151	components/lab/telemetry/TelemetryTile.tsx:78	lab	peer	text	1	{…} up
+lab-152	components/lab/telemetry/TelemetryTile.tsx:88	lab	peer	text	4	power, last 24 h
+lab-153	components/lab/telemetry/TelemetryTile.tsx:101	lab	peer	text	7	power by host, 24 h · same scale
+lab-154	components/lab/telemetry/TelemetryTile.tsx:112	lab	peer	label	3	full page → /lab
+lab-155	components/lab/telemetry/TelemetryTile.tsx:116	lab	peer	label	4	honeypot: {…} events / 24 h →
+lab-156	components/lab/telemetry/TelemetryTile.tsx:146	lab	peer	text	2	history unavailable
+lab-157	components/lab/threats/CategoryLegend.tsx:32	lab	peer	aria	4	Filter by attack type
+lab-158	components/lab/threats/globe-layers.ts:70	lab	peer	text	2	{…} events · {…} sources
+lab-159	components/lab/threats/GlobeSlot.tsx:70	lab	peer	label	2	■ stop globe
+lab-160	components/lab/threats/GlobeSlot.tsx:98	lab	peer	label	1	▶ ./render-globe
+lab-161	components/lab/threats/GlobeSlot.tsx:102	lab	peer	text	3	WebGL not available
+lab-162	components/lab/threats/GlobeSlot.tsx:102	lab	peer	text	8	loads the 3D map (about {…} KB) on tap
+lab-163	components/lab/threats/GlobeSlot.tsx:114	lab	peer	text	10	Live map: {…} attacks in the last 24 hours from {…} countries
+lab-164	components/lab/threats/GlobeSlot.tsx:123	lab	peer	text	3	live feed paused
+lab-165	components/lab/threats/stats/Activity.tsx:20	lab	peer	text	4	what intruders did · sessions
+lab-166	components/lab/threats/stats/Activity.tsx:43	lab	peer	table-cell	1	id
+lab-167	components/lab/threats/stats/Activity.tsx:44	lab	peer	table-cell	1	hits
+lab-168	components/lab/threats/stats/Activity.tsx:47	lab	peer	table-cell	1	sources
+lab-169	components/lab/threats/stats/Activity.tsx:77	lab	peer	text	2	malware pushed
+lab-170	components/lab/threats/stats/Activity.tsx:83	lab	peer	table-cell	1	sha256
+lab-171	components/lab/threats/stats/Activity.tsx:84	lab	peer	table-cell	1	via
+lab-172	components/lab/threats/stats/Activity.tsx:85	lab	peer	table-cell	2	first seen
+lab-173	components/lab/threats/stats/Activity.tsx:87	lab	peer	text	1	lookups
+lab-174	components/lab/threats/stats/Activity.tsx:106	lab	peer	label	1	VirusTotal
+lab-175	components/lab/threats/stats/Activity.tsx:109	lab	peer	label	1	MalwareBazaar
+lab-176	components/lab/threats/stats/Activity.tsx:127	lab	peer	text	2	ai agents
+lab-177	components/lab/threats/stats/Activity.tsx:130	lab	peer	text	1	suspected
+lab-178	components/lab/threats/stats/Activity.tsx:133	lab	peer	text	1	likely
+lab-179	components/lab/threats/stats/Activity.tsx:136	lab	peer	text	22	Sessions that followed an instruction planted where only an AI agent would act on it. Likely: it also answered at machine speed.
+lab-180	components/lab/threats/stats/Lists.tsx:14	lab	peer	text	2	top countries
+lab-181	components/lab/threats/stats/Lists.tsx:18	lab	peer	table-cell	1	country
+lab-182	components/lab/threats/stats/Lists.tsx:19	lab	peer	table-cell	1	share
+lab-183	components/lab/threats/stats/Lists.tsx:20	lab	peer	table-cell	1	events
+lab-184	components/lab/threats/stats/Lists.tsx:21	lab	peer	table-cell	1	sources
+lab-185	components/lab/threats/stats/Lists.tsx:34	lab	peer	table-cell	1	{…} src
+lab-186	components/lab/threats/stats/Lists.tsx:47	lab	peer	text	2	top networks
+lab-187	components/lab/threats/stats/Lists.tsx:51	lab	peer	table-cell	1	network
+lab-188	components/lab/threats/stats/Lists.tsx:52	lab	peer	table-cell	1	events
+lab-189	components/lab/threats/stats/Lists.tsx:53	lab	peer	table-cell	1	sources
+lab-190	components/lab/threats/stats/Lists.tsx:59	lab	peer	table-cell	1	AS{…} {…}
+lab-191	components/lab/threats/stats/Lists.tsx:83	lab	peer	text	1	attempts
+lab-192	components/lab/threats/stats/Lists.tsx:90	lab	peer	table-cell	1	none
+lab-193	components/lab/threats/stats/Lists.tsx:105	lab	peer	text	6	credentials tried · seen from 5+ sources
+lab-194	components/lab/threats/stats/Lists.tsx:118	lab	peer	text	6	top pairs · seen from 5+ sources
+lab-195	components/lab/threats/stats/Lists.tsx:122	lab	peer	table-cell	2	username / password
+lab-196	components/lab/threats/stats/Lists.tsx:123	lab	peer	table-cell	1	attempts
+lab-197	components/lab/threats/stats/StatBox.tsx:20	lab	peer	text	6	none in the last 24 h
+lab-198	components/lab/threats/stats/Summary.tsx:23	lab	peer	label	3	last 24 hours
+lab-199	components/lab/threats/stats/Summary.tsx:32	lab	peer	text	4	events / hour, 24 h
+lab-200	components/lab/threats/stats/Summary.tsx:44	lab	peer	text	3	last 24 h
+lab-201	components/lab/threats/stats/Summary.tsx:47	lab	peer	label	5	last 24 hours, part 1
+lab-202	components/lab/threats/stats/Summary.tsx:55	lab	peer	label	5	last 24 hours, part 2
+lab-203	components/lab/threats/stats/Summary.tsx:70	lab	peer	text	12	events / hour by category · -24 h → now · each row its own scale
+lab-204	components/lab/threats/ThreatFeed.tsx:71	lab	peer	text	1	honeypot
+lab-205	components/lab/threats/ThreatGlobe.tsx:214	lab	peer	text	4	globe failed to load
+lab-206	components/lab/threats/ThreatGlobe.tsx:214	lab	peer	text	4	loading the 3D map…
+lab-207	components/lab/threats/ThreatsPage.tsx:40	lab	peer	aria	3	Lab threat map
+lab-208	components/lab/threats/ThreatsPage.tsx:42	lab	peer	tooltip	1	~/lab/threats
+lab-209	components/lab/threats/ThreatsPage.tsx:50	lab	peer	text	31	A honeypot I run on a small cloud VM, plus decoy paths on this site. Every arc is a real attack from {…}. No IP addresses are shown. How it is built →
+lab-210	components/lab/threats/ThreatsPage.tsx:59	lab	peer	text	1	loading…
+lab-211	components/lab/threats/ThreatsPage.tsx:60	lab	peer	text	2	honeynet offline
+lab-212	components/lab/threats/ThreatsTile.tsx:29	lab	peer	aria	3	Lab threat map
+lab-213	components/lab/threats/ThreatsTile.tsx:31	lab	peer	tooltip	1	~/lab/threats
+lab-214	components/lab/threats/ThreatsTile.tsx:39	lab	peer	text	21	A honeypot I run on a small cloud VM. Every arc is a real attack from {…}. No IP addresses are shown.
+lab-215	components/lab/threats/ThreatsTile.tsx:44	lab	peer	text	1	loading…
+lab-216	components/lab/threats/ThreatsTile.tsx:45	lab	peer	text	2	honeynet offline
+lab-217	components/lab/threats/ThreatsTile.tsx:55	lab	peer	text	6	last 24 h · tap to filter
+lab-218	components/lab/threats/ThreatsTile.tsx:69	lab	peer	text	4	$ journalctl -u honeynet -f
+lab-219	components/lab/threats/ThreatsTile.tsx:74	lab	peer	label	3	full page → /lab/threats
+lab-220	lib/lab/format.ts:111	lab	peer	text	2	{…} min ago
+lab-221	lib/lab/format.ts:118	lab	peer	text	2	{…} min ago
+lab-222	lib/lab/format.ts:119	lab	peer	text	3	{…} h {…} min ago
+lab-223	lib/lab/names.ts:7	lab	peer	text	2	NAS · media
+lab-224	lib/lab/names.ts:8	lab	peer	text	2	GPU · inference
+lab-225	lib/lab/names.ts:9	lab	peer	text	2	apps · CI
+lab-226	lib/lab/names.ts:13	lab	peer	text	12	Puget Sound Energy residential rate, $0.2056/kWh; excludes the basic charge and taxes
+lab-227	lib/lab/names.ts:17	lab	peer	text	18	Current draw × Puget Sound Energy's residential rate (${…}/kWh, Schedule 7 plus riders; excludes the basic charge and tax).
+lab-228	lib/lab/names.ts:36	lab	peer	text	17	a probe of a port where nothing listens, or a connection that never tried to log in
+lab-229	lib/lab/names.ts:37	lab	peer	text	5	failed SSH or Telnet logins
+lab-230	lib/lab/names.ts:38	lab	peer	text	16	an HTTP request matching an exploit or scanner rule, or a hit on a decoy path
+lab-231	lib/lab/names.ts:39	lab	peer	text	7	a successful (fake) login followed by commands
+lab-232	lib/lab/names.ts:40	lab	peer	text	12	a file pushed to the honeypot, or a command that fetches one
+lab-233	lib/lab/names.ts:41	lab	peer	text	12	a session or request that followed an instruction planted for AI agents
+lab-234	lib/lab/names.ts:45	lab	peer	label	4	looked around the system
+lab-235	lib/lab/names.ts:46	lab	peer	label	3	changed a password
+lab-236	lib/lab/names.ts:47	lab	peer	label	4	planted an SSH key
+lab-237	lib/lab/names.ts:48	lab	peer	label	4	added a cron job
+lab-238	lib/lab/names.ts:49	lab	peer	label	4	tried to download something
+lab-239	lib/lab/names.ts:50	lab	peer	label	3	started a miner
+lab-240	lib/lab/names.ts:51	lab	peer	label	3	dropped a bot
+lab-241	lib/lab/names.ts:52	lab	peer	label	4	cleaned up after itself
+lab-242	lib/lab/names.ts:53	lab	peer	label	1	other
 template-defaults-001	config/portfolio.config.ts:19	template-defaults	peer	heading	2	Your Name
 template-defaults-002	config/portfolio.config.ts:21	template-defaults	peer	heading	4	Hi, I'm [Your Name]
 template-defaults-003	config/portfolio.config.ts:22	template-defaults	peer	heading	3	Your Professional Title

@@ -19,16 +19,16 @@ rewrite (docs/COPY_REVIEW.md, phase 1). Phase 5 reruns the same script; these ar
 | --- | ---: | ---: | ---: | ---: | ---: |
 | home | 24 | 88 | 7 | 7.7 | 8.0 |
 | metadata | 21 | 129 | 13 | 8.2 | 7.1 |
-| services | 84 | 655 | 57 | 9.6 | 4.9 |
+| services | 86 | 666 | 59 | 9.5 | 4.9 |
 | construction-projects | 70 | 720 | 45 | 12.8 | 6.1 |
 | projects | 189 | 1692 | 129 | 11.8 | 9.6 |
-| microcopy | 200 | 536 | 83 | 3.8 | 3.4 |
+| microcopy | 237 | 676 | 107 | 4.1 | 3.8 |
 | blog | 447 | 3975 | 481 | 7.2 | 7.3 |
 | blog-drafts | 133 | 3827 | 239 | 14.8 | 6.6 |
-| lab | 211 | 649 | 122 | 3.8 | 2.3 |
+| lab | 242 | 818 | 144 | 4.2 | 2.6 |
 | template-defaults | 18 | 88 | 7 | 9.1 | 9.9 |
 | readme | 221 | 1716 | 112 | 11.3 | 9.2 |
-| **total** | **1618** | **14075** | | | |
+| **total** | **1688** | **14395** | | | |
 
 ## Pages
 
@@ -43,7 +43,7 @@ Grade target: 9 on `/`, `/construction`, `/projects/agentcm`, `/projects/claude-
 | `/blog/generative-engine-optimization-geo` | 107 | 881 | 97 | 7.5 | 8.4 | 12 |
 | `/blog/local-ai-prepping-2025` | 161 | 971 | 112 | 7.0 | 8.3 | 12 |
 | `/blog/why-ai-fails-on-construction-drawings` | 83 | 2451 | 149 | 14.9 | 6.3 | 12 |
-| `/construction` | 84 | 655 | 57 | 9.6 | 4.9 | 9 |
+| `/construction` | 86 | 666 | 59 | 9.5 | 4.9 | 9 |
 | `/projects/agent-state-machine` | 13 | 91 | 9 | 9.2 | 12.5 | 12 |
 | `/projects/agentcm` | 40 | 452 | 27 | 12.6 | 5.6 | 9 |
 | `/projects/claude-code-construction` | 30 | 268 | 18 | 13.1 | 6.8 | 9 |
@@ -78,7 +78,7 @@ Grade target: 9 on `/`, `/construction`, `/projects/agentcm`, `/projects/claude-
 
 ## Facts
 
-`docs/copy/facts.tsv` holds 817 facts (248 numbers, 0 dates, 569 names),
+`docs/copy/facts.tsv` holds 831 facts (250 numbers, 0 dates, 581 names),
 each with its page and first location. After a rewrite, `node scripts/copy/inventory.mjs --check-facts` lists any
 fact no longer on its page; one David approves dropping gets "dropped (approved YYYY-MM-DD)" in its status
 column. Claims with no number or name in them are judgment calls and go in the audit (phase 3).

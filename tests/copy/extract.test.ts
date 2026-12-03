@@ -63,6 +63,28 @@ describe('extractCode', () => {
       'option: Just exploring',
     ]);
   });
+
+  it('reads constants and maps named for copy, validators, subjects and built sentences', () => {
+    const source = [
+      "export const COST_NOTE = 'Residential rate, excludes taxes';",
+      "const LABEL: Record<S, string> = { soon: 'coming soon', live: 'production' };",
+      "const TEXT_SIZE = 'clamp(14px, 2cqw, 18px)';",
+      "const validateName = (v: string) => { if (!v) return 'Name is required'; return ''; };",
+      'const subject = `Thanks, ${me} here`;',
+      'const line = `${up} targets up`;',
+      'const file = `blog/${slug}.mp3`;',
+      'console.log(`Sent ${n} emails today`);',
+      'const cls = `${base} flex items-center`;',
+    ].join('\n');
+    expect(pick(extractCode('lib/x.ts', source))).toEqual([
+      'text: Residential rate, excludes taxes',
+      'label: coming soon',
+      'label: production',
+      'message: Name is required',
+      'subject: Thanks, {…} here',
+      'text: {…} targets up',
+    ]);
+  });
 });
 
 describe('extractBody', () => {

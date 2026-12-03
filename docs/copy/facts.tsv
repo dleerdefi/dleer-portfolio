@@ -258,561 +258,575 @@ F0256	/projects/token-economy-simulator	name	Monte Carlo	1	content/projects/toke
 F0257	/projects/token-economy-simulator	number	4	1	content/projects/token-economy-simulator/index.mdx:18	iswap V2 price discovery mechanics, and 4-phase market lifecycle modeling. Produc	
 F0258	/projects/token-economy-simulator	number	$50M+	1	content/projects/token-economy-simulator/index.mdx:18	ing. Production tool that has prevented $50M+ in launch failures through comprehensiv	
 F0259	/projects/token-economy-simulator	name	Uniswap V2	1	content/projects/token-economy-simulator/index.mdx:18	whales, market makers, team/insiders), Uniswap V2 price discovery mechanics, and 4-phase	
-F0260	app/api/contact/route.ts	number	2	1	app/api/contact/route.ts:70	Name must be at least 2 characters	
-F0261	app/api/contact/route.ts	number	5000	1	app/api/contact/route.ts:98	Message must not exceed 5000 characters	
-F0262	app/api/contact/route.ts	number	10	1	app/api/contact/route.ts:108	Message must be at least 10 characters	
-F0263	app/api/contact/route.ts	name	Contact	1	app/api/contact/route.ts:128	Portfolio Contact:	
-F0264	app/blog/page.tsx	name	Enter	1	app/blog/page.tsx:42	j/k move · Enter open · Esc back	
-F0265	app/blog/page.tsx	name	Esc	1	app/blog/page.tsx:42	j/k move · Enter open · Esc back	
-F0266	app/not-found.tsx	number	404	1	app/not-found.tsx:21	404: nothing here	
-F0267	app/projects/page.tsx	name	Enter	1	app/projects/page.tsx:36	j/k move · Enter open · Esc back	
-F0268	app/projects/page.tsx	name	Esc	1	app/projects/page.tsx:36	j/k move · Enter open · Esc back	
-F0269	components/home/sections/ContactForm.tsx	name	Message	1	components/home/sections/ContactForm.tsx:192	✓ Message sent successfully!	
-F0270	components/layout/Polybar.tsx	name	DLEER	1	components/layout/Polybar.tsx:62	[DLEER]	
-F0271	components/layout/polybar/ThemeTray.tsx	name	Enter	1	components/layout/polybar/ThemeTray.tsx:107	j k Enter	
-F0272	components/tiles/content/ContactContent.tsx	name	Doe	1	components/tiles/content/ContactContent.tsx:95	John Doe	
-F0273	components/tiles/content/ContactContent.tsx	name	Message	1	components/tiles/content/ContactContent.tsx:162	✓ Message sent successfully!	
-F0274	lib/forms/inquiry-emails.tsx	number	20	1	lib/forms/inquiry-emails.tsx:110	talk it through, pick a time for a free 20-minute call:	
-F0275	lib/forms/inquiry-options.ts	number	1	3	lib/forms/inquiry-options.ts:27	1:1 working session	
-F0276	lib/forms/inquiry-options.ts	number	3	1	lib/forms/inquiry-options.ts:33	In 1 to 3 months	
-F0277	lib/forms/inquiry-schema.ts	number	2	1	lib/forms/inquiry-schema.ts:29	Name must be at least 2 characters	
-F0278	/blog/ai-productivity-terminal-agents	name	ChatGPT	3	content/blog/ai-productivity-terminal-agents/index.mdx:4	Stop copy-pasting into ChatGPT. Terminal AI agents like Claude Code an	
-F0279	/blog/ai-productivity-terminal-agents	name	Claude Code	7	content/blog/ai-productivity-terminal-agents/index.mdx:4	g into ChatGPT. Terminal AI agents like Claude Code and Codex CLI actually do the work whil	
-F0280	/blog/ai-productivity-terminal-agents	name	Codex CLI	5	content/blog/ai-productivity-terminal-agents/index.mdx:4	Terminal AI agents like Claude Code and Codex CLI actually do the work while you focus on	
-F0281	/blog/ai-productivity-terminal-agents	number	2023	1	content/blog/ai-productivity-terminal-agents/index.mdx:12	ChatGPT and your work, you're living in 2023. Terminal agents are here.	
-F0282	/blog/ai-productivity-terminal-agents	number	10	2	content/blog/ai-productivity-terminal-agents/index.mdx:35	This is 10 context switches for one fix. Your brai	
-F0283	/blog/ai-productivity-terminal-agents	name	Anthropic	2	content/blog/ai-productivity-terminal-agents/index.mdx:39	aduate from chat to agent. Claude Code (Anthropic) and Codex CLI (OpenAI) are terminal-na	
-F0284	/blog/ai-productivity-terminal-agents	name	OpenAI	1	content/blog/ai-productivity-terminal-agents/index.mdx:39	Claude Code (Anthropic) and Codex CLI (OpenAI) are terminal-native tools that read fi	
-F0285	/blog/ai-productivity-terminal-agents	name	File Access	1	content/blog/ai-productivity-terminal-agents/index.mdx:45	Direct File Access: Both agents read and modify your local	
-F0286	/blog/ai-productivity-terminal-agents	name	MCP	3	content/blog/ai-productivity-terminal-agents/index.mdx:45	local files directly. Claude Code uses MCP servers for full system access. Codex d	
-F0287	/blog/ai-productivity-terminal-agents	name	Codex	6	content/blog/ai-productivity-terminal-agents/index.mdx:45	ses MCP servers for full system access. Codex directly interacts with your file syste	
-F0288	/blog/ai-productivity-terminal-agents	name	Input	1	content/blog/ai-productivity-terminal-agents/index.mdx:47	Multimodal Input: Claude analyzes text and visual elemen	
-F0289	/blog/ai-productivity-terminal-agents	name	Claude	4	content/blog/ai-productivity-terminal-agents/index.mdx:47	Multimodal Input: Claude analyzes text and visual elements in PD	
-F0290	/blog/ai-productivity-terminal-agents	name	PDFs	2	content/blog/ai-productivity-terminal-agents/index.mdx:47	de analyzes text and visual elements in PDFs. Codex uses the flag for visual analysi	
-F0291	/blog/ai-productivity-terminal-agents	name	Search	1	content/blog/ai-productivity-terminal-agents/index.mdx:49	Web Search: Both include real-time web search. No	
-F0292	/blog/ai-productivity-terminal-agents	name	Integration	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	Tool Integration: Claude's MCP protocol connects to Goog	
-F0293	/blog/ai-productivity-terminal-agents	name	Google Workspace	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	tion: Claude's MCP protocol connects to Google Workspace, Slack, Jira. Codex supports similar in	
-F0294	/blog/ai-productivity-terminal-agents	name	Slack	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	protocol connects to Google Workspace, Slack, Jira. Codex supports similar integrati	
-F0295	/blog/ai-productivity-terminal-agents	name	Jira	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	ol connects to Google Workspace, Slack, Jira. Codex supports similar integrations.	
-F0296	/blog/ai-productivity-terminal-agents	name	Spotify	1	content/blog/ai-productivity-terminal-agents/index.mdx:71	Two minutes. Done. If you can install Spotify, you can install this.	
-F0297	/blog/ai-productivity-terminal-agents	name	Excel	1	content/blog/ai-productivity-terminal-agents/index.mdx:75	ng these "coding tools" is like calling Excel a "calculator." The skills AI needs for	
-F0298	/blog/ai-productivity-terminal-agents	name	I/O	1	content/blog/ai-productivity-terminal-agents/index.mdx:75	tor." The skills AI needs for code—file I/O, web access, logic—are the exact skills	
-F0299	/blog/ai-productivity-terminal-agents	name	Chat Fails	3	content/blog/ai-productivity-terminal-agents/index.mdx:87	Why Chat Fails: Can't seamleslly navigate your files,	
-F0300	/blog/ai-productivity-terminal-agents	name	Solution	3	content/blog/ai-productivity-terminal-agents/index.mdx:89	Agent Solution:	
-F0301	/blog/ai-productivity-terminal-agents	name	AND	1	content/blog/ai-productivity-terminal-agents/index.mdx:94	Reads text AND charts from all files	
-F0302	/blog/ai-productivity-terminal-agents	name	PDF	2	content/blog/ai-productivity-terminal-agents/index.mdx:100	ta.csv, generate visualizations, create PDF report"	
-F0303	/blog/ai-productivity-terminal-agents	name	Python	1	content/blog/ai-productivity-terminal-agents/index.mdx:108	Creates Python analysis script	
-F0304	/blog/ai-productivity-terminal-agents	name	PROGRESS.md	1	content/blog/ai-productivity-terminal-agents/index.mdx:115	Task: "Draft team email using PROGRESS.md, Google Calendar, and ~/notes.txt"	
-F0305	/blog/ai-productivity-terminal-agents	name	Google Calendar	1	content/blog/ai-productivity-terminal-agents/index.mdx:115	k: "Draft team email using PROGRESS.md, Google Calendar, and ~/notes.txt"	
-F0306	/blog/ai-productivity-terminal-agents	name	API	1	content/blog/ai-productivity-terminal-agents/index.mdx:124	Queries calendar API	
-F0307	/blog/ai-productivity-terminal-agents	number	4.5	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
-F0308	/blog/ai-productivity-terminal-agents	number	4.1	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
-F0309	/blog/ai-productivity-terminal-agents	name	Claude Sonnet 4.5	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
-F0310	/blog/ai-productivity-terminal-agents	name	Opus 4.1	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
-F0311	/blog/ai-productivity-terminal-agents	name	GPT-5-Codex	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	GPT-5-Codex	
-F0312	/blog/ai-productivity-terminal-agents	number	90%	1	content/blog/ai-productivity-terminal-agents/index.mdx:134	Raw speed, 90% fewer tokens	
-F0313	/blog/ai-productivity-terminal-agents	name	For	1	content/blog/ai-productivity-terminal-agents/index.mdx:135	Best For	
-F0314	/blog/ai-productivity-terminal-agents	number	$20	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	$20/month Pro plan	
-F0315	/blog/ai-productivity-terminal-agents	name	Pro	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	$20/month Pro plan	
-F0316	/blog/ai-productivity-terminal-agents	name	ChatGPT Plus	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	Included with ChatGPT Plus	
-F0317	/blog/ai-productivity-terminal-agents	name	Access	1	content/blog/ai-productivity-terminal-agents/index.mdx:137	Local Access	
-F0318	/blog/ai-productivity-terminal-agents	number	25	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	uild a NES emulator: Codex built one in 25 minutes. From scratch. In C.	
-F0319	/blog/ai-productivity-terminal-agents	name	NES	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	Build a NES emulator: Codex built one in 25 minutes	
-F0320	/blog/ai-productivity-terminal-agents	name	C	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	Build a NES emulator: Codex built one in 25 minutes. From scrat	
-F0321	/blog/ai-productivity-terminal-agents	number	3,000	1	content/blog/ai-productivity-terminal-agents/index.mdx:161	Refactor 3,000 lines: User gave Codex a mess. Got back	
-F0322	/blog/ai-productivity-terminal-agents	number	1,000	1	content/blog/ai-productivity-terminal-agents/index.mdx:161	lines: User gave Codex a mess. Got back 1,000 clean lines. Working.	
-F0323	/blog/ai-productivity-terminal-agents	number	50	1	content/blog/ai-productivity-terminal-agents/index.mdx:163	Research synthesis: Claude analyzed 50 papers, cross-referenced findings, wrot	
-F0324	/blog/ai-productivity-terminal-agents	number	3	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
-F0325	/blog/ai-productivity-terminal-agents	number	2025	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
-F0326	/blog/ai-productivity-terminal-agents	name	David Leer	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
-F0327	/blog/ai-productivity-terminal-agents	name	November	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
-F0328	/blog/building-software-like-a-builder	number	$548	1	content/blog/building-software-like-a-builder/index.mdx:12	The $548 Million Lesson	
-F0329	/blog/building-software-like-a-builder	name	Silverdale	2	content/blog/building-software-like-a-builder/index.mdx:14	hip software on a muddy construction in Silverdale, Washington.	
-F0330	/blog/building-software-like-a-builder	name	Washington	1	content/blog/building-software-like-a-builder/index.mdx:14	on a muddy construction in Silverdale, Washington.	
-F0331	/blog/building-software-like-a-builder	name	WSU	2	content/blog/building-software-like-a-builder/index.mdx:16	Hanging the WSU flag on a tower crane at St. Michael Me	
-F0332	/blog/building-software-like-a-builder	name	St. Michael Medical Center	2	content/blog/building-software-like-a-builder/index.mdx:16	anging the WSU flag on a tower crane at St. Michael Medical Center in Silverdale, WA	
-F0333	/blog/building-software-like-a-builder	name	WA	1	content/blog/building-software-like-a-builder/index.mdx:16	. Michael Medical Center in Silverdale, WA	
-F0334	/blog/building-software-like-a-builder	number	$548 million	1	content/blog/building-software-like-a-builder/index.mdx:25	medical campus was built on a budget of $548 million. My job was coordinating the invisible	
-F0335	/blog/building-software-like-a-builder	name	Chief of Product	1	content/blog/building-software-like-a-builder/index.mdx:27	Today, as a Chief of Product who ships production code using AI, I w	
-F0336	/blog/building-software-like-a-builder	number	800	1	content/blog/building-software-like-a-builder/index.mdx:29	what you want, so you prompt an AI, get 800 lines of code in seconds, then spend tw	
-F0337	/blog/building-software-like-a-builder	name	Karpathy	1	content/blog/building-software-like-a-builder/index.mdx:29	Andrej Karpathy has a name for it: "vibe coding." You k	
-F0338	/blog/building-software-like-a-builder	number	$10	1	content/blog/building-software-like-a-builder/index.mdx:33	tion is sacred—it's where you catch the $10 problems before they become $10 million	
-F0339	/blog/building-software-like-a-builder	number	$10 million	1	content/blog/building-software-like-a-builder/index.mdx:33	tch the $10 problems before they become $10 million lawsuits. It's where every trade aligns	
-F0340	/blog/building-software-like-a-builder	number	5,000	1	content/blog/building-software-like-a-builder/index.mdx:35	rkflow." Martin Fowler's site dedicated 5,000 words to it.	
-F0341	/blog/building-software-like-a-builder	name	Spec-Driven Development	2	content/blog/building-software-like-a-builder/index.mdx:35	his approach is formally referred to as Spec-Driven Development. Anthropic built it into Claude Code. G	
-F0342	/blog/building-software-like-a-builder	name	Anthropic	1	content/blog/building-software-like-a-builder/index.mdx:35	referred to as Spec-Driven Development. Anthropic built it into Claude Code. GitHub calls	
-F0343	/blog/building-software-like-a-builder	name	Claude Code	2	content/blog/building-software-like-a-builder/index.mdx:35	en Development. Anthropic built it into Claude Code. GitHub calls it "the golden workflow."	
-F0344	/blog/building-software-like-a-builder	name	GitHub	1	content/blog/building-software-like-a-builder/index.mdx:35	t. Anthropic built it into Claude Code. GitHub calls it "the golden workflow." Martin	
-F0345	/blog/building-software-like-a-builder	name	Martin Fowler	2	content/blog/building-software-like-a-builder/index.mdx:35	GitHub calls it "the golden workflow." Martin Fowler's site dedicated 5,000 words to it.	
-F0346	/blog/building-software-like-a-builder	number	$3,100	1	content/blog/building-software-like-a-builder/index.mdx:39	eks with Cursor's help—just generated a $3,100 Vercel bill. For a todo app with 200 us	
-F0347	/blog/building-software-like-a-builder	number	200	2	content/blog/building-software-like-a-builder/index.mdx:39	$3,100 Vercel bill. For a todo app with 200 users.	
-F0348	/blog/building-software-like-a-builder	name	Next.js	1	content/blog/building-software-like-a-builder/index.mdx:39	th, a founder messaged me in panic. His Next.js app—built in two weeks with Cursor's he	
-F0349	/blog/building-software-like-a-builder	name	Cursor	3	content/blog/building-software-like-a-builder/index.mdx:39	His Next.js app—built in two weeks with Cursor's help—just generated a $3,100 Vercel b	
-F0350	/blog/building-software-like-a-builder	name	Vercel	1	content/blog/building-software-like-a-builder/index.mdx:39	h Cursor's help—just generated a $3,100 Vercel bill. For a todo app with 200 users.	
-F0351	/blog/building-software-like-a-builder	name	AI-generated	1	content/blog/building-software-like-a-builder/index.mdx:41	The culprit? His AI-generated code:	
-F0352	/blog/building-software-like-a-builder	name	API	2	content/blog/building-software-like-a-builder/index.mdx:43	API routes fetching entire tables into memo	
-F0353	/blog/building-software-like-a-builder	number	378,000	1	content/blog/building-software-like-a-builder/index.mdx:45	A sitemap.xml regenerating dynamically (378,000 requests = massive bandwidth)	
-F0354	/blog/building-software-like-a-builder	number	2x	1	content/blog/building-software-like-a-builder/index.mdx:49	ty. McKinsey claims AI makes developers 2x faster at "coding tasks." But speed was	
-F0355	/blog/building-software-like-a-builder	name	McKinsey	1	content/blog/building-software-like-a-builder/index.mdx:49	is vibe coding's illusion of velocity. McKinsey claims AI makes developers 2x faster at	
-F0356	/blog/building-software-like-a-builder	name	Orosz	1	content/blog/building-software-like-a-builder/index.mdx:49	speed was never the bottleneck. Gergely Orosz nails it: the real bottlenecks are clar	
-F0357	/blog/building-software-like-a-builder	number	7	1	content/blog/building-software-like-a-builder/index.mdx:53	GitLab found AI-assisted projects have 7-8x more code duplication. Google's rese	
-F0358	/blog/building-software-like-a-builder	number	16%	1	content/blog/building-software-like-a-builder/index.mdx:53	AI reproduces known vulnerabilities in 16% of generated functions.	
-F0359	/blog/building-software-like-a-builder	name	GitLab	1	content/blog/building-software-like-a-builder/index.mdx:53	w code that might work but doesn't fit. GitLab found AI-assisted projects have 7-8x mo	
-F0360	/blog/building-software-like-a-builder	name	AI-assisted	1	content/blog/building-software-like-a-builder/index.mdx:53	ight work but doesn't fit. GitLab found AI-assisted projects have 7-8x more code duplicatio	
-F0361	/blog/building-software-like-a-builder	name	Google	2	content/blog/building-software-like-a-builder/index.mdx:53	ojects have 7-8x more code duplication. Google's research shows AI reproduces known vu	
-F0362	/blog/building-software-like-a-builder	number	$5	1	content/blog/building-software-like-a-builder/index.mdx:55	g on quicksand. That founder moved to a $5/month VPS. Same app, 600x cheaper.	
-F0363	/blog/building-software-like-a-builder	number	600x	1	content/blog/building-software-like-a-builder/index.mdx:55	nder moved to a $5/month VPS. Same app, 600x cheaper.	
-F0364	/blog/building-software-like-a-builder	name	VPS	1	content/blog/building-software-like-a-builder/index.mdx:55	ksand. That founder moved to a $5/month VPS. Same app, 600x cheaper.	
-F0365	/blog/building-software-like-a-builder	number	80%	1	content/blog/building-software-like-a-builder/index.mdx:65	econstruction isn't optional—it's where 80% of the project's success is determined.	
-F0366	/blog/building-software-like-a-builder	name	Böckeler	1	content/blog/building-software-like-a-builder/index.mdx:74	Birgitta Böckeler, writing for Martin Fowler, calls it Sp	
-F0367	/blog/building-software-like-a-builder	name	NextAuth	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs Gr	
-F0368	/blog/building-software-like-a-builder	name	Clerk	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
-F0369	/blog/building-software-like-a-builder	name	Postgres	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
-F0370	/blog/building-software-like-a-builder	name	MySQL	1	content/blog/building-software-like-a-builder/index.mdx:81	e "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
-F0371	/blog/building-software-like-a-builder	name	REST	1	content/blog/building-software-like-a-builder/index.mdx:81	: NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
-F0372	/blog/building-software-like-a-builder	name	GraphQL	1	content/blog/building-software-like-a-builder/index.mdx:81	th vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
-F0373	/blog/building-software-like-a-builder	name	M1	2	content/blog/building-software-like-a-builder/index.mdx:85	u give AI a bounded problem: "Implement M1 from the spec: Google auth that persist	
-F0374	/blog/building-software-like-a-builder	number	$7 million	1	content/blog/building-software-like-a-builder/index.mdx:89	Sydney Opera House was supposed to cost $7 million and take four years. Without proper pre	
-F0375	/blog/building-software-like-a-builder	number	$102 million	1	content/blog/building-software-like-a-builder/index.mdx:89	Without proper preconstruction, it cost $102 million and took 14 years.	
-F0376	/blog/building-software-like-a-builder	number	14	1	content/blog/building-software-like-a-builder/index.mdx:89	truction, it cost $102 million and took 14 years.	
-F0377	/blog/building-software-like-a-builder	name	Sydney Opera House	3	content/blog/building-software-like-a-builder/index.mdx:89	s learned this lesson the hard way. The Sydney Opera House was supposed to cost $7 million and tak	
-F0378	/blog/building-software-like-a-builder	number	150	2	content/blog/building-software-like-a-builder/index.mdx:132	API returns 200 with user object within 150ms," you're forced to think about perfor	
-F0379	/blog/building-software-like-a-builder	name	OAuth	1	content/blog/building-software-like-a-builder/index.mdx:132	before writing code. When you document "OAuth only, no password storage," you prevent	
-F0380	/blog/building-software-like-a-builder	number	1	2	content/blog/building-software-like-a-builder/index.mdx:138	Phase 1: Spec It (Preconstruction)	
-F0381	/blog/building-software-like-a-builder	name	IDE	1	content/blog/building-software-like-a-builder/index.mdx:140	Don't touch your IDE. Open a markdown file. Write what succe	
-F0382	/blog/building-software-like-a-builder	name	Pro	1	content/blog/building-software-like-a-builder/index.mdx:148	Pro tip for non-technical founders: Use AI	
-F0383	/blog/building-software-like-a-builder	name	Claude	1	content/blog/building-software-like-a-builder/index.mdx:148	al founders: Use AI against itself. Get Claude to write a spec, then ask GPT-4 to tear	
-F0384	/blog/building-software-like-a-builder	name	GPT-4	1	content/blog/building-software-like-a-builder/index.mdx:148	f. Get Claude to write a spec, then ask GPT-4 to tear it apart like a cynical staff e	
-F0385	/blog/building-software-like-a-builder	name	AIs	1	content/blog/building-software-like-a-builder/index.mdx:148	nical staff engineer. The fight between AIs surfaces your unknown unknowns.	
-F0386	/blog/building-software-like-a-builder	number	2	1	content/blog/building-software-like-a-builder/index.mdx:151	Phase 2: Build It (Construction)	
-F0387	/blog/building-software-like-a-builder	number	3	2	content/blog/building-software-like-a-builder/index.mdx:178	Phase 3: Ship It (Post-Construction)	
-F0388	/blog/building-software-like-a-builder	number	99%	1	content/blog/building-software-like-a-builder/index.mdx:197	WebSockets? Somehow functioning. I was 99% done.	
-F0389	/blog/building-software-like-a-builder	name	WebSockets	1	content/blog/building-software-like-a-builder/index.mdx:197	ase auth? Working. Database? Connected. WebSockets? Somehow functioning. I was 99% done.	
-F0390	/blog/building-software-like-a-builder	name	Silicon Valley	1	content/blog/building-software-like-a-builder/index.mdx:215	problems you understand better than any Silicon Valley engineer—is your advantage. With the ri	
-F0391	/blog/building-software-like-a-builder	name	David Leer	1	content/blog/building-software-like-a-builder/index.mdx:221	By David Leer	
-F0392	/blog/generative-engine-optimization-geo	name	GEO	9	content/blog/generative-engine-optimization-geo/index.mdx:4	GEO guide: Structure for AI extraction, win	
-F0393	/blog/generative-engine-optimization-geo	name	ChatGPT	3	content/blog/generative-engine-optimization-geo/index.mdx:4	out, build brand encoding. Get cited by ChatGPT, Perplexity, Google AI. Templates inclu	
-F0394	/blog/generative-engine-optimization-geo	name	Perplexity	2	content/blog/generative-engine-optimization-geo/index.mdx:4	d brand encoding. Get cited by ChatGPT, Perplexity, Google AI. Templates included.	
-F0395	/blog/generative-engine-optimization-geo	name	Google	4	content/blog/generative-engine-optimization-geo/index.mdx:4	ding. Get cited by ChatGPT, Perplexity, Google AI. Templates included.	
-F0396	/blog/generative-engine-optimization-geo	name	SEO	8	content/blog/generative-engine-optimization-geo/index.mdx:12	SEO optimizes for clicks. GEO optimizes for	
-F0397	/blog/generative-engine-optimization-geo	number	1	5	content/blog/generative-engine-optimization-geo/index.mdx:14	ynthesized answer. Success isn't "rank #1"—it's "get cited by the model."	
-F0398	/blog/generative-engine-optimization-geo	name	SERP	2	content/blog/generative-engine-optimization-geo/index.mdx:14	ecades, SEO meant engineering pages for SERP position. Now AI collapses ten blue lin	
-F0399	/blog/generative-engine-optimization-geo	name	Generative Engine Optimization	2	content/blog/generative-engine-optimization-geo/index.mdx:16	Generative Engine Optimization (GEO): structuring content so AI includ	
-F0400	/blog/generative-engine-optimization-geo	name	PageRank	1	content/blog/generative-engine-optimization-geo/index.mdx:24	Hyperlinks & PageRank	
-F0401	/blog/generative-engine-optimization-geo	name	KPIs	1	content/blog/generative-engine-optimization-geo/index.mdx:28	KPIs	
-F0402	/blog/generative-engine-optimization-geo	name	CTR	1	content/blog/generative-engine-optimization-geo/index.mdx:28	Position, CTR, organic sessions	
-F0403	/blog/generative-engine-optimization-geo	number	10+	1	content/blog/generative-engine-optimization-geo/index.mdx:50	One query becomes 10+ searches. If you rank for "best CRM" bu	
-F0404	/blog/generative-engine-optimization-geo	name	CRM	3	content/blog/generative-engine-optimization-geo/index.mdx:50	mes 10+ searches. If you rank for "best CRM" but competitors own "CRM pricing," "CR	
-F0405	/blog/generative-engine-optimization-geo	name	HubSpot	1	content/blog/generative-engine-optimization-geo/index.mdx:50	own "CRM pricing," "CRM reviews," and "HubSpot alternatives," they win the synthesis.	
-F0406	/blog/generative-engine-optimization-geo	name	Generative Engine	1	content/blog/generative-engine-optimization-geo/index.mdx:53	How GEO optimizes content visibility in Generative Engine responses. The pizza website example sh	
-F0407	/blog/generative-engine-optimization-geo	name	AI-generated	1	content/blog/generative-engine-optimization-geo/index.mdx:53	ation techniques increase prominence in AI-generated answers.	
-F0408	/blog/generative-engine-optimization-geo	name	GEO Query Diagram	1	content/blog/generative-engine-optimization-geo/index.mdx:53	GEO Query Diagram showing how optimization improves conte	
-F0409	/blog/generative-engine-optimization-geo	name	Things	1	content/blog/generative-engine-optimization-geo/index.mdx:63	strategic content structuring—the same "Things to do in NY" query now prominently feat	
-F0410	/blog/generative-engine-optimization-geo	name	NY	1	content/blog/generative-engine-optimization-geo/index.mdx:63	t structuring—the same "Things to do in NY" query now prominently features the piz	
-F0411	/blog/generative-engine-optimization-geo	name	AI"—you're	1	content/blog/generative-engine-optimization-geo/index.mdx:67	You're not optimizing for "AI"—you're fighting two distinct battles:	
-F0412	/blog/generative-engine-optimization-geo	name	Front 1	1	content/blog/generative-engine-optimization-geo/index.mdx:69	Front 1 - Real-Time Citability	
-F0413	/blog/generative-engine-optimization-geo	name	Real-Time Citability	1	content/blog/generative-engine-optimization-geo/index.mdx:69	Front 1 - Real-Time Citability	
-F0414	/blog/generative-engine-optimization-geo	name	ChatGPT Search	1	content/blog/generative-engine-optimization-geo/index.mdx:70	Where: ChatGPT Search, Perplexity	
-F0415	/blog/generative-engine-optimization-geo	name	Bing	6	content/blog/generative-engine-optimization-geo/index.mdx:71	How: Live web search via Bing	
-F0416	/blog/generative-engine-optimization-geo	number	2	5	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
-F0417	/blog/generative-engine-optimization-geo	name	Front 2	2	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
-F0418	/blog/generative-engine-optimization-geo	name	Brand Encoding	1	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
-F0419	/blog/generative-engine-optimization-geo	name	GPT-4o API	1	content/blog/generative-engine-optimization-geo/index.mdx:75	Where: GPT-4o API, raw models	
-F0420	/blog/generative-engine-optimization-geo	name	PR	1	content/blog/generative-engine-optimization-geo/index.mdx:77	Win with: Unlinked brand mentions, PR, Wikipedia	
-F0421	/blog/generative-engine-optimization-geo	name	Wikipedia	2	content/blog/generative-engine-optimization-geo/index.mdx:77	Win with: Unlinked brand mentions, PR, Wikipedia	
-F0422	/blog/generative-engine-optimization-geo	name	LLMs	1	content/blog/generative-engine-optimization-geo/index.mdx:86	nger with AI visibility than backlinks. LLMs are semantic—a sentence saying "Accordi	
-F0423	/blog/generative-engine-optimization-geo	name	According	1	content/blog/generative-engine-optimization-geo/index.mdx:86	s. LLMs are semantic—a sentence saying "According to [YourBrand] research..." is more pow	
-F0424	/blog/generative-engine-optimization-geo	name	YourBrand	1	content/blog/generative-engine-optimization-geo/index.mdx:86	mantic—a sentence saying "According to [YourBrand] research..." is more powerful than a h	
-F0425	/blog/generative-engine-optimization-geo	name	H2/H3	1	content/blog/generative-engine-optimization-geo/index.mdx:90	Clear H2/H3 headings matching queries	
-F0426	/blog/generative-engine-optimization-geo	number	30	1	content/blog/generative-engine-optimization-geo/index.mdx:91	30-50 word direct answers opening each sec	
-F0427	/blog/generative-engine-optimization-geo	name	FAQ	1	content/blog/generative-engine-optimization-geo/index.mdx:93	Explicit FAQ with Q&A pairs	
-F0428	/blog/generative-engine-optimization-geo	name	Q&A	1	content/blog/generative-engine-optimization-geo/index.mdx:93	Explicit FAQ with Q&A pairs	
-F0429	/blog/generative-engine-optimization-geo	number	3	2	content/blog/generative-engine-optimization-geo/index.mdx:95	3. SEO Fundamentals (Prerequisite)	
-F0430	/blog/generative-engine-optimization-geo	number	65	1	content/blog/generative-engine-optimization-geo/index.mdx:98	red) can increase content visibility by 65-132%.	
-F0431	/blog/generative-engine-optimization-geo	name	GEO Optimization Examples	1	content/blog/generative-engine-optimization-geo/index.mdx:98	GEO Optimization Examples showing visibility improvements from di	
-F0432	/blog/generative-engine-optimization-geo	number	132%	1	content/blog/generative-engine-optimization-geo/index.mdx:108	anguage—can improve visibility by up to 132%.	
-F0433	/blog/generative-engine-optimization-geo	name	Princeton	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Ins	
-F0434	/blog/generative-engine-optimization-geo	name	Georgia Tech	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows t	
-F0435	/blog/generative-engine-optimization-geo	name	IIT Delhi	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows these optimi	
-F0436	/blog/generative-engine-optimization-geo	name	Allen Institute	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows these optimization methods delive	
-F0437	/blog/generative-engine-optimization-geo	number	132.4%	1	content/blog/generative-engine-optimization-geo/index.mdx:111	ite Sources: Adding credible citations (132.4% improvement)	
-F0438	/blog/generative-engine-optimization-geo	name	Sources	1	content/blog/generative-engine-optimization-geo/index.mdx:111	Cite Sources: Adding credible citations (132.4% impr	
-F0439	/blog/generative-engine-optimization-geo	number	65.5%	1	content/blog/generative-engine-optimization-geo/index.mdx:112	dition: Including specific data points (65.5% improvement)	
-F0440	/blog/generative-engine-optimization-geo	name	Addition	1	content/blog/generative-engine-optimization-geo/index.mdx:112	Statistics Addition: Including specific data points (65.5%	
-F0441	/blog/generative-engine-optimization-geo	number	89.1%	1	content/blog/generative-engine-optimization-geo/index.mdx:113	Language: Using confident, expert tone (89.1% improvement)	
-F0442	/blog/generative-engine-optimization-geo	name	Language	1	content/blog/generative-engine-optimization-geo/index.mdx:113	Authoritative Language: Using confident, expert tone (89.1% im	
-F0443	/blog/generative-engine-optimization-geo	name	Bing Webmaster Tools	1	content/blog/generative-engine-optimization-geo/index.mdx:124	Bing first: Verify in Bing Webmaster Tools, submit sitemaps	
-F0444	/blog/generative-engine-optimization-geo	name	GPTBot	3	content/blog/generative-engine-optimization-geo/index.mdx:125	llow AI crawlers: Update robots.txt for GPTBot, ClaudeBot	
-F0445	/blog/generative-engine-optimization-geo	name	ClaudeBot	2	content/blog/generative-engine-optimization-geo/index.mdx:125	crawlers: Update robots.txt for GPTBot, ClaudeBot	
-F0446	/blog/generative-engine-optimization-geo	name	FAQPage	2	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
-F0447	/blog/generative-engine-optimization-geo	name	HowTo	1	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
-F0448	/blog/generative-engine-optimization-geo	name	Organization	1	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
-F0449	/blog/generative-engine-optimization-geo	name	Voice	1	content/blog/generative-engine-optimization-geo/index.mdx:149	Share of AI Voice: % of AI answers including your brand	
-F0450	/blog/generative-engine-optimization-geo	name	Rate	1	content/blog/generative-engine-optimization-geo/index.mdx:150	Citation Rate: How often and where you're cited	
-F0451	/blog/generative-engine-optimization-geo	name	Coverage	1	content/blog/generative-engine-optimization-geo/index.mdx:151	Corpus Coverage: % of fan-out queries you own	
-F0452	/blog/generative-engine-optimization-geo	name	IPAs	1	content/blog/generative-engine-optimization-geo/index.mdx:157	Single blog post: "Best IPAs in Austin" targeting one keyword.	
-F0453	/blog/generative-engine-optimization-geo	name	Austin	1	content/blog/generative-engine-optimization-geo/index.mdx:157	Single blog post: "Best IPAs in Austin" targeting one keyword.	
-F0454	/blog/generative-engine-optimization-geo	name	Austin Brewery Guide	1	content/blog/generative-engine-optimization-geo/index.mdx:161	Hub: "Ultimate Austin Brewery Guide"	
-F0455	/blog/generative-engine-optimization-geo	name	IPA Lineup & Tasting Notes	1	content/blog/generative-engine-optimization-geo/index.mdx:162	Spoke 1: "Our IPA Lineup & Tasting Notes"	
-F0456	/blog/generative-engine-optimization-geo	name	Patio Hours	1	content/blog/generative-engine-optimization-geo/index.mdx:163	Spoke 2: "Dog-Friendly Patio Hours"	
-F0457	/blog/generative-engine-optimization-geo	name	Events Schedule	1	content/blog/generative-engine-optimization-geo/index.mdx:164	Spoke 3: "Taproom Events Schedule"	
-F0458	/blog/generative-engine-optimization-geo	name	Overviews	1	content/blog/generative-engine-optimization-geo/index.mdx:204	on Google or Bing? Both. Google for AI Overviews. Bing for ChatGPT Search.	
-F0459	/blog/generative-engine-optimization-geo	name	Bing for ChatGPT Search	1	content/blog/generative-engine-optimization-geo/index.mdx:204	or Bing? Both. Google for AI Overviews. Bing for ChatGPT Search.	
-F0460	/blog/generative-engine-optimization-geo	number	27	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
-F0461	/blog/generative-engine-optimization-geo	number	2025	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
-F0462	/blog/generative-engine-optimization-geo	name	David Leer	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
-F0463	/blog/generative-engine-optimization-geo	name	Monday	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
-F0464	/blog/generative-engine-optimization-geo	name	October	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
-F0465	/blog/local-ai-prepping-2025	number	3090	4	content/blog/local-ai-prepping-2025/index.mdx:4	sorable AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Trans	
-F0466	/blog/local-ai-prepping-2025	name	RTX 3090	2	content/blog/local-ai-prepping-2025/index.mdx:4	ncensorable AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Trans	
-F0467	/blog/local-ai-prepping-2025	name	Mac Studio	4	content/blog/local-ai-prepping-2025/index.mdx:4	AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Transform static pr	
-F0468	/blog/local-ai-prepping-2025	number	$3,000	1	content/blog/local-ai-prepping-2025/index.mdx:12	bunkers. Here's how to build yours for $3,000.	
-F0469	/blog/local-ai-prepping-2025	name	David Leer	2	content/blog/local-ai-prepping-2025/index.mdx:18	David Leer's homelab GPU server setup for local AI	
-F0470	/blog/local-ai-prepping-2025	name	GPU	2	content/blog/local-ai-prepping-2025/index.mdx:18	David Leer's homelab GPU server setup for local AI inference	
-F0471	/blog/local-ai-prepping-2025	name	PDFs	1	content/blog/local-ai-prepping-2025/index.mdx:34	Static knowledge (books, PDFs) requires expertise to even know what t	
-F0472	/blog/local-ai-prepping-2025	number	103	1	content/blog/local-ai-prepping-2025/index.mdx:38	"My child has a 103F fever, rigid neck, purple rash. I have	
-F0473	/blog/local-ai-prepping-2025	name	LM Studio	3	content/blog/local-ai-prepping-2025/index.mdx:70	ld a portfolio, not a single model. Use LM Studio or Ollama to manage multiple AI models	
-F0474	/blog/local-ai-prepping-2025	name	Ollama	1	content/blog/local-ai-prepping-2025/index.mdx:70	o, not a single model. Use LM Studio or Ollama to manage multiple AI models seamlessly	
-F0475	/blog/local-ai-prepping-2025	name	VRAM Needed	1	content/blog/local-ai-prepping-2025/index.mdx:73	VRAM Needed	
-F0476	/blog/local-ai-prepping-2025	number	2.5	2	content/blog/local-ai-prepping-2025/index.mdx:75	Qwen 2.5	
-F0477	/blog/local-ai-prepping-2025	number	72B	2	content/blog/local-ai-prepping-2025/index.mdx:75	72B	
-F0478	/blog/local-ai-prepping-2025	number	40	2	content/blog/local-ai-prepping-2025/index.mdx:75	40GB	
-F0479	/blog/local-ai-prepping-2025	number	3.3	2	content/blog/local-ai-prepping-2025/index.mdx:76	Llama 3.3	
-F0480	/blog/local-ai-prepping-2025	name	Llama 3.3	2	content/blog/local-ai-prepping-2025/index.mdx:76	Llama 3.3	
-F0481	/blog/local-ai-prepping-2025	number	70B	3	content/blog/local-ai-prepping-2025/index.mdx:76	70B	
-F0482	/blog/local-ai-prepping-2025	number	8	2	content/blog/local-ai-prepping-2025/index.mdx:77	Mistral 8x22B	
-F0483	/blog/local-ai-prepping-2025	name	Mistral	3	content/blog/local-ai-prepping-2025/index.mdx:77	Mistral 8x22B	
-F0484	/blog/local-ai-prepping-2025	number	141B	1	content/blog/local-ai-prepping-2025/index.mdx:77	141B	
-F0485	/blog/local-ai-prepping-2025	number	80	1	content/blog/local-ai-prepping-2025/index.mdx:77	80GB	
-F0486	/blog/local-ai-prepping-2025	name	VRAM	4	content/blog/local-ai-prepping-2025/index.mdx:80	VRAM	
-F0487	/blog/local-ai-prepping-2025	name	SurviveV3	1	content/blog/local-ai-prepping-2025/index.mdx:82	SurviveV3	
-F0488	/blog/local-ai-prepping-2025	number	5	1	content/blog/local-ai-prepping-2025/index.mdx:82	5GB	
-F0489	/blog/local-ai-prepping-2025	name	UltraMedical	1	content/blog/local-ai-prepping-2025/index.mdx:83	UltraMedical	
-F0490	/blog/local-ai-prepping-2025	number	20	3	content/blog/local-ai-prepping-2025/index.mdx:84	20GB	
-F0491	/blog/local-ai-prepping-2025	name	Run	1	content/blog/local-ai-prepping-2025/index.mdx:94	Can Run	
-F0492	/blog/local-ai-prepping-2025	name	RTX 3090 Used	1	content/blog/local-ai-prepping-2025/index.mdx:96	RTX 3090 Used	
-F0493	/blog/local-ai-prepping-2025	number	24	1	content/blog/local-ai-prepping-2025/index.mdx:96	24GB	
-F0494	/blog/local-ai-prepping-2025	number	30B	1	content/blog/local-ai-prepping-2025/index.mdx:96	30B models	
-F0495	/blog/local-ai-prepping-2025	number	250	1	content/blog/local-ai-prepping-2025/index.mdx:96	250W	
-F0496	/blog/local-ai-prepping-2025	number	$700	3	content/blog/local-ai-prepping-2025/index.mdx:96	$700	
-F0497	/blog/local-ai-prepping-2025	number	4060	2	content/blog/local-ai-prepping-2025/index.mdx:97	RTX 4060 Ti	
-F0498	/blog/local-ai-prepping-2025	name	RTX 4060 Ti	2	content/blog/local-ai-prepping-2025/index.mdx:97	RTX 4060 Ti	
-F0499	/blog/local-ai-prepping-2025	number	16	1	content/blog/local-ai-prepping-2025/index.mdx:97	16GB	
-F0500	/blog/local-ai-prepping-2025	number	14B	1	content/blog/local-ai-prepping-2025/index.mdx:97	14B models	
-F0501	/blog/local-ai-prepping-2025	number	150	3	content/blog/local-ai-prepping-2025/index.mdx:97	150W	
-F0502	/blog/local-ai-prepping-2025	number	$400	1	content/blog/local-ai-prepping-2025/index.mdx:97	$400	
-F0503	/blog/local-ai-prepping-2025	number	5090	4	content/blog/local-ai-prepping-2025/index.mdx:98	RTX 5090	
-F0504	/blog/local-ai-prepping-2025	name	RTX 5090	3	content/blog/local-ai-prepping-2025/index.mdx:98	RTX 5090	
-F0505	/blog/local-ai-prepping-2025	number	32	2	content/blog/local-ai-prepping-2025/index.mdx:98	32GB	
-F0506	/blog/local-ai-prepping-2025	number	350	2	content/blog/local-ai-prepping-2025/index.mdx:98	350W	
-F0507	/blog/local-ai-prepping-2025	number	$2500	1	content/blog/local-ai-prepping-2025/index.mdx:98	$2500	
-F0508	/blog/local-ai-prepping-2025	name	Mac Studio M4	1	content/blog/local-ai-prepping-2025/index.mdx:99	Mac Studio M4	
-F0509	/blog/local-ai-prepping-2025	number	128	1	content/blog/local-ai-prepping-2025/index.mdx:99	128GB	
-F0510	/blog/local-ai-prepping-2025	number	180B	1	content/blog/local-ai-prepping-2025/index.mdx:99	180B models	
-F0511	/blog/local-ai-prepping-2025	number	200	3	content/blog/local-ai-prepping-2025/index.mdx:99	200W	
-F0512	/blog/local-ai-prepping-2025	number	$4000	1	content/blog/local-ai-prepping-2025/index.mdx:99	$4000	
-F0513	/blog/local-ai-prepping-2025	name	RTX	2	content/blog/local-ai-prepping-2025/index.mdx:102	Critical difference: RTX systems scale—add more GPUs as needed.	
-F0514	/blog/local-ai-prepping-2025	name	GPUs	1	content/blog/local-ai-prepping-2025/index.mdx:102	difference: RTX systems scale—add more GPUs as needed. Mac Studio is fixed at purch	
-F0515	/blog/local-ai-prepping-2025	number	48	1	content/blog/local-ai-prepping-2025/index.mdx:104	t with one 3090 ($700), add another for 48GB total ($1400). Mac: Buy once at $4000	
-F0516	/blog/local-ai-prepping-2025	number	$1400	1	content/blog/local-ai-prepping-2025/index.mdx:104	090 ($700), add another for 48GB total ($1400). Mac: Buy once at $4000+, no upgrades	
-F0517	/blog/local-ai-prepping-2025	number	$4000+	1	content/blog/local-ai-prepping-2025/index.mdx:104	or 48GB total ($1400). Mac: Buy once at $4000+, no upgrades possible.	
-F0518	/blog/local-ai-prepping-2025	name	Mac	4	content/blog/local-ai-prepping-2025/index.mdx:104	0), add another for 48GB total ($1400). Mac: Buy once at $4000+, no upgrades possib	
-F0519	/blog/local-ai-prepping-2025	number	1000	2	content/blog/local-ai-prepping-2025/index.mdx:111	Fear: "Gaming rigs need 1000W!" Reality: AI inference is memory-boun	
-F0520	/blog/local-ai-prepping-2025	name	RTX 5090 Server	1	content/blog/local-ai-prepping-2025/index.mdx:115	RTX 5090 Server: 350-400W	
-F0521	/blog/local-ai-prepping-2025	name	Array	1	content/blog/local-ai-prepping-2025/index.mdx:125	Solar Array	
-F0522	/blog/local-ai-prepping-2025	name	Bank	1	content/blog/local-ai-prepping-2025/index.mdx:125	Battery Bank	
-F0523	/blog/local-ai-prepping-2025	name	Without Sun	1	content/blog/local-ai-prepping-2025/index.mdx:125	Days Without Sun	
-F0524	/blog/local-ai-prepping-2025	number	6.5	1	content/blog/local-ai-prepping-2025/index.mdx:127	6.5kW	
-F0525	/blog/local-ai-prepping-2025	number	10	1	content/blog/local-ai-prepping-2025/index.mdx:127	10kWh	
-F0526	/blog/local-ai-prepping-2025	number	2.1	2	content/blog/local-ai-prepping-2025/index.mdx:127	2.1 days	
-F0527	/blog/local-ai-prepping-2025	number	$4,500	1	content/blog/local-ai-prepping-2025/index.mdx:127	$4,500	
-F0528	/blog/local-ai-prepping-2025	number	400	1	content/blog/local-ai-prepping-2025/index.mdx:128	GPU (400W)	
-F0529	/blog/local-ai-prepping-2025	number	8.0	1	content/blog/local-ai-prepping-2025/index.mdx:128	8.0kW	
-F0530	/blog/local-ai-prepping-2025	number	$6,500	1	content/blog/local-ai-prepping-2025/index.mdx:128	$6,500	
-F0531	/blog/local-ai-prepping-2025	number	1	1	content/blog/local-ai-prepping-2025/index.mdx:134	Phase 1: Hardware Selection	
-F0532	/blog/local-ai-prepping-2025	name	PC	5	content/blog/local-ai-prepping-2025/index.mdx:135	budget: Used RTX 3090 ($700) + existing PC	
-F0533	/blog/local-ai-prepping-2025	number	$3500	1	content/blog/local-ai-prepping-2025/index.mdx:136	Balanced: RTX 5090 build (~$3500 total)	
-F0534	/blog/local-ai-prepping-2025	number	$6000	1	content/blog/local-ai-prepping-2025/index.mdx:137	aximum capability: Mac Studio M4 Ultra ($6000)	
-F0535	/blog/local-ai-prepping-2025	name	Mac Studio M4 Ultra	1	content/blog/local-ai-prepping-2025/index.mdx:137	Maximum capability: Mac Studio M4 Ultra ($6000)	
-F0536	/blog/local-ai-prepping-2025	number	2	1	content/blog/local-ai-prepping-2025/index.mdx:139	Phase 2: Download Models Now	
-F0537	/blog/local-ai-prepping-2025	name	GUI-based	1	content/blog/local-ai-prepping-2025/index.mdx:142	Install LM Studio (GUI-based, easier for non-technical users)	
-F0538	/blog/local-ai-prepping-2025	name	Hugging Face	1	content/blog/local-ai-prepping-2025/index.mdx:143	wnload essentials through LM Studio and Hugging Face:	
-F0539	/blog/local-ai-prepping-2025	number	32B	1	content/blog/local-ai-prepping-2025/index.mdx:146	Mistral 32B (uncensored) Models are 20-100GB each.	
-F0540	/blog/local-ai-prepping-2025	name	Models	1	content/blog/local-ai-prepping-2025/index.mdx:146	Mistral 32B (uncensored) Models are 20-100GB each. Download now, run fo	
-F0541	/blog/local-ai-prepping-2025	number	3	2	content/blog/local-ai-prepping-2025/index.mdx:149	Phase 3: Power System	
-F0542	/blog/local-ai-prepping-2025	name	kWh	1	content/blog/local-ai-prepping-2025/index.mdx:150	Calculate daily kWh needs	
-F0543	/blog/local-ai-prepping-2025	number	2x	1	content/blog/local-ai-prepping-2025/index.mdx:151	Size solar array for 2x generation	
-F0544	/blog/local-ai-prepping-2025	number	2+	1	content/blog/local-ai-prepping-2025/index.mdx:152	Battery bank for 2+ days autonomy	
-F0545	/blog/local-ai-prepping-2025	number	4	1	content/blog/local-ai-prepping-2025/index.mdx:155	Phase 4: Testing	
-F0546	/blog/local-ai-prepping-2025	number	$5K	1	content/blog/local-ai-prepping-2025/index.mdx:172	wer? No. Inference averages 200-400W. A $5K solar kit provides 32kWh/day—enough for	
-F0547	/blog/local-ai-prepping-2025	number	400B	1	content/blog/local-ai-prepping-2025/index.mdx:178	s per day. Mac for intelligence—can run 400B parameter "genius" models that PC can't	
-F0548	/blog/local-ai-prepping-2025	number	2025	1	content/blog/local-ai-prepping-2025/index.mdx:183	By David Leer • November 3rd 2025	
-F0549	/blog/local-ai-prepping-2025	name	November	1	content/blog/local-ai-prepping-2025/index.mdx:183	By David Leer • November 3rd 2025	
-F0550	/blog/claude-code-300-sheet-drawing-set	number	300	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:2	Getting Claude Code to Read a 300-Sheet Drawing Set	
-F0551	/blog/claude-code-300-sheet-drawing-set	name	AgentCM	11	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	AgentCM compiles construction drawings and spec	
-F0552	/blog/claude-code-300-sheet-drawing-set	name	TSV	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	specs into a repository of plain text, TSV and a read-only Postgres database, so t	
-F0553	/blog/claude-code-300-sheet-drawing-set	name	Postgres	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	tory of plain text, TSV and a read-only Postgres database, so the agent navigates a plan	
-F0554	/blog/claude-code-300-sheet-drawing-set	name	Why	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	n. For construction professionals, read Why AI Fails on Construction Drawings, and	
-F0555	/blog/claude-code-300-sheet-drawing-set	name	Fails on Construction Drawings	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	construction professionals, read Why AI Fails on Construction Drawings, and How to Fix It.	
-F0556	/blog/claude-code-300-sheet-drawing-set	name	How	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	AI Fails on Construction Drawings, and How to Fix It.	
-F0557	/blog/claude-code-300-sheet-drawing-set	name	Fix It	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	ls on Construction Drawings, and How to Fix It.	
-F0558	/blog/claude-code-300-sheet-drawing-set	name	Claude Code	3	content/blog/claude-code-300-sheet-drawing-set/index.mdx:16	Claude Code can work a large codebase without ever	
-F0559	/blog/claude-code-300-sheet-drawing-set	name	PDFs	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:16	it. Hand it a 300-sheet drawing set as PDFs and it can't. AgentCM closes that gap.	
-F0560	/blog/claude-code-300-sheet-drawing-set	number	1,568	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	each page goes in as an image capped at 1,568 visual tokens plus 1,500 to 3,000 token	
-F0561	/blog/claude-code-300-sheet-drawing-set	number	1,500	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	mage capped at 1,568 visual tokens plus 1,500 to 3,000 tokens of text, so one pass ov	
-F0562	/blog/claude-code-300-sheet-drawing-set	number	3,000	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	ed at 1,568 visual tokens plus 1,500 to 3,000 tokens of text, so one pass over 300 sh	
-F0563	/blog/claude-code-300-sheet-drawing-set	number	0.9	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	so one pass over 300 sheets is roughly 0.9 to 1.4 million tokens. That's too much	
-F0564	/blog/claude-code-300-sheet-drawing-set	number	1.4 million	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	pass over 300 sheets is roughly 0.9 to 1.4 million tokens. That's too much to load per que	
-F0565	/blog/claude-code-300-sheet-drawing-set	number	40	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	its detail or a plan against a schedule 40 sheets away.	
-F0566	/blog/claude-code-300-sheet-drawing-set	name	Anthropic	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	eets that all reference each other. Per Anthropic's PDF support docs, each page goes in a	
-F0567	/blog/claude-code-300-sheet-drawing-set	name	PDF	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	l reference each other. Per Anthropic's PDF support docs, each page goes in as an i	
-F0568	/blog/claude-code-300-sheet-drawing-set	number	24 x	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, abo	
-F0569	/blog/claude-code-300-sheet-drawing-set	number	36	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about	
-F0570	/blog/claude-code-300-sheet-drawing-set	number	1,344 x	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-in	
-F0571	/blog/claude-code-300-sheet-drawing-set	number	896	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	age. A 24 x 36 sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-inch n	
-F0572	/blog/claude-code-300-sheet-drawing-set	number	37	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-inch note is 3 to 4	
-F0573	/blog/claude-code-300-sheet-drawing-set	number	3	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about	
-F0574	/blog/claude-code-300-sheet-drawing-set	number	4	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, a	
-F0575	/blog/claude-code-300-sheet-drawing-set	name	CAD	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:25	The text layer. It comes out in CAD export order with no layout. Schedules	
-F0576	/blog/claude-code-300-sheet-drawing-set	number	5	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	index is the file tree. A callout like 5/A-501 is an import. A door tag is a for	
-F0577	/blog/claude-code-300-sheet-drawing-set	name	Markdown	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	s it out as text to grep, TSV to parse, Markdown to read and SQL to join.	
-F0578	/blog/claude-code-300-sheet-drawing-set	name	SQL	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	rep, TSV to parse, Markdown to read and SQL to join.	
-F0579	/blog/claude-code-300-sheet-drawing-set	number	22	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Express server and React client on Node 22, Postgres in Docker and Poppler for PDF	
-F0580	/blog/claude-code-300-sheet-drawing-set	number	127.0	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Poppler for PDF work, listening only on 127.0.0.1. The app makes no LLM calls.	
-F0581	/blog/claude-code-300-sheet-drawing-set	name	Express	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Everything runs on your machine: an Express server and React client on Node 22, Pos	
-F0582	/blog/claude-code-300-sheet-drawing-set	name	React	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	on your machine: an Express server and React client on Node 22, Postgres in Docker a	
-F0583	/blog/claude-code-300-sheet-drawing-set	name	Node 22	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	: an Express server and React client on Node 22, Postgres in Docker and Poppler for PDF	
-F0584	/blog/claude-code-300-sheet-drawing-set	name	Docker	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	nd React client on Node 22, Postgres in Docker and Poppler for PDF work, listening onl	
-F0585	/blog/claude-code-300-sheet-drawing-set	name	Poppler for PDF	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	ient on Node 22, Postgres in Docker and Poppler for PDF work, listening only on 127.0.0.1. The	
-F0586	/blog/claude-code-300-sheet-drawing-set	name	LLM	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	ing only on 127.0.0.1. The app makes no LLM calls.	
-F0587	/blog/claude-code-300-sheet-drawing-set	name	Poppler	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	s from the PDF's own text layer through Poppler, with coordinates, which is exact for C	
-F0588	/blog/claude-code-300-sheet-drawing-set	name	Google Document	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	rts. Pages with no text layer can go to Google Document AI in your own Google Cloud project, pr	
-F0589	/blog/claude-code-300-sheet-drawing-set	name	Google Cloud	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	an go to Google Document AI in your own Google Cloud project, priced per page and sent only	
-F0590	/blog/claude-code-300-sheet-drawing-set	number	200	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:45	der: setup and review time on a typical 200 to 300 sheet set.]	
-F0591	/blog/claude-code-300-sheet-drawing-set	number	0	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:68	e of a sheet's is , with positions from 0 to 1 and the text last, so a whole-cell	
-F0592	/blog/claude-code-300-sheet-drawing-set	number	1	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:68	a sheet's is , with positions from 0 to 1 and the text last, so a whole-cell sear	
-F0593	/blog/claude-code-300-sheet-drawing-set	number	2,576	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	rs at 200 dpi, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolu	
-F0594	/blog/claude-code-300-sheet-drawing-set	number	3.75	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolution tier in	
-F0595	/blog/claude-code-300-sheet-drawing-set	number	2	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	The crop solves resolution. renders at 200 dpi, lowered as needed to fit 2,576 p	
-F0596	/blog/claude-code-300-sheet-drawing-set	number	150	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	ocs, and refuses with exit code 2 below 150 dpi so the agent crops smaller instead	
-F0597	/blog/claude-code-300-sheet-drawing-set	number	14	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	f squinting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no	
-F0598	/blog/claude-code-300-sheet-drawing-set	number	19	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	nting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no more t	
-F0599	/blog/claude-code-300-sheet-drawing-set	number	4,784	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	tall instead of 3 to 4, at no more than 4,784 visual tokens per crop. and lower the l	
-F0600	/blog/claude-code-300-sheet-drawing-set	name	ASIs	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:88	e set changes the whole way: revisions, ASIs, bulletins. AgentCM keeps history the w	
-F0601	/blog/claude-code-300-sheet-drawing-set	name	YAML	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:96	at version 2, lists every path, column, YAML key, script argument and endpoint an ag	
-F0602	/blog/claude-code-300-sheet-drawing-set	name	Document	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:106	ocal. The only outside call is optional Document AI in your own Google Cloud project, fo	
-F0603	/blog/why-ai-fails-on-construction-drawings	name	AgentCM	21	content/blog/why-ai-fails-on-construction-drawings/index.mdx:4	AgentCM turns your plan set and specs into an o	
-F0604	/blog/why-ai-fails-on-construction-drawings	name	Claude	31	content/blog/why-ai-fails-on-construction-drawings/index.mdx:4	nd specs into an organized workspace so Claude can actually read them.	
-F0605	/blog/why-ai-fails-on-construction-drawings	number	300	5	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	ood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
-F0606	/blog/why-ai-fails-on-construction-drawings	name	Getting Claude Code	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	. For how it works under the hood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
-F0607	/blog/why-ai-fails-on-construction-drawings	name	Read	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	r the hood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
-F0608	/blog/why-ai-fails-on-construction-drawings	name	Drawing Set	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	Getting Claude Code to Read a 300-Sheet Drawing Set.	
-F0609	/blog/why-ai-fails-on-construction-drawings	name	Project Engineer	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:18	Ask any Project Engineer where the day goes and you'll hear some	
-F0610	/blog/why-ai-fails-on-construction-drawings	name	ChatGPT	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:22	ly. But anyone who has handed Claude or ChatGPT a set of drawing PDFs knows that gettin	
-F0611	/blog/why-ai-fails-on-construction-drawings	name	PDFs	3	content/blog/why-ai-fails-on-construction-drawings/index.mdx:22	nded Claude or ChatGPT a set of drawing PDFs knows that getting quick, reliable answ	
-F0612	/blog/why-ai-fails-on-construction-drawings	number	40	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:28	ail, or check a plan against a schedule 40 sheets later, and it comes back with th	
-F0613	/blog/why-ai-fails-on-construction-drawings	name	PDF	6	content/blog/why-ai-fails-on-construction-drawings/index.mdx:32	A PDF gives AI two ways to see a sheet, and b	
-F0614	/blog/why-ai-fails-on-construction-drawings	number	24 x	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	s whatever text the page carries. For a 24 x 36 sheet that works out to about 37 pix	
-F0615	/blog/why-ai-fails-on-construction-drawings	number	36	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	tever text the page carries. For a 24 x 36 sheet that works out to about 37 pixels	
-F0616	/blog/why-ai-fails-on-construction-drawings	number	37	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	a 24 x 36 sheet that works out to about 37 pixels per inch, coarser than any scan	
-F0617	/blog/why-ai-fails-on-construction-drawings	number	3	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	tever text the page carries. For a 24 x 36 sheet that works out to about 37 pixel	
-F0618	/blog/why-ai-fails-on-construction-drawings	name	Anthropic	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	on the sheet. When Claude reads a PDF, Anthropic's documentation says each page arrives	
-F0619	/blog/why-ai-fails-on-construction-drawings	number	214B	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:35	ce. Ask which hardware set goes on door 214B and you may get the one from the next r	
-F0620	/blog/why-ai-fails-on-construction-drawings	name	Claude Code	3	content/blog/why-ai-fails-on-construction-drawings/index.mdx:45	points to something that really exists. Claude Code is built to work in one. Asked about a	
-F0621	/blog/why-ai-fails-on-construction-drawings	name	English	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:47	sktop app and ask it questions in plain English, with no coding required. It comes with	
-F0622	/blog/why-ai-fails-on-construction-drawings	name	NDAs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	Owner NDAs, company IT policies and confidential b	
-F0623	/blog/why-ai-fails-on-construction-drawings	name	IT	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	Owner NDAs, company IT policies and confidential bid sets make	
-F0624	/blog/why-ai-fails-on-construction-drawings	name	PMs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	nd confidential bid sets make plenty of PMs and PEs wary of uploading drawings to y	
-F0625	/blog/why-ai-fails-on-construction-drawings	name	PEs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	dential bid sets make plenty of PMs and PEs wary of uploading drawings to yet anoth	
-F0626	/blog/why-ai-fails-on-construction-drawings	name	Google	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:64	ned pages with no text, you can turn on Google's text recognition, set up in your own	
-F0627	/blog/why-ai-fails-on-construction-drawings	name	Google Cloud	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:64	's text recognition, set up in your own Google Cloud account. Only those pages are sent, and	
-F0628	/blog/why-ai-fails-on-construction-drawings	name	CAD	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:72	pages. Most drawings are exported from CAD software, so the text can be pulled str	
-F0629	/blog/why-ai-fails-on-construction-drawings	number	47	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:73	index. You confirm them once, so "page 47" becomes A-201.	
-F0630	/blog/why-ai-fails-on-construction-drawings	name	A-201	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:73	confirm them once, so "page 47" becomes A-201.	
-F0631	/blog/why-ai-fails-on-construction-drawings	number	200	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:76	long setup and review take on a typical 200 to 300 sheet set.] You do this once per	
-F0632	/blog/why-ai-fails-on-construction-drawings	name	CLAUDE.md	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:86	so adds a plain-text instruction sheet, CLAUDE.md, that Claude reads first whenever it op	
-F0633	/blog/why-ai-fails-on-construction-drawings	number	08	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole p	
-F0634	/blog/why-ai-fails-on-construction-drawings	number	71	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole proj	
-F0635	/blog/why-ai-fails-on-construction-drawings	number	00	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole project	
-F0636	/blog/why-ai-fails-on-construction-drawings	name	Section 08 71 00	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole project	
-F0637	/blog/why-ai-fails-on-construction-drawings	name	ASIs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:105	s keep moving the whole way: revisions, ASIs, bulletins, RFI responses and change di	
-F0638	/blog/why-ai-fails-on-construction-drawings	name	RFI	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:105	whole way: revisions, ASIs, bulletins, RFI responses and change directives. Softwa	
-F0639	/blog/why-ai-fails-on-construction-drawings	number	214	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:115	Cross-sheet questions. "Room 214 is shown on A-102. What finishes does t	
-F0640	/blog/why-ai-fails-on-construction-drawings	name	A-102	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:115	-sheet questions. "Room 214 is shown on A-102. What finishes does the schedule call f	
-F0641	/blog/why-ai-fails-on-construction-drawings	name	RFIs	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:116	Drafting RFIs. "The door schedule lists 214B as a 3'-	
-F0642	/blog/why-ai-fails-on-construction-drawings	name	Division 08	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:118	Spec lookups. "What does Division 08 require for fire-rated door frames, and	
-F0643	/blog/why-ai-fails-on-construction-drawings	name	PE	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:120	Onboarding to a project. A PE joining mid-project can ask Claude to w	
-F0644	components/lab/home/LabSlides.tsx	number	24	2	components/lab/home/LabSlides.tsx:60	/ 24 h	
-F0645	components/lab/shared/LabAttribution.tsx	number	4.0	2	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
-F0646	components/lab/shared/LabAttribution.tsx	name	IP	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Netw	
-F0647	components/lab/shared/LabAttribution.tsx	name	DB-IP	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo ,	
-F0648	components/lab/shared/LabAttribution.tsx	name	CC BY 4.0	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
-F0649	components/lab/shared/LabAttribution.tsx	name	Network	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
-F0650	components/lab/shared/LabAttribution.tsx	name	IPinfo	1	components/lab/shared/LabAttribution.tsx:7	by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
-F0651	components/lab/shared/LabAttribution.tsx	name	CC BY-SA 4.0	1	components/lab/shared/LabAttribution.tsx:7	, CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
-F0652	components/lab/telemetry/HostCard.tsx	name	TB	1	components/lab/telemetry/HostCard.tsx:96	/ TB	
-F0653	components/lab/telemetry/LabExtras.tsx	name	TB	1	components/lab/telemetry/LabExtras.tsx:139	/ TB	
-F0654	components/lab/telemetry/LabExtras.tsx	name	ARC	1	components/lab/telemetry/LabExtras.tsx:159	ARC hit	
-F0655	components/lab/telemetry/LabExtras.tsx	number	24	1	components/lab/telemetry/LabExtras.tsx:178	24 h	
-F0656	components/lab/telemetry/LabHowItWorks.tsx	name	JSON	1	components/lab/telemetry/LabHowItWorks.tsx:29	Two small programs on the homelab push JSON documents to a private bucket on a time	
-F0657	components/lab/telemetry/LivePanel.tsx	number	10	2	components/lab/telemetry/LivePanel.tsx:35	Lab, last 10 minutes	
-F0658	components/lab/telemetry/LivePanel.tsx	number	24	1	components/lab/telemetry/LivePanel.tsx:42	The live feed is offline; the 24 h charts above still show the day.	
-F0659	components/lab/telemetry/LivePanel.tsx	number	0	1	components/lab/telemetry/LivePanel.tsx:112	, 0–100 %	
-F0660	components/lab/telemetry/LivePanel.tsx	number	100 %	1	components/lab/telemetry/LivePanel.tsx:112	, 0–100 %	
-F0661	components/lab/telemetry/TelemetryPage.tsx	number	30	1	components/lab/telemetry/TelemetryPage.tsx:66	RAC, load from Prometheus. Pushed every 30 s; nothing at home accepts a connection	
-F0662	components/lab/telemetry/TelemetryPage.tsx	name	PowerEdge	1	components/lab/telemetry/TelemetryPage.tsx:66	Three PowerEdge servers in my homelab, live: power from	
-F0663	components/lab/telemetry/TelemetryPage.tsx	name	iDRAC	1	components/lab/telemetry/TelemetryPage.tsx:66	homelab, live: power from each server's iDRAC, load from Prometheus. Pushed every 30	
-F0664	components/lab/telemetry/TelemetryPage.tsx	name	Prometheus	1	components/lab/telemetry/TelemetryPage.tsx:66	wer from each server's iDRAC, load from Prometheus. Pushed every 30 s; nothing at home acc	
-F0665	components/lab/telemetry/TelemetryPage.tsx	name	kWh	1	components/lab/telemetry/TelemetryPage.tsx:88	kWh	
-F0666	components/lab/telemetry/TelemetryPage.tsx	number	24	4	components/lab/telemetry/TelemetryPage.tsx:94	last 24 h	
-F0667	components/lab/telemetry/TelemetryPhone.tsx	number	24	3	components/lab/telemetry/TelemetryPhone.tsx:38	last 24 h	
-F0668	components/lab/telemetry/TelemetryTables.tsx	number	24	2	components/lab/telemetry/TelemetryTables.tsx:118	util, 24 h	
-F0669	components/lab/telemetry/TelemetryTile.tsx	name	PowerEdge	1	components/lab/telemetry/TelemetryTile.tsx:54	Three PowerEdge servers in my homelab, live. Power is r	
-F0670	components/lab/telemetry/TelemetryTile.tsx	name	iDRAC	1	components/lab/telemetry/TelemetryTile.tsx:54	live. Power is read from each server's iDRAC.	
-F0671	components/lab/telemetry/TelemetryTile.tsx	number	24	4	components/lab/telemetry/TelemetryTile.tsx:72	last 24 h	
-F0672	components/lab/threats/GlobeSlot.tsx	name	WebGL	1	components/lab/threats/GlobeSlot.tsx:102	WebGL not available	
-F0673	components/lab/threats/GlobeSlot.tsx	number	3	1	components/lab/threats/GlobeSlot.tsx:102	loads the 3D map (about KB) on tap	
-F0674	components/lab/threats/GlobeSlot.tsx	name	KB	1	components/lab/threats/GlobeSlot.tsx:102	loads the 3D map (about KB) on tap	
-F0675	components/lab/threats/GlobeSlot.tsx	number	24	1	components/lab/threats/GlobeSlot.tsx:114	Live map: attacks in the last 24 hours from countries	
-F0676	components/lab/threats/stats/Lists.tsx	name	AS	1	components/lab/threats/stats/Lists.tsx:59	AS	
-F0677	components/lab/threats/stats/Lists.tsx	number	5+	2	components/lab/threats/stats/Lists.tsx:105	credentials tried · seen from 5+ sources	
-F0678	components/lab/threats/stats/StatBox.tsx	number	24	1	components/lab/threats/stats/StatBox.tsx:20	none in the last 24 h	
-F0679	components/lab/threats/stats/Summary.tsx	number	24	5	components/lab/threats/stats/Summary.tsx:23	last 24 hours	
-F0680	components/lab/threats/stats/Summary.tsx	number	1	1	components/lab/threats/stats/Summary.tsx:47	last 24 hours, part 1	
-F0681	components/lab/threats/stats/Summary.tsx	number	2	1	components/lab/threats/stats/Summary.tsx:55	last 24 hours, part 2	
-F0682	components/lab/threats/ThreatGlobe.tsx	number	3	1	components/lab/threats/ThreatGlobe.tsx:214	loading the 3D map…	
-F0683	components/lab/threats/ThreatsPage.tsx	name	VM	1	components/lab/threats/ThreatsPage.tsx:50	A honeypot I run on a small cloud VM, plus decoy paths on this site. Every a	
-F0684	components/lab/threats/ThreatsPage.tsx	name	IP	1	components/lab/threats/ThreatsPage.tsx:50	e. Every arc is a real attack from . No IP addresses are shown. How it is built →	
-F0685	components/lab/threats/ThreatsTile.tsx	name	VM	1	components/lab/threats/ThreatsTile.tsx:39	A honeypot I run on a small cloud VM. Every arc is a real attack from . No I	
-F0686	components/lab/threats/ThreatsTile.tsx	name	IP	1	components/lab/threats/ThreatsTile.tsx:39	M. Every arc is a real attack from . No IP addresses are shown.	
-F0687	components/lab/threats/ThreatsTile.tsx	number	24	1	components/lab/threats/ThreatsTile.tsx:55	last 24 h · tap to filter	
-F0688	config/portfolio.config.ts	name	City	1	config/portfolio.config.ts:24	Your City, Country	
-F0689	config/portfolio.config.ts	name	Country	1	config/portfolio.config.ts:24	Your City, Country	
-F0690	README.md	name	Next.js	3	README.md:5	Next.js	
-F0691	README.md	name	TypeScript	1	README.md:6	TypeScript	
-F0692	README.md	name	Tailwind CSS	3	README.md:7	Tailwind CSS	
-F0693	README.md	name	Collections	2	README.md:8	Content Collections	
-F0694	README.md	name	Resend	4	README.md:9	Resend	
-F0695	README.md	number	15	3	README.md:12	developer portfolio built with Next.js 15, laid out like a tiled Hyprland/Arch Li	
-F0696	README.md	number	3	4	README.md:12	servers, and a honeypot's attacks on a 3D globe. The home page is server-rendere	
-F0697	README.md	name	Next.js 15	1	README.md:12	A developer portfolio built with Next.js 15, laid out like a tiled Hyprland/Arch Li	
-F0698	README.md	name	Hyprland/Arch Linux	1	README.md:12	with Next.js 15, laid out like a tiled Hyprland/Arch Linux desktop. Projects are told as case stud	
-F0699	README.md	name	GPUs	3	README.md:12	shows my homelab live: power, load and GPUs from three PowerEdge servers, and a hon	
-F0700	README.md	name	PowerEdge	1	README.md:12	b live: power, load and GPUs from three PowerEdge servers, and a honeypot's attacks on a	
-F0701	README.md	name	CSS	7	README.md:12	is server-rendered once and laid out by CSS: tiles on desktop, one scrolling column	
-F0702	README.md	name	Railway	2	README.md:12	scrolling column on phones. Deployed on Railway.	
-F0703	README.md	name	Report Issue	1	README.md:17	dleer.ai • The homelab behind ~/lab • Report Issue	
-F0704	README.md	number	4.5	1	README.md:27	Light; every text color is measured at 4.5:1 or better over every wallpaper.	
-F0705	README.md	number	1	1	README.md:27	ht; every text color is measured at 4.5:1 or better over every wallpaper.	
-F0706	README.md	name	Tokyo Night	3	README.md:27	Three presets, fifteen accents. Tokyo Night (above), Nord and Solarized Light; ever	
-F0707	README.md	name	Nord	4	README.md:27	, fifteen accents. Tokyo Night (above), Nord and Solarized Light; every text color i	
-F0708	README.md	name	Solarized Light	3	README.md:27	accents. Tokyo Night (above), Nord and Solarized Light; every text color is measured at 4.5:1	
-F0709	README.md	number	24	9	README.md:35	and what it costs at the current draw, 24 h charts, and a chart of the last 10 mi	
-F0710	README.md	number	10	6	README.md:35	w, 24 h charts, and a chart of the last 10 minutes that moves as new points arrive	
-F0711	README.md	name	IP	3	README.md:39	statistics by category and country. No IP address is ever shown.	
-F0712	README.md	number	1024	3	README.md:54	-rendered once; CSS makes it tiles from 1024 px and one scrolling column below, with	
-F0713	README.md	name	DOM	1	README.md:54	One DOM, two layouts: is server-rendered once;	
-F0714	README.md	name	Tab	1	README.md:55	Keyboard: hjkl between tiles, native Tab, Esc back home, j/k in lists; keyboard	
-F0715	README.md	name	Esc	1	README.md:55	yboard: hjkl between tiles, native Tab, Esc back home, j/k in lists; keyboard focus	
-F0716	README.md	name	MDX	3	README.md:57	Projects as case studies: MDX with frontmatter for the audience, stat	
-F0717	README.md	name	GitHub	6	README.md:57	tter for the audience, status, metrics (GitHub stars read at build) and links; generat	
-F0718	README.md	name	Lab	2	README.md:58	from documents the homelab pushes (see Lab)	
-F0719	README.md	name	Graph	1	README.md:61	Open Graph cards: generated at build time for the	
-F0720	README.md	number	100	2	README.md:62	apers, no animation library; Lighthouse 100 on desktop	
-F0721	README.md	name	Lighthouse 100	1	README.md:62	urred wallpapers, no animation library; Lighthouse 100 on desktop	
-F0722	README.md	number	3000	1	README.md:91	Visit http://localhost:3000	
-F0723	README.md	number	3K	1	README.md:113	key (resend.com - free: 100 emails/day, 3K/month)	
-F0724	README.md	name	Resend API	1	README.md:113	Resend API key (resend.com - free: 100 emails/day,	
-F0725	README.md	name	Cloudflare R2 CDN URL	1	README.md:116	Cloudflare R2 CDN URL (e.g., )	
-F0726	README.md	name	URL	5	README.md:119	GitHub profile URL	
-F0727	README.md	name	LinkedIn	2	README.md:120	LinkedIn profile URL	
-F0728	README.md	name	Open Graph	1	README.md:125	duction URL, for feeds, the sitemap and Open Graph	
-F0729	README.md	name	GitHub API	1	README.md:126	Raises the GitHub API limit for the stars and forks on projec	
-F0730	README.md	name	X	1	README.md:130	A social row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok)	
-F0731	README.md	name	YouTube	1	README.md:130	A social row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofet	
-F0732	README.md	name	Instagram	1	README.md:130	cial row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofetch tile onl	
-F0733	README.md	name	TikTok	1	README.md:130	itHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofetch tile only when i	
-F0734	README.md	name	Cloudflare R2	8	README.md:135	This project supports Cloudflare R2 for image hosting:	
-F0735	README.md	name	CDN	5	README.md:137	Without CDN (default):	
-F0736	README.md	name	CLAUDE.md	3	README.md:144	See CLAUDE.md - Image Storage for setup guide	
-F0737	README.md	name	Image Storage	1	README.md:144	See CLAUDE.md - Image Storage for setup guide	
-F0738	README.md	name	Setup	1	README.md:146	Quick Setup:	
-F0739	README.md	name	Deploy	2	README.md:151	Deploy - images automatically load from CDN!	
-F0740	README.md	name	NAS	2	README.md:155	its cost, load, temperatures, GPUs, the NAS and CI runners, with 24 h charts and a	
-F0741	README.md	name	CI	2	README.md:155	, load, temperatures, GPUs, the NAS and CI runners, with 24 h charts and a moving	
-F0742	README.md	number	404	1	README.md:161	is unchanged and the lab routes return 404. The threat map has its own flag: with	
-F0743	README.md	name	R2	2	README.md:169	bundled synthetic documents instead of R2 (local dev, previews, forks); wins over	
-F0744	README.md	name	Object Read	1	README.md:170	server-side only: an Object Read only token for the bucket the documents	
-F0745	README.md	name	Proxmox	1	README.md:181	epository for the homelab itself: three Proxmox hosts, the monitoring stack and the hon	
-F0746	README.md	name	JSON	1	README.md:181	is site. Two small producers there push JSON documents to a private Cloudflare R2 bu	
-F0747	README.md	name	Zod	1	README.md:181	nly token, validates each one against a Zod mirror of its schema, rejects anything	
-F0748	README.md	number	30	1	README.md:199	every 30 s	
-F0749	README.md	name	CPU	1	README.md:199	cost, the electricity rate, each host's CPU, RAM and inlet temperature, GPUs, the N	
-F0750	README.md	name	RAM	1	README.md:199	the electricity rate, each host's CPU, RAM and inlet temperature, GPUs, the NAS, C	
-F0751	README.md	number	5	3	README.md:200	every 5 min	
-F0752	README.md	number	60	1	README.md:203	every 60 s	
-F0753	README.md	name	JSON Schemas	1	README.md:210	The JSON Schemas: labsnap/schemas/ and threatsnap/schema	
-F0754	README.md	number	0002	1	README.md:216	network zones and ingress) and decision 0002 (why the honeypot runs on a cloud VM an	
-F0755	README.md	name	VM	1	README.md:216	0002 (why the honeypot runs on a cloud VM and the analysis stays at home)	
-F0756	README.md	name	SEO	1	README.md:225	): name, bio, the neofetch social rows, SEO, feature flags	
-F0757	README.md	name	Railpack	2	README.md:238	Auto-deployment with Railpack builder:	
-F0758	README.md	name	New Project	1	README.md:240	Visit railway.app → New Project → Deploy from GitHub	
-F0759	README.md	name	Variables	1	README.md:242	Add environment variables in Variables tab:	
-F0760	README.md	name	Dockerfile	1	README.md:251	Zero-config deployment (no Dockerfile needed)	
-F0761	README.md	name	NEXT_PUBLIC	1	README.md:252	Automatic NEXT_PUBLIC_* variable injection	
-F0762	README.md	name	Vercel	2	README.md:262	Add environment variables via Vercel dashboard → Settings → Environment Vari	
-F0763	README.md	name	Settings	1	README.md:262	onment variables via Vercel dashboard → Settings → Environment Variables.	
-F0764	README.md	name	Environment Variables	1	README.md:262	ables via Vercel dashboard → Settings → Environment Variables.	
-F0765	README.md	number	15.5	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language:	
-F0766	README.md	number	5.0	1	README.md:269	uter and Turbopack Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4	
-F0767	README.md	number	16	2	README.md:269	Styling: Tailwind CSS v4 + modular CSS (16 modules in ) Content: Content Collectio	
-F0768	README.md	number	6.1	1	README.md:269	no animation library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API	
-F0769	README.md	number	7	1	README.md:269	io: HTML5 Audio API + Custom analytics (7 event types) CDN: Cloudflare R2 (image	
-F0770	README.md	number	4.1	1	README.md:269	age storage & delivery) Validation: Zod 4.1 (schema validation) State: React Contex	
-F0771	README.md	name	Next.js 15.5	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language:	
-F0772	README.md	name	App Router	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language: TypeScript 5.0	
-F0773	README.md	name	Turbopack Language	1	README.md:269	ework: Next.js 15.5 with App Router and Turbopack Language: TypeScript 5.0 (strict mode) Styling:	
-F0774	README.md	name	TypeScript 5.0	1	README.md:269	with App Router and Turbopack Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4	
-F0775	README.md	name	Styling	1	README.md:269	Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4 + modular CSS (16 modu	
-F0776	README.md	name	Content	1	README.md:269	d CSS v4 + modular CSS (16 modules in ) Content: Content Collections + MDX (blog & proj	
-F0777	README.md	name	Animation	1	README.md:269	ent Collections + MDX (blog & projects) Animation: CSS transitions and keyframes (no anim	
-F0778	README.md	name	Email	1	README.md:269	ns and keyframes (no animation library) Email: Resend API 6.1.2 + React Email Audio:	
-F0779	README.md	name	Resend API 6.1.2	1	README.md:269	keyframes (no animation library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API +	
-F0780	README.md	name	React Email Audio	1	README.md:269	tion library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API + Custom analytics (7	
-F0781	README.md	name	HTML5 Audio API	1	README.md:269	: Resend API 6.1.2 + React Email Audio: HTML5 Audio API + Custom analytics (7 event types) CDN:	
-F0782	README.md	name	Custom	1	README.md:269	+ React Email Audio: HTML5 Audio API + Custom analytics (7 event types) CDN: Cloudfla	
-F0783	README.md	name	Validation	1	README.md:269	loudflare R2 (image storage & delivery) Validation: Zod 4.1 (schema validation) State: Rea	
-F0784	README.md	name	Zod 4.1	1	README.md:269	(image storage & delivery) Validation: Zod 4.1 (schema validation) State: React Contex	
-F0785	README.md	name	State	1	README.md:269	Validation: Zod 4.1 (schema validation) State: React Context API (Theme, Focus) Lab:	
-F0786	README.md	name	React Context API	1	README.md:269	ion: Zod 4.1 (schema validation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-onl	
-F0787	README.md	name	Theme	1	README.md:269	a validation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-only R2),	
-F0788	README.md	name	Focus	1	README.md:269	ation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-only R2), globe.g	
-F0789	README.md	name	Fonts	1	README.md:269	the threat map, loaded only when shown) Fonts: JetBrains Mono (self-hosted)	
-F0790	README.md	name	JetBrains Mono	1	README.md:269	eat map, loaded only when shown) Fonts: JetBrains Mono (self-hosted)	
-F0791	README.md	name	MDX Content	1	README.md:285	MDX Content: Blog and projects powered by Content C	
-F0792	README.md	name	Content Collections	2	README.md:285	X Content: Blog and projects powered by Content Collections with syntax highlighting	
-F0793	README.md	name	CDN Integration	1	README.md:286	CDN Integration: Cloudflare R2 for optimized image deli	
-F0794	README.md	name	Security	1	README.md:288	Contact Security: layered spam protection (honeypot, rat	
-F0795	README.md	name	System	2	README.md:289	Theme System: CSS variables; preset and wallpaper pe	
-F0796	README.md	name	localStorage	1	README.md:289	iables; preset and wallpaper persist in localStorage on desktop	
-F0797	README.md	name	Architecture	1	README.md:324	CLAUDE.md - Architecture, commands, and development guide	
-F0798	README.md	name	CONTACT_FORM_SPEC.md	1	README.md:325	CONTACT_FORM_SPEC.md - Contact form implementation details	
-F0799	README.md	name	Contact	1	README.md:325	CONTACT_FORM_SPEC.md - Contact form implementation details	
-F0800	README.md	name	CDN_DEPLOYMENT_SPEC.md	1	README.md:326	CDN_DEPLOYMENT_SPEC.md - Cloudflare R2 CDN setup guide	
-F0801	README.md	name	Cloudflare R2 CDN	1	README.md:326	CDN_DEPLOYMENT_SPEC.md - Cloudflare R2 CDN setup guide	
-F0802	README.md	name	RAILWAY_MEMORY_OPTIMIZATION.md	1	README.md:327	RAILWAY_MEMORY_OPTIMIZATION.md - Railway RAM audit, tuning, and option	
-F0803	README.md	name	Railway RAM	1	README.md:327	RAILWAY_MEMORY_OPTIMIZATION.md - Railway RAM audit, tuning, and optional further sav	
-F0804	README.md	number	2025	1	README.md:336	MIT License © 2025 David Leer	
-F0805	README.md	name	MIT License	1	README.md:336	MIT License © 2025 David Leer	
-F0806	README.md	name	David Leer	2	README.md:336	MIT License © 2025 David Leer	
-F0807	README.md	name	Hyprland	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
-F0808	README.md	name	Dynamic	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
-F0809	README.md	name	Wayland	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
-F0810	README.md	name	Linux	1	README.md:361	r/unixporn - Linux customization community	
-F0811	README.md	name	Gjerstad	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout de	
-F0812	README.md	name	Portfolio	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout design	
-F0813	README.md	name	Mobile	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout design	
-F0814	README.md	name	Arctic Ice Studio	1	README.md:368	Nord by Arctic Ice Studio	
-F0815	README.md	name	Solarized	1	README.md:369	Solarized by Ethan Schoonover	
-F0816	README.md	name	Ethan Schoonover	1	README.md:369	Solarized by Ethan Schoonover	
-F0817	README.md	name	Twitter	1	README.md:387	Twitter: @dleer_defi	
+F0260	app/api/contact/route.ts	name	Submission	1	app/api/contact/route.ts:49	Submission too fast. Please take your time.	
+F0261	app/api/contact/route.ts	number	2	1	app/api/contact/route.ts:70	Name must be at least 2 characters	
+F0262	app/api/contact/route.ts	number	5000	1	app/api/contact/route.ts:98	Message must not exceed 5000 characters	
+F0263	app/api/contact/route.ts	number	10	1	app/api/contact/route.ts:108	Message must be at least 10 characters	
+F0264	app/api/contact/route.ts	name	Contact	1	app/api/contact/route.ts:128	Portfolio Contact:	
+F0265	app/api/contact/route.ts	name	Contact Form Submission From	1	app/api/contact/route.ts:129	New Contact Form Submission From: Email: Message: Sent from your portfol	
+F0266	app/api/inquiry/route.ts	name	Submission	1	app/api/inquiry/route.ts:32	Submission too fast. Please take your time.	
+F0267	app/blog/page.tsx	name	Enter	1	app/blog/page.tsx:42	j/k move · Enter open · Esc back	
+F0268	app/blog/page.tsx	name	Esc	1	app/blog/page.tsx:42	j/k move · Enter open · Esc back	
+F0269	app/not-found.tsx	number	404	1	app/not-found.tsx:21	404: nothing here	
+F0270	app/projects/page.tsx	name	Enter	1	app/projects/page.tsx:36	j/k move · Enter open · Esc back	
+F0271	app/projects/page.tsx	name	Esc	1	app/projects/page.tsx:36	j/k move · Enter open · Esc back	
+F0272	components/home/sections/ContactForm.tsx	name	Message	1	components/home/sections/ContactForm.tsx:192	✓ Message sent successfully!	
+F0273	components/layout/Polybar.tsx	name	DLEER	1	components/layout/Polybar.tsx:62	[DLEER]	
+F0274	components/layout/polybar/ThemeTray.tsx	name	Enter	1	components/layout/polybar/ThemeTray.tsx:107	j k Enter	
+F0275	components/mdx/PostAudio.tsx	name	Edition	1	components/mdx/PostAudio.tsx:201	(Audio Edition)	
+F0276	components/tiles/content/ContactContent.tsx	name	Doe	1	components/tiles/content/ContactContent.tsx:95	John Doe	
+F0277	components/tiles/content/ContactContent.tsx	name	Message	1	components/tiles/content/ContactContent.tsx:162	✓ Message sent successfully!	
+F0278	lib/forms/inquiry-emails.tsx	number	20	1	lib/forms/inquiry-emails.tsx:110	talk it through, pick a time for a free 20-minute call:	
+F0279	lib/forms/inquiry-options.ts	number	1	3	lib/forms/inquiry-options.ts:27	1:1 working session	
+F0280	lib/forms/inquiry-options.ts	number	3	1	lib/forms/inquiry-options.ts:33	In 1 to 3 months	
+F0281	lib/forms/inquiry-schema.ts	number	2	1	lib/forms/inquiry-schema.ts:29	Name must be at least 2 characters	
+F0282	/blog/ai-productivity-terminal-agents	name	ChatGPT	3	content/blog/ai-productivity-terminal-agents/index.mdx:4	Stop copy-pasting into ChatGPT. Terminal AI agents like Claude Code an	
+F0283	/blog/ai-productivity-terminal-agents	name	Claude Code	7	content/blog/ai-productivity-terminal-agents/index.mdx:4	g into ChatGPT. Terminal AI agents like Claude Code and Codex CLI actually do the work whil	
+F0284	/blog/ai-productivity-terminal-agents	name	Codex CLI	5	content/blog/ai-productivity-terminal-agents/index.mdx:4	Terminal AI agents like Claude Code and Codex CLI actually do the work while you focus on	
+F0285	/blog/ai-productivity-terminal-agents	number	2023	1	content/blog/ai-productivity-terminal-agents/index.mdx:12	ChatGPT and your work, you're living in 2023. Terminal agents are here.	
+F0286	/blog/ai-productivity-terminal-agents	number	10	2	content/blog/ai-productivity-terminal-agents/index.mdx:35	This is 10 context switches for one fix. Your brai	
+F0287	/blog/ai-productivity-terminal-agents	name	Anthropic	2	content/blog/ai-productivity-terminal-agents/index.mdx:39	aduate from chat to agent. Claude Code (Anthropic) and Codex CLI (OpenAI) are terminal-na	
+F0288	/blog/ai-productivity-terminal-agents	name	OpenAI	1	content/blog/ai-productivity-terminal-agents/index.mdx:39	Claude Code (Anthropic) and Codex CLI (OpenAI) are terminal-native tools that read fi	
+F0289	/blog/ai-productivity-terminal-agents	name	File Access	1	content/blog/ai-productivity-terminal-agents/index.mdx:45	Direct File Access: Both agents read and modify your local	
+F0290	/blog/ai-productivity-terminal-agents	name	MCP	3	content/blog/ai-productivity-terminal-agents/index.mdx:45	local files directly. Claude Code uses MCP servers for full system access. Codex d	
+F0291	/blog/ai-productivity-terminal-agents	name	Codex	6	content/blog/ai-productivity-terminal-agents/index.mdx:45	ses MCP servers for full system access. Codex directly interacts with your file syste	
+F0292	/blog/ai-productivity-terminal-agents	name	Input	1	content/blog/ai-productivity-terminal-agents/index.mdx:47	Multimodal Input: Claude analyzes text and visual elemen	
+F0293	/blog/ai-productivity-terminal-agents	name	Claude	4	content/blog/ai-productivity-terminal-agents/index.mdx:47	Multimodal Input: Claude analyzes text and visual elements in PD	
+F0294	/blog/ai-productivity-terminal-agents	name	PDFs	2	content/blog/ai-productivity-terminal-agents/index.mdx:47	de analyzes text and visual elements in PDFs. Codex uses the flag for visual analysi	
+F0295	/blog/ai-productivity-terminal-agents	name	Search	1	content/blog/ai-productivity-terminal-agents/index.mdx:49	Web Search: Both include real-time web search. No	
+F0296	/blog/ai-productivity-terminal-agents	name	Integration	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	Tool Integration: Claude's MCP protocol connects to Goog	
+F0297	/blog/ai-productivity-terminal-agents	name	Google Workspace	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	tion: Claude's MCP protocol connects to Google Workspace, Slack, Jira. Codex supports similar in	
+F0298	/blog/ai-productivity-terminal-agents	name	Slack	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	protocol connects to Google Workspace, Slack, Jira. Codex supports similar integrati	
+F0299	/blog/ai-productivity-terminal-agents	name	Jira	1	content/blog/ai-productivity-terminal-agents/index.mdx:51	ol connects to Google Workspace, Slack, Jira. Codex supports similar integrations.	
+F0300	/blog/ai-productivity-terminal-agents	name	Spotify	1	content/blog/ai-productivity-terminal-agents/index.mdx:71	Two minutes. Done. If you can install Spotify, you can install this.	
+F0301	/blog/ai-productivity-terminal-agents	name	Excel	1	content/blog/ai-productivity-terminal-agents/index.mdx:75	ng these "coding tools" is like calling Excel a "calculator." The skills AI needs for	
+F0302	/blog/ai-productivity-terminal-agents	name	I/O	1	content/blog/ai-productivity-terminal-agents/index.mdx:75	tor." The skills AI needs for code—file I/O, web access, logic—are the exact skills	
+F0303	/blog/ai-productivity-terminal-agents	name	Chat Fails	3	content/blog/ai-productivity-terminal-agents/index.mdx:87	Why Chat Fails: Can't seamleslly navigate your files,	
+F0304	/blog/ai-productivity-terminal-agents	name	Solution	3	content/blog/ai-productivity-terminal-agents/index.mdx:89	Agent Solution:	
+F0305	/blog/ai-productivity-terminal-agents	name	AND	1	content/blog/ai-productivity-terminal-agents/index.mdx:94	Reads text AND charts from all files	
+F0306	/blog/ai-productivity-terminal-agents	name	PDF	2	content/blog/ai-productivity-terminal-agents/index.mdx:100	ta.csv, generate visualizations, create PDF report"	
+F0307	/blog/ai-productivity-terminal-agents	name	Python	1	content/blog/ai-productivity-terminal-agents/index.mdx:108	Creates Python analysis script	
+F0308	/blog/ai-productivity-terminal-agents	name	PROGRESS.md	1	content/blog/ai-productivity-terminal-agents/index.mdx:115	Task: "Draft team email using PROGRESS.md, Google Calendar, and ~/notes.txt"	
+F0309	/blog/ai-productivity-terminal-agents	name	Google Calendar	1	content/blog/ai-productivity-terminal-agents/index.mdx:115	k: "Draft team email using PROGRESS.md, Google Calendar, and ~/notes.txt"	
+F0310	/blog/ai-productivity-terminal-agents	name	API	1	content/blog/ai-productivity-terminal-agents/index.mdx:124	Queries calendar API	
+F0311	/blog/ai-productivity-terminal-agents	number	4.5	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
+F0312	/blog/ai-productivity-terminal-agents	number	4.1	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
+F0313	/blog/ai-productivity-terminal-agents	name	Claude Sonnet 4.5	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
+F0314	/blog/ai-productivity-terminal-agents	name	Opus 4.1	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	Claude Sonnet 4.5, Opus 4.1	
+F0315	/blog/ai-productivity-terminal-agents	name	GPT-5-Codex	1	content/blog/ai-productivity-terminal-agents/index.mdx:133	GPT-5-Codex	
+F0316	/blog/ai-productivity-terminal-agents	number	90%	1	content/blog/ai-productivity-terminal-agents/index.mdx:134	Raw speed, 90% fewer tokens	
+F0317	/blog/ai-productivity-terminal-agents	name	For	1	content/blog/ai-productivity-terminal-agents/index.mdx:135	Best For	
+F0318	/blog/ai-productivity-terminal-agents	number	$20	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	$20/month Pro plan	
+F0319	/blog/ai-productivity-terminal-agents	name	Pro	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	$20/month Pro plan	
+F0320	/blog/ai-productivity-terminal-agents	name	ChatGPT Plus	1	content/blog/ai-productivity-terminal-agents/index.mdx:136	Included with ChatGPT Plus	
+F0321	/blog/ai-productivity-terminal-agents	name	Access	1	content/blog/ai-productivity-terminal-agents/index.mdx:137	Local Access	
+F0322	/blog/ai-productivity-terminal-agents	number	25	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	uild a NES emulator: Codex built one in 25 minutes. From scratch. In C.	
+F0323	/blog/ai-productivity-terminal-agents	name	NES	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	Build a NES emulator: Codex built one in 25 minutes	
+F0324	/blog/ai-productivity-terminal-agents	name	C	1	content/blog/ai-productivity-terminal-agents/index.mdx:159	Build a NES emulator: Codex built one in 25 minutes. From scrat	
+F0325	/blog/ai-productivity-terminal-agents	number	3,000	1	content/blog/ai-productivity-terminal-agents/index.mdx:161	Refactor 3,000 lines: User gave Codex a mess. Got back	
+F0326	/blog/ai-productivity-terminal-agents	number	1,000	1	content/blog/ai-productivity-terminal-agents/index.mdx:161	lines: User gave Codex a mess. Got back 1,000 clean lines. Working.	
+F0327	/blog/ai-productivity-terminal-agents	number	50	1	content/blog/ai-productivity-terminal-agents/index.mdx:163	Research synthesis: Claude analyzed 50 papers, cross-referenced findings, wrot	
+F0328	/blog/ai-productivity-terminal-agents	number	3	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
+F0329	/blog/ai-productivity-terminal-agents	number	2025	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
+F0330	/blog/ai-productivity-terminal-agents	name	David Leer	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
+F0331	/blog/ai-productivity-terminal-agents	name	November	1	content/blog/ai-productivity-terminal-agents/index.mdx:192	By David Leer • November 3rd 2025	
+F0332	/blog/building-software-like-a-builder	number	$548	1	content/blog/building-software-like-a-builder/index.mdx:12	The $548 Million Lesson	
+F0333	/blog/building-software-like-a-builder	name	Silverdale	2	content/blog/building-software-like-a-builder/index.mdx:14	hip software on a muddy construction in Silverdale, Washington.	
+F0334	/blog/building-software-like-a-builder	name	Washington	1	content/blog/building-software-like-a-builder/index.mdx:14	on a muddy construction in Silverdale, Washington.	
+F0335	/blog/building-software-like-a-builder	name	WSU	2	content/blog/building-software-like-a-builder/index.mdx:16	Hanging the WSU flag on a tower crane at St. Michael Me	
+F0336	/blog/building-software-like-a-builder	name	St. Michael Medical Center	2	content/blog/building-software-like-a-builder/index.mdx:16	anging the WSU flag on a tower crane at St. Michael Medical Center in Silverdale, WA	
+F0337	/blog/building-software-like-a-builder	name	WA	1	content/blog/building-software-like-a-builder/index.mdx:16	. Michael Medical Center in Silverdale, WA	
+F0338	/blog/building-software-like-a-builder	number	$548 million	1	content/blog/building-software-like-a-builder/index.mdx:25	medical campus was built on a budget of $548 million. My job was coordinating the invisible	
+F0339	/blog/building-software-like-a-builder	name	Chief of Product	1	content/blog/building-software-like-a-builder/index.mdx:27	Today, as a Chief of Product who ships production code using AI, I w	
+F0340	/blog/building-software-like-a-builder	number	800	1	content/blog/building-software-like-a-builder/index.mdx:29	what you want, so you prompt an AI, get 800 lines of code in seconds, then spend tw	
+F0341	/blog/building-software-like-a-builder	name	Karpathy	1	content/blog/building-software-like-a-builder/index.mdx:29	Andrej Karpathy has a name for it: "vibe coding." You k	
+F0342	/blog/building-software-like-a-builder	number	$10	1	content/blog/building-software-like-a-builder/index.mdx:33	tion is sacred—it's where you catch the $10 problems before they become $10 million	
+F0343	/blog/building-software-like-a-builder	number	$10 million	1	content/blog/building-software-like-a-builder/index.mdx:33	tch the $10 problems before they become $10 million lawsuits. It's where every trade aligns	
+F0344	/blog/building-software-like-a-builder	number	5,000	1	content/blog/building-software-like-a-builder/index.mdx:35	rkflow." Martin Fowler's site dedicated 5,000 words to it.	
+F0345	/blog/building-software-like-a-builder	name	Spec-Driven Development	2	content/blog/building-software-like-a-builder/index.mdx:35	his approach is formally referred to as Spec-Driven Development. Anthropic built it into Claude Code. G	
+F0346	/blog/building-software-like-a-builder	name	Anthropic	1	content/blog/building-software-like-a-builder/index.mdx:35	referred to as Spec-Driven Development. Anthropic built it into Claude Code. GitHub calls	
+F0347	/blog/building-software-like-a-builder	name	Claude Code	2	content/blog/building-software-like-a-builder/index.mdx:35	en Development. Anthropic built it into Claude Code. GitHub calls it "the golden workflow."	
+F0348	/blog/building-software-like-a-builder	name	GitHub	1	content/blog/building-software-like-a-builder/index.mdx:35	t. Anthropic built it into Claude Code. GitHub calls it "the golden workflow." Martin	
+F0349	/blog/building-software-like-a-builder	name	Martin Fowler	2	content/blog/building-software-like-a-builder/index.mdx:35	GitHub calls it "the golden workflow." Martin Fowler's site dedicated 5,000 words to it.	
+F0350	/blog/building-software-like-a-builder	number	$3,100	1	content/blog/building-software-like-a-builder/index.mdx:39	eks with Cursor's help—just generated a $3,100 Vercel bill. For a todo app with 200 us	
+F0351	/blog/building-software-like-a-builder	number	200	2	content/blog/building-software-like-a-builder/index.mdx:39	$3,100 Vercel bill. For a todo app with 200 users.	
+F0352	/blog/building-software-like-a-builder	name	Next.js	1	content/blog/building-software-like-a-builder/index.mdx:39	th, a founder messaged me in panic. His Next.js app—built in two weeks with Cursor's he	
+F0353	/blog/building-software-like-a-builder	name	Cursor	3	content/blog/building-software-like-a-builder/index.mdx:39	His Next.js app—built in two weeks with Cursor's help—just generated a $3,100 Vercel b	
+F0354	/blog/building-software-like-a-builder	name	Vercel	1	content/blog/building-software-like-a-builder/index.mdx:39	h Cursor's help—just generated a $3,100 Vercel bill. For a todo app with 200 users.	
+F0355	/blog/building-software-like-a-builder	name	AI-generated	1	content/blog/building-software-like-a-builder/index.mdx:41	The culprit? His AI-generated code:	
+F0356	/blog/building-software-like-a-builder	name	API	2	content/blog/building-software-like-a-builder/index.mdx:43	API routes fetching entire tables into memo	
+F0357	/blog/building-software-like-a-builder	number	378,000	1	content/blog/building-software-like-a-builder/index.mdx:45	A sitemap.xml regenerating dynamically (378,000 requests = massive bandwidth)	
+F0358	/blog/building-software-like-a-builder	number	2x	1	content/blog/building-software-like-a-builder/index.mdx:49	ty. McKinsey claims AI makes developers 2x faster at "coding tasks." But speed was	
+F0359	/blog/building-software-like-a-builder	name	McKinsey	1	content/blog/building-software-like-a-builder/index.mdx:49	is vibe coding's illusion of velocity. McKinsey claims AI makes developers 2x faster at	
+F0360	/blog/building-software-like-a-builder	name	Orosz	1	content/blog/building-software-like-a-builder/index.mdx:49	speed was never the bottleneck. Gergely Orosz nails it: the real bottlenecks are clar	
+F0361	/blog/building-software-like-a-builder	number	7	1	content/blog/building-software-like-a-builder/index.mdx:53	GitLab found AI-assisted projects have 7-8x more code duplication. Google's rese	
+F0362	/blog/building-software-like-a-builder	number	16%	1	content/blog/building-software-like-a-builder/index.mdx:53	AI reproduces known vulnerabilities in 16% of generated functions.	
+F0363	/blog/building-software-like-a-builder	name	GitLab	1	content/blog/building-software-like-a-builder/index.mdx:53	w code that might work but doesn't fit. GitLab found AI-assisted projects have 7-8x mo	
+F0364	/blog/building-software-like-a-builder	name	AI-assisted	1	content/blog/building-software-like-a-builder/index.mdx:53	ight work but doesn't fit. GitLab found AI-assisted projects have 7-8x more code duplicatio	
+F0365	/blog/building-software-like-a-builder	name	Google	2	content/blog/building-software-like-a-builder/index.mdx:53	ojects have 7-8x more code duplication. Google's research shows AI reproduces known vu	
+F0366	/blog/building-software-like-a-builder	number	$5	1	content/blog/building-software-like-a-builder/index.mdx:55	g on quicksand. That founder moved to a $5/month VPS. Same app, 600x cheaper.	
+F0367	/blog/building-software-like-a-builder	number	600x	1	content/blog/building-software-like-a-builder/index.mdx:55	nder moved to a $5/month VPS. Same app, 600x cheaper.	
+F0368	/blog/building-software-like-a-builder	name	VPS	1	content/blog/building-software-like-a-builder/index.mdx:55	ksand. That founder moved to a $5/month VPS. Same app, 600x cheaper.	
+F0369	/blog/building-software-like-a-builder	number	80%	1	content/blog/building-software-like-a-builder/index.mdx:65	econstruction isn't optional—it's where 80% of the project's success is determined.	
+F0370	/blog/building-software-like-a-builder	name	Böckeler	1	content/blog/building-software-like-a-builder/index.mdx:74	Birgitta Böckeler, writing for Martin Fowler, calls it Sp	
+F0371	/blog/building-software-like-a-builder	name	NextAuth	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs Gr	
+F0372	/blog/building-software-like-a-builder	name	Clerk	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
+F0373	/blog/building-software-like-a-builder	name	Postgres	1	content/blog/building-software-like-a-builder/index.mdx:81	The "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
+F0374	/blog/building-software-like-a-builder	name	MySQL	1	content/blog/building-software-like-a-builder/index.mdx:81	e "how": NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
+F0375	/blog/building-software-like-a-builder	name	REST	1	content/blog/building-software-like-a-builder/index.mdx:81	: NextAuth vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
+F0376	/blog/building-software-like-a-builder	name	GraphQL	1	content/blog/building-software-like-a-builder/index.mdx:81	th vs Clerk. Postgres vs MySQL. REST vs GraphQL.	
+F0377	/blog/building-software-like-a-builder	name	M1	2	content/blog/building-software-like-a-builder/index.mdx:85	u give AI a bounded problem: "Implement M1 from the spec: Google auth that persist	
+F0378	/blog/building-software-like-a-builder	number	$7 million	1	content/blog/building-software-like-a-builder/index.mdx:89	Sydney Opera House was supposed to cost $7 million and take four years. Without proper pre	
+F0379	/blog/building-software-like-a-builder	number	$102 million	1	content/blog/building-software-like-a-builder/index.mdx:89	Without proper preconstruction, it cost $102 million and took 14 years.	
+F0380	/blog/building-software-like-a-builder	number	14	1	content/blog/building-software-like-a-builder/index.mdx:89	truction, it cost $102 million and took 14 years.	
+F0381	/blog/building-software-like-a-builder	name	Sydney Opera House	3	content/blog/building-software-like-a-builder/index.mdx:89	s learned this lesson the hard way. The Sydney Opera House was supposed to cost $7 million and tak	
+F0382	/blog/building-software-like-a-builder	number	150	2	content/blog/building-software-like-a-builder/index.mdx:132	API returns 200 with user object within 150ms," you're forced to think about perfor	
+F0383	/blog/building-software-like-a-builder	name	OAuth	1	content/blog/building-software-like-a-builder/index.mdx:132	before writing code. When you document "OAuth only, no password storage," you prevent	
+F0384	/blog/building-software-like-a-builder	number	1	2	content/blog/building-software-like-a-builder/index.mdx:138	Phase 1: Spec It (Preconstruction)	
+F0385	/blog/building-software-like-a-builder	name	IDE	1	content/blog/building-software-like-a-builder/index.mdx:140	Don't touch your IDE. Open a markdown file. Write what succe	
+F0386	/blog/building-software-like-a-builder	name	Pro	1	content/blog/building-software-like-a-builder/index.mdx:148	Pro tip for non-technical founders: Use AI	
+F0387	/blog/building-software-like-a-builder	name	Claude	1	content/blog/building-software-like-a-builder/index.mdx:148	al founders: Use AI against itself. Get Claude to write a spec, then ask GPT-4 to tear	
+F0388	/blog/building-software-like-a-builder	name	GPT-4	1	content/blog/building-software-like-a-builder/index.mdx:148	f. Get Claude to write a spec, then ask GPT-4 to tear it apart like a cynical staff e	
+F0389	/blog/building-software-like-a-builder	name	AIs	1	content/blog/building-software-like-a-builder/index.mdx:148	nical staff engineer. The fight between AIs surfaces your unknown unknowns.	
+F0390	/blog/building-software-like-a-builder	number	2	1	content/blog/building-software-like-a-builder/index.mdx:151	Phase 2: Build It (Construction)	
+F0391	/blog/building-software-like-a-builder	number	3	2	content/blog/building-software-like-a-builder/index.mdx:178	Phase 3: Ship It (Post-Construction)	
+F0392	/blog/building-software-like-a-builder	number	99%	1	content/blog/building-software-like-a-builder/index.mdx:197	WebSockets? Somehow functioning. I was 99% done.	
+F0393	/blog/building-software-like-a-builder	name	WebSockets	1	content/blog/building-software-like-a-builder/index.mdx:197	ase auth? Working. Database? Connected. WebSockets? Somehow functioning. I was 99% done.	
+F0394	/blog/building-software-like-a-builder	name	Silicon Valley	1	content/blog/building-software-like-a-builder/index.mdx:215	problems you understand better than any Silicon Valley engineer—is your advantage. With the ri	
+F0395	/blog/building-software-like-a-builder	name	David Leer	1	content/blog/building-software-like-a-builder/index.mdx:221	By David Leer	
+F0396	/blog/generative-engine-optimization-geo	name	GEO	9	content/blog/generative-engine-optimization-geo/index.mdx:4	GEO guide: Structure for AI extraction, win	
+F0397	/blog/generative-engine-optimization-geo	name	ChatGPT	3	content/blog/generative-engine-optimization-geo/index.mdx:4	out, build brand encoding. Get cited by ChatGPT, Perplexity, Google AI. Templates inclu	
+F0398	/blog/generative-engine-optimization-geo	name	Perplexity	2	content/blog/generative-engine-optimization-geo/index.mdx:4	d brand encoding. Get cited by ChatGPT, Perplexity, Google AI. Templates included.	
+F0399	/blog/generative-engine-optimization-geo	name	Google	4	content/blog/generative-engine-optimization-geo/index.mdx:4	ding. Get cited by ChatGPT, Perplexity, Google AI. Templates included.	
+F0400	/blog/generative-engine-optimization-geo	name	SEO	8	content/blog/generative-engine-optimization-geo/index.mdx:12	SEO optimizes for clicks. GEO optimizes for	
+F0401	/blog/generative-engine-optimization-geo	number	1	5	content/blog/generative-engine-optimization-geo/index.mdx:14	ynthesized answer. Success isn't "rank #1"—it's "get cited by the model."	
+F0402	/blog/generative-engine-optimization-geo	name	SERP	2	content/blog/generative-engine-optimization-geo/index.mdx:14	ecades, SEO meant engineering pages for SERP position. Now AI collapses ten blue lin	
+F0403	/blog/generative-engine-optimization-geo	name	Generative Engine Optimization	2	content/blog/generative-engine-optimization-geo/index.mdx:16	Generative Engine Optimization (GEO): structuring content so AI includ	
+F0404	/blog/generative-engine-optimization-geo	name	PageRank	1	content/blog/generative-engine-optimization-geo/index.mdx:24	Hyperlinks & PageRank	
+F0405	/blog/generative-engine-optimization-geo	name	KPIs	1	content/blog/generative-engine-optimization-geo/index.mdx:28	KPIs	
+F0406	/blog/generative-engine-optimization-geo	name	CTR	1	content/blog/generative-engine-optimization-geo/index.mdx:28	Position, CTR, organic sessions	
+F0407	/blog/generative-engine-optimization-geo	number	10+	1	content/blog/generative-engine-optimization-geo/index.mdx:50	One query becomes 10+ searches. If you rank for "best CRM" bu	
+F0408	/blog/generative-engine-optimization-geo	name	CRM	3	content/blog/generative-engine-optimization-geo/index.mdx:50	mes 10+ searches. If you rank for "best CRM" but competitors own "CRM pricing," "CR	
+F0409	/blog/generative-engine-optimization-geo	name	HubSpot	1	content/blog/generative-engine-optimization-geo/index.mdx:50	own "CRM pricing," "CRM reviews," and "HubSpot alternatives," they win the synthesis.	
+F0410	/blog/generative-engine-optimization-geo	name	Generative Engine	1	content/blog/generative-engine-optimization-geo/index.mdx:53	How GEO optimizes content visibility in Generative Engine responses. The pizza website example sh	
+F0411	/blog/generative-engine-optimization-geo	name	AI-generated	1	content/blog/generative-engine-optimization-geo/index.mdx:53	ation techniques increase prominence in AI-generated answers.	
+F0412	/blog/generative-engine-optimization-geo	name	GEO Query Diagram	1	content/blog/generative-engine-optimization-geo/index.mdx:53	GEO Query Diagram showing how optimization improves conte	
+F0413	/blog/generative-engine-optimization-geo	name	Things	1	content/blog/generative-engine-optimization-geo/index.mdx:63	strategic content structuring—the same "Things to do in NY" query now prominently feat	
+F0414	/blog/generative-engine-optimization-geo	name	NY	1	content/blog/generative-engine-optimization-geo/index.mdx:63	t structuring—the same "Things to do in NY" query now prominently features the piz	
+F0415	/blog/generative-engine-optimization-geo	name	AI"—you're	1	content/blog/generative-engine-optimization-geo/index.mdx:67	You're not optimizing for "AI"—you're fighting two distinct battles:	
+F0416	/blog/generative-engine-optimization-geo	name	Front 1	1	content/blog/generative-engine-optimization-geo/index.mdx:69	Front 1 - Real-Time Citability	
+F0417	/blog/generative-engine-optimization-geo	name	Real-Time Citability	1	content/blog/generative-engine-optimization-geo/index.mdx:69	Front 1 - Real-Time Citability	
+F0418	/blog/generative-engine-optimization-geo	name	ChatGPT Search	1	content/blog/generative-engine-optimization-geo/index.mdx:70	Where: ChatGPT Search, Perplexity	
+F0419	/blog/generative-engine-optimization-geo	name	Bing	6	content/blog/generative-engine-optimization-geo/index.mdx:71	How: Live web search via Bing	
+F0420	/blog/generative-engine-optimization-geo	number	2	5	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
+F0421	/blog/generative-engine-optimization-geo	name	Front 2	2	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
+F0422	/blog/generative-engine-optimization-geo	name	Brand Encoding	1	content/blog/generative-engine-optimization-geo/index.mdx:74	Front 2 - Brand Encoding	
+F0423	/blog/generative-engine-optimization-geo	name	GPT-4o API	1	content/blog/generative-engine-optimization-geo/index.mdx:75	Where: GPT-4o API, raw models	
+F0424	/blog/generative-engine-optimization-geo	name	PR	1	content/blog/generative-engine-optimization-geo/index.mdx:77	Win with: Unlinked brand mentions, PR, Wikipedia	
+F0425	/blog/generative-engine-optimization-geo	name	Wikipedia	2	content/blog/generative-engine-optimization-geo/index.mdx:77	Win with: Unlinked brand mentions, PR, Wikipedia	
+F0426	/blog/generative-engine-optimization-geo	name	LLMs	1	content/blog/generative-engine-optimization-geo/index.mdx:86	nger with AI visibility than backlinks. LLMs are semantic—a sentence saying "Accordi	
+F0427	/blog/generative-engine-optimization-geo	name	According	1	content/blog/generative-engine-optimization-geo/index.mdx:86	s. LLMs are semantic—a sentence saying "According to [YourBrand] research..." is more pow	
+F0428	/blog/generative-engine-optimization-geo	name	YourBrand	1	content/blog/generative-engine-optimization-geo/index.mdx:86	mantic—a sentence saying "According to [YourBrand] research..." is more powerful than a h	
+F0429	/blog/generative-engine-optimization-geo	name	H2/H3	1	content/blog/generative-engine-optimization-geo/index.mdx:90	Clear H2/H3 headings matching queries	
+F0430	/blog/generative-engine-optimization-geo	number	30	1	content/blog/generative-engine-optimization-geo/index.mdx:91	30-50 word direct answers opening each sec	
+F0431	/blog/generative-engine-optimization-geo	name	FAQ	1	content/blog/generative-engine-optimization-geo/index.mdx:93	Explicit FAQ with Q&A pairs	
+F0432	/blog/generative-engine-optimization-geo	name	Q&A	1	content/blog/generative-engine-optimization-geo/index.mdx:93	Explicit FAQ with Q&A pairs	
+F0433	/blog/generative-engine-optimization-geo	number	3	2	content/blog/generative-engine-optimization-geo/index.mdx:95	3. SEO Fundamentals (Prerequisite)	
+F0434	/blog/generative-engine-optimization-geo	number	65	1	content/blog/generative-engine-optimization-geo/index.mdx:98	red) can increase content visibility by 65-132%.	
+F0435	/blog/generative-engine-optimization-geo	name	GEO Optimization Examples	1	content/blog/generative-engine-optimization-geo/index.mdx:98	GEO Optimization Examples showing visibility improvements from di	
+F0436	/blog/generative-engine-optimization-geo	number	132%	1	content/blog/generative-engine-optimization-geo/index.mdx:108	anguage—can improve visibility by up to 132%.	
+F0437	/blog/generative-engine-optimization-geo	name	Princeton	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Ins	
+F0438	/blog/generative-engine-optimization-geo	name	Georgia Tech	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows t	
+F0439	/blog/generative-engine-optimization-geo	name	IIT Delhi	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Research from Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows these optimi	
+F0440	/blog/generative-engine-optimization-geo	name	Allen Institute	1	content/blog/generative-engine-optimization-geo/index.mdx:108	Princeton, Georgia Tech, IIT Delhi, and Allen Institute shows these optimization methods delive	
+F0441	/blog/generative-engine-optimization-geo	number	132.4%	1	content/blog/generative-engine-optimization-geo/index.mdx:111	ite Sources: Adding credible citations (132.4% improvement)	
+F0442	/blog/generative-engine-optimization-geo	name	Sources	1	content/blog/generative-engine-optimization-geo/index.mdx:111	Cite Sources: Adding credible citations (132.4% impr	
+F0443	/blog/generative-engine-optimization-geo	number	65.5%	1	content/blog/generative-engine-optimization-geo/index.mdx:112	dition: Including specific data points (65.5% improvement)	
+F0444	/blog/generative-engine-optimization-geo	name	Addition	1	content/blog/generative-engine-optimization-geo/index.mdx:112	Statistics Addition: Including specific data points (65.5%	
+F0445	/blog/generative-engine-optimization-geo	number	89.1%	1	content/blog/generative-engine-optimization-geo/index.mdx:113	Language: Using confident, expert tone (89.1% improvement)	
+F0446	/blog/generative-engine-optimization-geo	name	Language	1	content/blog/generative-engine-optimization-geo/index.mdx:113	Authoritative Language: Using confident, expert tone (89.1% im	
+F0447	/blog/generative-engine-optimization-geo	name	Bing Webmaster Tools	1	content/blog/generative-engine-optimization-geo/index.mdx:124	Bing first: Verify in Bing Webmaster Tools, submit sitemaps	
+F0448	/blog/generative-engine-optimization-geo	name	GPTBot	3	content/blog/generative-engine-optimization-geo/index.mdx:125	llow AI crawlers: Update robots.txt for GPTBot, ClaudeBot	
+F0449	/blog/generative-engine-optimization-geo	name	ClaudeBot	2	content/blog/generative-engine-optimization-geo/index.mdx:125	crawlers: Update robots.txt for GPTBot, ClaudeBot	
+F0450	/blog/generative-engine-optimization-geo	name	FAQPage	2	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
+F0451	/blog/generative-engine-optimization-geo	name	HowTo	1	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
+F0452	/blog/generative-engine-optimization-geo	name	Organization	1	content/blog/generative-engine-optimization-geo/index.mdx:126	Add schema: FAQPage, HowTo, Organization markup	
+F0453	/blog/generative-engine-optimization-geo	name	Voice	1	content/blog/generative-engine-optimization-geo/index.mdx:149	Share of AI Voice: % of AI answers including your brand	
+F0454	/blog/generative-engine-optimization-geo	name	Rate	1	content/blog/generative-engine-optimization-geo/index.mdx:150	Citation Rate: How often and where you're cited	
+F0455	/blog/generative-engine-optimization-geo	name	Coverage	1	content/blog/generative-engine-optimization-geo/index.mdx:151	Corpus Coverage: % of fan-out queries you own	
+F0456	/blog/generative-engine-optimization-geo	name	IPAs	1	content/blog/generative-engine-optimization-geo/index.mdx:157	Single blog post: "Best IPAs in Austin" targeting one keyword.	
+F0457	/blog/generative-engine-optimization-geo	name	Austin	1	content/blog/generative-engine-optimization-geo/index.mdx:157	Single blog post: "Best IPAs in Austin" targeting one keyword.	
+F0458	/blog/generative-engine-optimization-geo	name	Austin Brewery Guide	1	content/blog/generative-engine-optimization-geo/index.mdx:161	Hub: "Ultimate Austin Brewery Guide"	
+F0459	/blog/generative-engine-optimization-geo	name	IPA Lineup & Tasting Notes	1	content/blog/generative-engine-optimization-geo/index.mdx:162	Spoke 1: "Our IPA Lineup & Tasting Notes"	
+F0460	/blog/generative-engine-optimization-geo	name	Patio Hours	1	content/blog/generative-engine-optimization-geo/index.mdx:163	Spoke 2: "Dog-Friendly Patio Hours"	
+F0461	/blog/generative-engine-optimization-geo	name	Events Schedule	1	content/blog/generative-engine-optimization-geo/index.mdx:164	Spoke 3: "Taproom Events Schedule"	
+F0462	/blog/generative-engine-optimization-geo	name	Overviews	1	content/blog/generative-engine-optimization-geo/index.mdx:204	on Google or Bing? Both. Google for AI Overviews. Bing for ChatGPT Search.	
+F0463	/blog/generative-engine-optimization-geo	name	Bing for ChatGPT Search	1	content/blog/generative-engine-optimization-geo/index.mdx:204	or Bing? Both. Google for AI Overviews. Bing for ChatGPT Search.	
+F0464	/blog/generative-engine-optimization-geo	number	27	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
+F0465	/blog/generative-engine-optimization-geo	number	2025	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
+F0466	/blog/generative-engine-optimization-geo	name	David Leer	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
+F0467	/blog/generative-engine-optimization-geo	name	Monday	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
+F0468	/blog/generative-engine-optimization-geo	name	October	1	content/blog/generative-engine-optimization-geo/index.mdx:209	By David Leer • Monday, October 27th 2025	
+F0469	/blog/local-ai-prepping-2025	number	3090	4	content/blog/local-ai-prepping-2025/index.mdx:4	sorable AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Trans	
+F0470	/blog/local-ai-prepping-2025	name	RTX 3090	2	content/blog/local-ai-prepping-2025/index.mdx:4	ncensorable AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Trans	
+F0471	/blog/local-ai-prepping-2025	name	Mac Studio	4	content/blog/local-ai-prepping-2025/index.mdx:4	AI offline. Hardware guide: RTX 3090 to Mac Studio. Solar power specs. Transform static pr	
+F0472	/blog/local-ai-prepping-2025	number	$3,000	1	content/blog/local-ai-prepping-2025/index.mdx:12	bunkers. Here's how to build yours for $3,000.	
+F0473	/blog/local-ai-prepping-2025	name	David Leer	2	content/blog/local-ai-prepping-2025/index.mdx:18	David Leer's homelab GPU server setup for local AI	
+F0474	/blog/local-ai-prepping-2025	name	GPU	2	content/blog/local-ai-prepping-2025/index.mdx:18	David Leer's homelab GPU server setup for local AI inference	
+F0475	/blog/local-ai-prepping-2025	name	PDFs	1	content/blog/local-ai-prepping-2025/index.mdx:34	Static knowledge (books, PDFs) requires expertise to even know what t	
+F0476	/blog/local-ai-prepping-2025	number	103	1	content/blog/local-ai-prepping-2025/index.mdx:38	"My child has a 103F fever, rigid neck, purple rash. I have	
+F0477	/blog/local-ai-prepping-2025	name	LM Studio	3	content/blog/local-ai-prepping-2025/index.mdx:70	ld a portfolio, not a single model. Use LM Studio or Ollama to manage multiple AI models	
+F0478	/blog/local-ai-prepping-2025	name	Ollama	1	content/blog/local-ai-prepping-2025/index.mdx:70	o, not a single model. Use LM Studio or Ollama to manage multiple AI models seamlessly	
+F0479	/blog/local-ai-prepping-2025	name	VRAM Needed	1	content/blog/local-ai-prepping-2025/index.mdx:73	VRAM Needed	
+F0480	/blog/local-ai-prepping-2025	number	2.5	2	content/blog/local-ai-prepping-2025/index.mdx:75	Qwen 2.5	
+F0481	/blog/local-ai-prepping-2025	number	72B	2	content/blog/local-ai-prepping-2025/index.mdx:75	72B	
+F0482	/blog/local-ai-prepping-2025	number	40	2	content/blog/local-ai-prepping-2025/index.mdx:75	40GB	
+F0483	/blog/local-ai-prepping-2025	number	3.3	2	content/blog/local-ai-prepping-2025/index.mdx:76	Llama 3.3	
+F0484	/blog/local-ai-prepping-2025	name	Llama 3.3	2	content/blog/local-ai-prepping-2025/index.mdx:76	Llama 3.3	
+F0485	/blog/local-ai-prepping-2025	number	70B	3	content/blog/local-ai-prepping-2025/index.mdx:76	70B	
+F0486	/blog/local-ai-prepping-2025	number	8	2	content/blog/local-ai-prepping-2025/index.mdx:77	Mistral 8x22B	
+F0487	/blog/local-ai-prepping-2025	name	Mistral	3	content/blog/local-ai-prepping-2025/index.mdx:77	Mistral 8x22B	
+F0488	/blog/local-ai-prepping-2025	number	141B	1	content/blog/local-ai-prepping-2025/index.mdx:77	141B	
+F0489	/blog/local-ai-prepping-2025	number	80	1	content/blog/local-ai-prepping-2025/index.mdx:77	80GB	
+F0490	/blog/local-ai-prepping-2025	name	VRAM	4	content/blog/local-ai-prepping-2025/index.mdx:80	VRAM	
+F0491	/blog/local-ai-prepping-2025	name	SurviveV3	1	content/blog/local-ai-prepping-2025/index.mdx:82	SurviveV3	
+F0492	/blog/local-ai-prepping-2025	number	5	1	content/blog/local-ai-prepping-2025/index.mdx:82	5GB	
+F0493	/blog/local-ai-prepping-2025	name	UltraMedical	1	content/blog/local-ai-prepping-2025/index.mdx:83	UltraMedical	
+F0494	/blog/local-ai-prepping-2025	number	20	3	content/blog/local-ai-prepping-2025/index.mdx:84	20GB	
+F0495	/blog/local-ai-prepping-2025	name	Run	1	content/blog/local-ai-prepping-2025/index.mdx:94	Can Run	
+F0496	/blog/local-ai-prepping-2025	name	RTX 3090 Used	1	content/blog/local-ai-prepping-2025/index.mdx:96	RTX 3090 Used	
+F0497	/blog/local-ai-prepping-2025	number	24	1	content/blog/local-ai-prepping-2025/index.mdx:96	24GB	
+F0498	/blog/local-ai-prepping-2025	number	30B	1	content/blog/local-ai-prepping-2025/index.mdx:96	30B models	
+F0499	/blog/local-ai-prepping-2025	number	250	1	content/blog/local-ai-prepping-2025/index.mdx:96	250W	
+F0500	/blog/local-ai-prepping-2025	number	$700	3	content/blog/local-ai-prepping-2025/index.mdx:96	$700	
+F0501	/blog/local-ai-prepping-2025	number	4060	2	content/blog/local-ai-prepping-2025/index.mdx:97	RTX 4060 Ti	
+F0502	/blog/local-ai-prepping-2025	name	RTX 4060 Ti	2	content/blog/local-ai-prepping-2025/index.mdx:97	RTX 4060 Ti	
+F0503	/blog/local-ai-prepping-2025	number	16	1	content/blog/local-ai-prepping-2025/index.mdx:97	16GB	
+F0504	/blog/local-ai-prepping-2025	number	14B	1	content/blog/local-ai-prepping-2025/index.mdx:97	14B models	
+F0505	/blog/local-ai-prepping-2025	number	150	3	content/blog/local-ai-prepping-2025/index.mdx:97	150W	
+F0506	/blog/local-ai-prepping-2025	number	$400	1	content/blog/local-ai-prepping-2025/index.mdx:97	$400	
+F0507	/blog/local-ai-prepping-2025	number	5090	4	content/blog/local-ai-prepping-2025/index.mdx:98	RTX 5090	
+F0508	/blog/local-ai-prepping-2025	name	RTX 5090	3	content/blog/local-ai-prepping-2025/index.mdx:98	RTX 5090	
+F0509	/blog/local-ai-prepping-2025	number	32	2	content/blog/local-ai-prepping-2025/index.mdx:98	32GB	
+F0510	/blog/local-ai-prepping-2025	number	350	2	content/blog/local-ai-prepping-2025/index.mdx:98	350W	
+F0511	/blog/local-ai-prepping-2025	number	$2500	1	content/blog/local-ai-prepping-2025/index.mdx:98	$2500	
+F0512	/blog/local-ai-prepping-2025	name	Mac Studio M4	1	content/blog/local-ai-prepping-2025/index.mdx:99	Mac Studio M4	
+F0513	/blog/local-ai-prepping-2025	number	128	1	content/blog/local-ai-prepping-2025/index.mdx:99	128GB	
+F0514	/blog/local-ai-prepping-2025	number	180B	1	content/blog/local-ai-prepping-2025/index.mdx:99	180B models	
+F0515	/blog/local-ai-prepping-2025	number	200	3	content/blog/local-ai-prepping-2025/index.mdx:99	200W	
+F0516	/blog/local-ai-prepping-2025	number	$4000	1	content/blog/local-ai-prepping-2025/index.mdx:99	$4000	
+F0517	/blog/local-ai-prepping-2025	name	RTX	2	content/blog/local-ai-prepping-2025/index.mdx:102	Critical difference: RTX systems scale—add more GPUs as needed.	
+F0518	/blog/local-ai-prepping-2025	name	GPUs	1	content/blog/local-ai-prepping-2025/index.mdx:102	difference: RTX systems scale—add more GPUs as needed. Mac Studio is fixed at purch	
+F0519	/blog/local-ai-prepping-2025	number	48	1	content/blog/local-ai-prepping-2025/index.mdx:104	t with one 3090 ($700), add another for 48GB total ($1400). Mac: Buy once at $4000	
+F0520	/blog/local-ai-prepping-2025	number	$1400	1	content/blog/local-ai-prepping-2025/index.mdx:104	090 ($700), add another for 48GB total ($1400). Mac: Buy once at $4000+, no upgrades	
+F0521	/blog/local-ai-prepping-2025	number	$4000+	1	content/blog/local-ai-prepping-2025/index.mdx:104	or 48GB total ($1400). Mac: Buy once at $4000+, no upgrades possible.	
+F0522	/blog/local-ai-prepping-2025	name	Mac	4	content/blog/local-ai-prepping-2025/index.mdx:104	0), add another for 48GB total ($1400). Mac: Buy once at $4000+, no upgrades possib	
+F0523	/blog/local-ai-prepping-2025	number	1000	2	content/blog/local-ai-prepping-2025/index.mdx:111	Fear: "Gaming rigs need 1000W!" Reality: AI inference is memory-boun	
+F0524	/blog/local-ai-prepping-2025	name	RTX 5090 Server	1	content/blog/local-ai-prepping-2025/index.mdx:115	RTX 5090 Server: 350-400W	
+F0525	/blog/local-ai-prepping-2025	name	Array	1	content/blog/local-ai-prepping-2025/index.mdx:125	Solar Array	
+F0526	/blog/local-ai-prepping-2025	name	Bank	1	content/blog/local-ai-prepping-2025/index.mdx:125	Battery Bank	
+F0527	/blog/local-ai-prepping-2025	name	Without Sun	1	content/blog/local-ai-prepping-2025/index.mdx:125	Days Without Sun	
+F0528	/blog/local-ai-prepping-2025	number	6.5	1	content/blog/local-ai-prepping-2025/index.mdx:127	6.5kW	
+F0529	/blog/local-ai-prepping-2025	number	10	1	content/blog/local-ai-prepping-2025/index.mdx:127	10kWh	
+F0530	/blog/local-ai-prepping-2025	number	2.1	2	content/blog/local-ai-prepping-2025/index.mdx:127	2.1 days	
+F0531	/blog/local-ai-prepping-2025	number	$4,500	1	content/blog/local-ai-prepping-2025/index.mdx:127	$4,500	
+F0532	/blog/local-ai-prepping-2025	number	400	1	content/blog/local-ai-prepping-2025/index.mdx:128	GPU (400W)	
+F0533	/blog/local-ai-prepping-2025	number	8.0	1	content/blog/local-ai-prepping-2025/index.mdx:128	8.0kW	
+F0534	/blog/local-ai-prepping-2025	number	$6,500	1	content/blog/local-ai-prepping-2025/index.mdx:128	$6,500	
+F0535	/blog/local-ai-prepping-2025	number	1	1	content/blog/local-ai-prepping-2025/index.mdx:134	Phase 1: Hardware Selection	
+F0536	/blog/local-ai-prepping-2025	name	PC	5	content/blog/local-ai-prepping-2025/index.mdx:135	budget: Used RTX 3090 ($700) + existing PC	
+F0537	/blog/local-ai-prepping-2025	number	$3500	1	content/blog/local-ai-prepping-2025/index.mdx:136	Balanced: RTX 5090 build (~$3500 total)	
+F0538	/blog/local-ai-prepping-2025	number	$6000	1	content/blog/local-ai-prepping-2025/index.mdx:137	aximum capability: Mac Studio M4 Ultra ($6000)	
+F0539	/blog/local-ai-prepping-2025	name	Mac Studio M4 Ultra	1	content/blog/local-ai-prepping-2025/index.mdx:137	Maximum capability: Mac Studio M4 Ultra ($6000)	
+F0540	/blog/local-ai-prepping-2025	number	2	1	content/blog/local-ai-prepping-2025/index.mdx:139	Phase 2: Download Models Now	
+F0541	/blog/local-ai-prepping-2025	name	GUI-based	1	content/blog/local-ai-prepping-2025/index.mdx:142	Install LM Studio (GUI-based, easier for non-technical users)	
+F0542	/blog/local-ai-prepping-2025	name	Hugging Face	1	content/blog/local-ai-prepping-2025/index.mdx:143	wnload essentials through LM Studio and Hugging Face:	
+F0543	/blog/local-ai-prepping-2025	number	32B	1	content/blog/local-ai-prepping-2025/index.mdx:146	Mistral 32B (uncensored) Models are 20-100GB each.	
+F0544	/blog/local-ai-prepping-2025	name	Models	1	content/blog/local-ai-prepping-2025/index.mdx:146	Mistral 32B (uncensored) Models are 20-100GB each. Download now, run fo	
+F0545	/blog/local-ai-prepping-2025	number	3	2	content/blog/local-ai-prepping-2025/index.mdx:149	Phase 3: Power System	
+F0546	/blog/local-ai-prepping-2025	name	kWh	1	content/blog/local-ai-prepping-2025/index.mdx:150	Calculate daily kWh needs	
+F0547	/blog/local-ai-prepping-2025	number	2x	1	content/blog/local-ai-prepping-2025/index.mdx:151	Size solar array for 2x generation	
+F0548	/blog/local-ai-prepping-2025	number	2+	1	content/blog/local-ai-prepping-2025/index.mdx:152	Battery bank for 2+ days autonomy	
+F0549	/blog/local-ai-prepping-2025	number	4	1	content/blog/local-ai-prepping-2025/index.mdx:155	Phase 4: Testing	
+F0550	/blog/local-ai-prepping-2025	number	$5K	1	content/blog/local-ai-prepping-2025/index.mdx:172	wer? No. Inference averages 200-400W. A $5K solar kit provides 32kWh/day—enough for	
+F0551	/blog/local-ai-prepping-2025	number	400B	1	content/blog/local-ai-prepping-2025/index.mdx:178	s per day. Mac for intelligence—can run 400B parameter "genius" models that PC can't	
+F0552	/blog/local-ai-prepping-2025	number	2025	1	content/blog/local-ai-prepping-2025/index.mdx:183	By David Leer • November 3rd 2025	
+F0553	/blog/local-ai-prepping-2025	name	November	1	content/blog/local-ai-prepping-2025/index.mdx:183	By David Leer • November 3rd 2025	
+F0554	/blog/claude-code-300-sheet-drawing-set	number	300	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:2	Getting Claude Code to Read a 300-Sheet Drawing Set	
+F0555	/blog/claude-code-300-sheet-drawing-set	name	AgentCM	11	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	AgentCM compiles construction drawings and spec	
+F0556	/blog/claude-code-300-sheet-drawing-set	name	TSV	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	specs into a repository of plain text, TSV and a read-only Postgres database, so t	
+F0557	/blog/claude-code-300-sheet-drawing-set	name	Postgres	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:4	tory of plain text, TSV and a read-only Postgres database, so the agent navigates a plan	
+F0558	/blog/claude-code-300-sheet-drawing-set	name	Why	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	n. For construction professionals, read Why AI Fails on Construction Drawings, and	
+F0559	/blog/claude-code-300-sheet-drawing-set	name	Fails on Construction Drawings	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	construction professionals, read Why AI Fails on Construction Drawings, and How to Fix It.	
+F0560	/blog/claude-code-300-sheet-drawing-set	name	How	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	AI Fails on Construction Drawings, and How to Fix It.	
+F0561	/blog/claude-code-300-sheet-drawing-set	name	Fix It	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:12	ls on Construction Drawings, and How to Fix It.	
+F0562	/blog/claude-code-300-sheet-drawing-set	name	Claude Code	3	content/blog/claude-code-300-sheet-drawing-set/index.mdx:16	Claude Code can work a large codebase without ever	
+F0563	/blog/claude-code-300-sheet-drawing-set	name	PDFs	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:16	it. Hand it a 300-sheet drawing set as PDFs and it can't. AgentCM closes that gap.	
+F0564	/blog/claude-code-300-sheet-drawing-set	number	1,568	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	each page goes in as an image capped at 1,568 visual tokens plus 1,500 to 3,000 token	
+F0565	/blog/claude-code-300-sheet-drawing-set	number	1,500	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	mage capped at 1,568 visual tokens plus 1,500 to 3,000 tokens of text, so one pass ov	
+F0566	/blog/claude-code-300-sheet-drawing-set	number	3,000	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	ed at 1,568 visual tokens plus 1,500 to 3,000 tokens of text, so one pass over 300 sh	
+F0567	/blog/claude-code-300-sheet-drawing-set	number	0.9	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	so one pass over 300 sheets is roughly 0.9 to 1.4 million tokens. That's too much	
+F0568	/blog/claude-code-300-sheet-drawing-set	number	1.4 million	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	pass over 300 sheets is roughly 0.9 to 1.4 million tokens. That's too much to load per que	
+F0569	/blog/claude-code-300-sheet-drawing-set	number	40	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	its detail or a plan against a schedule 40 sheets away.	
+F0570	/blog/claude-code-300-sheet-drawing-set	name	Anthropic	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	eets that all reference each other. Per Anthropic's PDF support docs, each page goes in a	
+F0571	/blog/claude-code-300-sheet-drawing-set	name	PDF	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:20	l reference each other. Per Anthropic's PDF support docs, each page goes in as an i	
+F0572	/blog/claude-code-300-sheet-drawing-set	number	24 x	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, abo	
+F0573	/blog/claude-code-300-sheet-drawing-set	number	36	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about	
+F0574	/blog/claude-code-300-sheet-drawing-set	number	1,344 x	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-in	
+F0575	/blog/claude-code-300-sheet-drawing-set	number	896	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	age. A 24 x 36 sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-inch n	
+F0576	/blog/claude-code-300-sheet-drawing-set	number	37	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-inch note is 3 to 4	
+F0577	/blog/claude-code-300-sheet-drawing-set	number	3	4	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, about	
+F0578	/blog/claude-code-300-sheet-drawing-set	number	4	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:24	The image. A 24 x 36 sheet lands near 1,344 x 896 px, a	
+F0579	/blog/claude-code-300-sheet-drawing-set	name	CAD	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:25	The text layer. It comes out in CAD export order with no layout. Schedules	
+F0580	/blog/claude-code-300-sheet-drawing-set	number	5	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	index is the file tree. A callout like 5/A-501 is an import. A door tag is a for	
+F0581	/blog/claude-code-300-sheet-drawing-set	name	Markdown	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	s it out as text to grep, TSV to parse, Markdown to read and SQL to join.	
+F0582	/blog/claude-code-300-sheet-drawing-set	name	SQL	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:35	rep, TSV to parse, Markdown to read and SQL to join.	
+F0583	/blog/claude-code-300-sheet-drawing-set	number	22	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Express server and React client on Node 22, Postgres in Docker and Poppler for PDF	
+F0584	/blog/claude-code-300-sheet-drawing-set	number	127.0	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Poppler for PDF work, listening only on 127.0.0.1. The app makes no LLM calls.	
+F0585	/blog/claude-code-300-sheet-drawing-set	name	Express	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	Everything runs on your machine: an Express server and React client on Node 22, Pos	
+F0586	/blog/claude-code-300-sheet-drawing-set	name	React	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	on your machine: an Express server and React client on Node 22, Postgres in Docker a	
+F0587	/blog/claude-code-300-sheet-drawing-set	name	Node 22	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	: an Express server and React client on Node 22, Postgres in Docker and Poppler for PDF	
+F0588	/blog/claude-code-300-sheet-drawing-set	name	Docker	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	nd React client on Node 22, Postgres in Docker and Poppler for PDF work, listening onl	
+F0589	/blog/claude-code-300-sheet-drawing-set	name	Poppler for PDF	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	ient on Node 22, Postgres in Docker and Poppler for PDF work, listening only on 127.0.0.1. The	
+F0590	/blog/claude-code-300-sheet-drawing-set	name	LLM	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:39	ing only on 127.0.0.1. The app makes no LLM calls.	
+F0591	/blog/claude-code-300-sheet-drawing-set	name	Poppler	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	s from the PDF's own text layer through Poppler, with coordinates, which is exact for C	
+F0592	/blog/claude-code-300-sheet-drawing-set	name	Google Document	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	rts. Pages with no text layer can go to Google Document AI in your own Google Cloud project, pr	
+F0593	/blog/claude-code-300-sheet-drawing-set	name	Google Cloud	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:41	an go to Google Document AI in your own Google Cloud project, priced per page and sent only	
+F0594	/blog/claude-code-300-sheet-drawing-set	number	200	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:45	der: setup and review time on a typical 200 to 300 sheet set.]	
+F0595	/blog/claude-code-300-sheet-drawing-set	number	0	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:68	e of a sheet's is , with positions from 0 to 1 and the text last, so a whole-cell	
+F0596	/blog/claude-code-300-sheet-drawing-set	number	1	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:68	a sheet's is , with positions from 0 to 1 and the text last, so a whole-cell sear	
+F0597	/blog/claude-code-300-sheet-drawing-set	number	2,576	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	rs at 200 dpi, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolu	
+F0598	/blog/claude-code-300-sheet-drawing-set	number	3.75	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolution tier in	
+F0599	/blog/claude-code-300-sheet-drawing-set	number	2	2	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	The crop solves resolution. renders at 200 dpi, lowered as needed to fit 2,576 p	
+F0600	/blog/claude-code-300-sheet-drawing-set	number	150	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	ocs, and refuses with exit code 2 below 150 dpi so the agent crops smaller instead	
+F0601	/blog/claude-code-300-sheet-drawing-set	number	14	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	f squinting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no	
+F0602	/blog/claude-code-300-sheet-drawing-set	number	19	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	nting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no more t	
+F0603	/blog/claude-code-300-sheet-drawing-set	number	4,784	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:80	tall instead of 3 to 4, at no more than 4,784 visual tokens per crop. and lower the l	
+F0604	/blog/claude-code-300-sheet-drawing-set	name	ASIs	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:88	e set changes the whole way: revisions, ASIs, bulletins. AgentCM keeps history the w	
+F0605	/blog/claude-code-300-sheet-drawing-set	name	YAML	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:96	at version 2, lists every path, column, YAML key, script argument and endpoint an ag	
+F0606	/blog/claude-code-300-sheet-drawing-set	name	Document	1	content/blog/claude-code-300-sheet-drawing-set/index.mdx:106	ocal. The only outside call is optional Document AI in your own Google Cloud project, fo	
+F0607	/blog/why-ai-fails-on-construction-drawings	name	AgentCM	21	content/blog/why-ai-fails-on-construction-drawings/index.mdx:4	AgentCM turns your plan set and specs into an o	
+F0608	/blog/why-ai-fails-on-construction-drawings	name	Claude	31	content/blog/why-ai-fails-on-construction-drawings/index.mdx:4	nd specs into an organized workspace so Claude can actually read them.	
+F0609	/blog/why-ai-fails-on-construction-drawings	number	300	5	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	ood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
+F0610	/blog/why-ai-fails-on-construction-drawings	name	Getting Claude Code	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	. For how it works under the hood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
+F0611	/blog/why-ai-fails-on-construction-drawings	name	Read	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	r the hood, read Getting Claude Code to Read a 300-Sheet Drawing Set.	
+F0612	/blog/why-ai-fails-on-construction-drawings	name	Drawing Set	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:12	Getting Claude Code to Read a 300-Sheet Drawing Set.	
+F0613	/blog/why-ai-fails-on-construction-drawings	name	Project Engineer	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:18	Ask any Project Engineer where the day goes and you'll hear some	
+F0614	/blog/why-ai-fails-on-construction-drawings	name	ChatGPT	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:22	ly. But anyone who has handed Claude or ChatGPT a set of drawing PDFs knows that gettin	
+F0615	/blog/why-ai-fails-on-construction-drawings	name	PDFs	3	content/blog/why-ai-fails-on-construction-drawings/index.mdx:22	nded Claude or ChatGPT a set of drawing PDFs knows that getting quick, reliable answ	
+F0616	/blog/why-ai-fails-on-construction-drawings	number	40	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:28	ail, or check a plan against a schedule 40 sheets later, and it comes back with th	
+F0617	/blog/why-ai-fails-on-construction-drawings	name	PDF	6	content/blog/why-ai-fails-on-construction-drawings/index.mdx:32	A PDF gives AI two ways to see a sheet, and b	
+F0618	/blog/why-ai-fails-on-construction-drawings	number	24 x	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	s whatever text the page carries. For a 24 x 36 sheet that works out to about 37 pix	
+F0619	/blog/why-ai-fails-on-construction-drawings	number	36	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	tever text the page carries. For a 24 x 36 sheet that works out to about 37 pixels	
+F0620	/blog/why-ai-fails-on-construction-drawings	number	37	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	a 24 x 36 sheet that works out to about 37 pixels per inch, coarser than any scan	
+F0621	/blog/why-ai-fails-on-construction-drawings	number	3	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	tever text the page carries. For a 24 x 36 sheet that works out to about 37 pixel	
+F0622	/blog/why-ai-fails-on-construction-drawings	name	Anthropic	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:34	on the sheet. When Claude reads a PDF, Anthropic's documentation says each page arrives	
+F0623	/blog/why-ai-fails-on-construction-drawings	number	214B	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:35	ce. Ask which hardware set goes on door 214B and you may get the one from the next r	
+F0624	/blog/why-ai-fails-on-construction-drawings	name	Claude Code	3	content/blog/why-ai-fails-on-construction-drawings/index.mdx:45	points to something that really exists. Claude Code is built to work in one. Asked about a	
+F0625	/blog/why-ai-fails-on-construction-drawings	name	English	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:47	sktop app and ask it questions in plain English, with no coding required. It comes with	
+F0626	/blog/why-ai-fails-on-construction-drawings	name	NDAs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	Owner NDAs, company IT policies and confidential b	
+F0627	/blog/why-ai-fails-on-construction-drawings	name	IT	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	Owner NDAs, company IT policies and confidential bid sets make	
+F0628	/blog/why-ai-fails-on-construction-drawings	name	PMs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	nd confidential bid sets make plenty of PMs and PEs wary of uploading drawings to y	
+F0629	/blog/why-ai-fails-on-construction-drawings	name	PEs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:61	dential bid sets make plenty of PMs and PEs wary of uploading drawings to yet anoth	
+F0630	/blog/why-ai-fails-on-construction-drawings	name	Google	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:64	ned pages with no text, you can turn on Google's text recognition, set up in your own	
+F0631	/blog/why-ai-fails-on-construction-drawings	name	Google Cloud	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:64	's text recognition, set up in your own Google Cloud account. Only those pages are sent, and	
+F0632	/blog/why-ai-fails-on-construction-drawings	name	CAD	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:72	pages. Most drawings are exported from CAD software, so the text can be pulled str	
+F0633	/blog/why-ai-fails-on-construction-drawings	number	47	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:73	index. You confirm them once, so "page 47" becomes A-201.	
+F0634	/blog/why-ai-fails-on-construction-drawings	name	A-201	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:73	confirm them once, so "page 47" becomes A-201.	
+F0635	/blog/why-ai-fails-on-construction-drawings	number	200	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:76	long setup and review take on a typical 200 to 300 sheet set.] You do this once per	
+F0636	/blog/why-ai-fails-on-construction-drawings	name	CLAUDE.md	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:86	so adds a plain-text instruction sheet, CLAUDE.md, that Claude reads first whenever it op	
+F0637	/blog/why-ai-fails-on-construction-drawings	number	08	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole p	
+F0638	/blog/why-ai-fails-on-construction-drawings	number	71	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole proj	
+F0639	/blog/why-ai-fails-on-construction-drawings	number	00	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole project	
+F0640	/blog/why-ai-fails-on-construction-drawings	name	Section 08 71 00	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:94	Pulling up Section 08 71 00 on its own instead of the whole project	
+F0641	/blog/why-ai-fails-on-construction-drawings	name	ASIs	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:105	s keep moving the whole way: revisions, ASIs, bulletins, RFI responses and change di	
+F0642	/blog/why-ai-fails-on-construction-drawings	name	RFI	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:105	whole way: revisions, ASIs, bulletins, RFI responses and change directives. Softwa	
+F0643	/blog/why-ai-fails-on-construction-drawings	number	214	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:115	Cross-sheet questions. "Room 214 is shown on A-102. What finishes does t	
+F0644	/blog/why-ai-fails-on-construction-drawings	name	A-102	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:115	-sheet questions. "Room 214 is shown on A-102. What finishes does the schedule call f	
+F0645	/blog/why-ai-fails-on-construction-drawings	name	RFIs	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:116	Drafting RFIs. "The door schedule lists 214B as a 3'-	
+F0646	/blog/why-ai-fails-on-construction-drawings	name	Division 08	1	content/blog/why-ai-fails-on-construction-drawings/index.mdx:118	Spec lookups. "What does Division 08 require for fire-rated door frames, and	
+F0647	/blog/why-ai-fails-on-construction-drawings	name	PE	2	content/blog/why-ai-fails-on-construction-drawings/index.mdx:120	Onboarding to a project. A PE joining mid-project can ask Claude to w	
+F0648	components/lab/home/LabSlides.tsx	number	24	2	components/lab/home/LabSlides.tsx:60	/ 24 h	
+F0649	components/lab/shared/LabAttribution.tsx	number	4.0	2	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
+F0650	components/lab/shared/LabAttribution.tsx	name	IP	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Netw	
+F0651	components/lab/shared/LabAttribution.tsx	name	DB-IP	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo ,	
+F0652	components/lab/shared/LabAttribution.tsx	name	CC BY 4.0	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
+F0653	components/lab/shared/LabAttribution.tsx	name	Network	1	components/lab/shared/LabAttribution.tsx:7	IP geolocation by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
+F0654	components/lab/shared/LabAttribution.tsx	name	IPinfo	1	components/lab/shared/LabAttribution.tsx:7	by DB-IP , CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
+F0655	components/lab/shared/LabAttribution.tsx	name	CC BY-SA 4.0	1	components/lab/shared/LabAttribution.tsx:7	, CC BY 4.0 · Network data by IPinfo , CC BY-SA 4.0	
+F0656	components/lab/telemetry/HostCard.tsx	name	TB	1	components/lab/telemetry/HostCard.tsx:96	/ TB	
+F0657	components/lab/telemetry/LabExtras.tsx	name	TB	1	components/lab/telemetry/LabExtras.tsx:139	/ TB	
+F0658	components/lab/telemetry/LabExtras.tsx	name	ARC	1	components/lab/telemetry/LabExtras.tsx:159	ARC hit	
+F0659	components/lab/telemetry/LabExtras.tsx	number	24	1	components/lab/telemetry/LabExtras.tsx:178	24 h	
+F0660	components/lab/telemetry/LabHowItWorks.tsx	name	JSON	1	components/lab/telemetry/LabHowItWorks.tsx:29	Two small programs on the homelab push JSON documents to a private bucket on a time	
+F0661	components/lab/telemetry/LivePanel.tsx	number	10	2	components/lab/telemetry/LivePanel.tsx:35	Lab, last 10 minutes	
+F0662	components/lab/telemetry/LivePanel.tsx	number	24	1	components/lab/telemetry/LivePanel.tsx:42	The live feed is offline; the 24 h charts above still show the day.	
+F0663	components/lab/telemetry/LivePanel.tsx	number	0	1	components/lab/telemetry/LivePanel.tsx:112	, 0–100 %	
+F0664	components/lab/telemetry/LivePanel.tsx	number	100 %	1	components/lab/telemetry/LivePanel.tsx:112	, 0–100 %	
+F0665	components/lab/telemetry/TelemetryPage.tsx	number	30	1	components/lab/telemetry/TelemetryPage.tsx:66	RAC, load from Prometheus. Pushed every 30 s; nothing at home accepts a connection	
+F0666	components/lab/telemetry/TelemetryPage.tsx	name	PowerEdge	1	components/lab/telemetry/TelemetryPage.tsx:66	Three PowerEdge servers in my homelab, live: power from	
+F0667	components/lab/telemetry/TelemetryPage.tsx	name	iDRAC	1	components/lab/telemetry/TelemetryPage.tsx:66	homelab, live: power from each server's iDRAC, load from Prometheus. Pushed every 30	
+F0668	components/lab/telemetry/TelemetryPage.tsx	name	Prometheus	1	components/lab/telemetry/TelemetryPage.tsx:66	wer from each server's iDRAC, load from Prometheus. Pushed every 30 s; nothing at home acc	
+F0669	components/lab/telemetry/TelemetryPage.tsx	name	kWh	1	components/lab/telemetry/TelemetryPage.tsx:88	kWh	
+F0670	components/lab/telemetry/TelemetryPage.tsx	number	24	5	components/lab/telemetry/TelemetryPage.tsx:94	last 24 h	
+F0671	components/lab/telemetry/TelemetryPhone.tsx	number	24	3	components/lab/telemetry/TelemetryPhone.tsx:38	last 24 h	
+F0672	components/lab/telemetry/TelemetryTables.tsx	number	24	2	components/lab/telemetry/TelemetryTables.tsx:118	util, 24 h	
+F0673	components/lab/telemetry/TelemetryTile.tsx	name	PowerEdge	1	components/lab/telemetry/TelemetryTile.tsx:54	Three PowerEdge servers in my homelab, live. Power is r	
+F0674	components/lab/telemetry/TelemetryTile.tsx	name	iDRAC	1	components/lab/telemetry/TelemetryTile.tsx:54	live. Power is read from each server's iDRAC.	
+F0675	components/lab/telemetry/TelemetryTile.tsx	number	24	4	components/lab/telemetry/TelemetryTile.tsx:72	last 24 h	
+F0676	components/lab/threats/GlobeSlot.tsx	name	WebGL	1	components/lab/threats/GlobeSlot.tsx:102	WebGL not available	
+F0677	components/lab/threats/GlobeSlot.tsx	number	3	1	components/lab/threats/GlobeSlot.tsx:102	loads the 3D map (about KB) on tap	
+F0678	components/lab/threats/GlobeSlot.tsx	name	KB	1	components/lab/threats/GlobeSlot.tsx:102	loads the 3D map (about KB) on tap	
+F0679	components/lab/threats/GlobeSlot.tsx	number	24	1	components/lab/threats/GlobeSlot.tsx:114	Live map: attacks in the last 24 hours from countries	
+F0680	components/lab/threats/stats/Lists.tsx	name	AS	1	components/lab/threats/stats/Lists.tsx:59	AS	
+F0681	components/lab/threats/stats/Lists.tsx	number	5+	2	components/lab/threats/stats/Lists.tsx:105	credentials tried · seen from 5+ sources	
+F0682	components/lab/threats/stats/StatBox.tsx	number	24	1	components/lab/threats/stats/StatBox.tsx:20	none in the last 24 h	
+F0683	components/lab/threats/stats/Summary.tsx	number	24	5	components/lab/threats/stats/Summary.tsx:23	last 24 hours	
+F0684	components/lab/threats/stats/Summary.tsx	number	1	1	components/lab/threats/stats/Summary.tsx:47	last 24 hours, part 1	
+F0685	components/lab/threats/stats/Summary.tsx	number	2	1	components/lab/threats/stats/Summary.tsx:55	last 24 hours, part 2	
+F0686	components/lab/threats/ThreatGlobe.tsx	number	3	1	components/lab/threats/ThreatGlobe.tsx:214	loading the 3D map…	
+F0687	components/lab/threats/ThreatsPage.tsx	name	VM	1	components/lab/threats/ThreatsPage.tsx:50	A honeypot I run on a small cloud VM, plus decoy paths on this site. Every a	
+F0688	components/lab/threats/ThreatsPage.tsx	name	IP	1	components/lab/threats/ThreatsPage.tsx:50	e. Every arc is a real attack from . No IP addresses are shown. How it is built →	
+F0689	components/lab/threats/ThreatsTile.tsx	name	VM	1	components/lab/threats/ThreatsTile.tsx:39	A honeypot I run on a small cloud VM. Every arc is a real attack from . No I	
+F0690	components/lab/threats/ThreatsTile.tsx	name	IP	1	components/lab/threats/ThreatsTile.tsx:39	M. Every arc is a real attack from . No IP addresses are shown.	
+F0691	components/lab/threats/ThreatsTile.tsx	number	24	1	components/lab/threats/ThreatsTile.tsx:55	last 24 h · tap to filter	
+F0692	lib/lab/names.ts	name	NAS	1	lib/lab/names.ts:7	NAS · media	
+F0693	lib/lab/names.ts	name	GPU	1	lib/lab/names.ts:8	GPU · inference	
+F0694	lib/lab/names.ts	name	CI	1	lib/lab/names.ts:9	apps · CI	
+F0695	lib/lab/names.ts	number	$0.2056	1	lib/lab/names.ts:13	Puget Sound Energy residential rate, $0.2056/kWh; excludes the basic charge and taxe	
+F0696	lib/lab/names.ts	name	Puget Sound Energy	2	lib/lab/names.ts:13	Puget Sound Energy residential rate, $0.2056/kWh; excludes	
+F0697	lib/lab/names.ts	number	7	1	lib/lab/names.ts:17	gy's residential rate ($ /kWh, Schedule 7 plus riders; excludes the basic charge	
+F0698	lib/lab/names.ts	name	Schedule 7	1	lib/lab/names.ts:17	ound Energy's residential rate ($ /kWh, Schedule 7 plus riders; excludes the basic charge	
+F0699	lib/lab/names.ts	name	SSH	1	lib/lab/names.ts:37	failed SSH or Telnet logins	
+F0700	lib/lab/names.ts	name	Telnet	1	lib/lab/names.ts:37	failed SSH or Telnet logins	
+F0701	lib/lab/names.ts	name	HTTP	1	lib/lab/names.ts:38	an HTTP request matching an exploit or scanner	
+F0702	config/portfolio.config.ts	name	City	1	config/portfolio.config.ts:24	Your City, Country	
+F0703	config/portfolio.config.ts	name	Country	1	config/portfolio.config.ts:24	Your City, Country	
+F0704	README.md	name	Next.js	3	README.md:5	Next.js	
+F0705	README.md	name	TypeScript	1	README.md:6	TypeScript	
+F0706	README.md	name	Tailwind CSS	3	README.md:7	Tailwind CSS	
+F0707	README.md	name	Collections	2	README.md:8	Content Collections	
+F0708	README.md	name	Resend	4	README.md:9	Resend	
+F0709	README.md	number	15	3	README.md:12	developer portfolio built with Next.js 15, laid out like a tiled Hyprland/Arch Li	
+F0710	README.md	number	3	4	README.md:12	servers, and a honeypot's attacks on a 3D globe. The home page is server-rendere	
+F0711	README.md	name	Next.js 15	1	README.md:12	A developer portfolio built with Next.js 15, laid out like a tiled Hyprland/Arch Li	
+F0712	README.md	name	Hyprland/Arch Linux	1	README.md:12	with Next.js 15, laid out like a tiled Hyprland/Arch Linux desktop. Projects are told as case stud	
+F0713	README.md	name	GPUs	3	README.md:12	shows my homelab live: power, load and GPUs from three PowerEdge servers, and a hon	
+F0714	README.md	name	PowerEdge	1	README.md:12	b live: power, load and GPUs from three PowerEdge servers, and a honeypot's attacks on a	
+F0715	README.md	name	CSS	7	README.md:12	is server-rendered once and laid out by CSS: tiles on desktop, one scrolling column	
+F0716	README.md	name	Railway	2	README.md:12	scrolling column on phones. Deployed on Railway.	
+F0717	README.md	name	Report Issue	1	README.md:17	dleer.ai • The homelab behind ~/lab • Report Issue	
+F0718	README.md	number	4.5	1	README.md:27	Light; every text color is measured at 4.5:1 or better over every wallpaper.	
+F0719	README.md	number	1	1	README.md:27	ht; every text color is measured at 4.5:1 or better over every wallpaper.	
+F0720	README.md	name	Tokyo Night	3	README.md:27	Three presets, fifteen accents. Tokyo Night (above), Nord and Solarized Light; ever	
+F0721	README.md	name	Nord	4	README.md:27	, fifteen accents. Tokyo Night (above), Nord and Solarized Light; every text color i	
+F0722	README.md	name	Solarized Light	3	README.md:27	accents. Tokyo Night (above), Nord and Solarized Light; every text color is measured at 4.5:1	
+F0723	README.md	number	24	9	README.md:35	and what it costs at the current draw, 24 h charts, and a chart of the last 10 mi	
+F0724	README.md	number	10	6	README.md:35	w, 24 h charts, and a chart of the last 10 minutes that moves as new points arrive	
+F0725	README.md	name	IP	3	README.md:39	statistics by category and country. No IP address is ever shown.	
+F0726	README.md	number	1024	3	README.md:54	-rendered once; CSS makes it tiles from 1024 px and one scrolling column below, with	
+F0727	README.md	name	DOM	1	README.md:54	One DOM, two layouts: is server-rendered once;	
+F0728	README.md	name	Tab	1	README.md:55	Keyboard: hjkl between tiles, native Tab, Esc back home, j/k in lists; keyboard	
+F0729	README.md	name	Esc	1	README.md:55	yboard: hjkl between tiles, native Tab, Esc back home, j/k in lists; keyboard focus	
+F0730	README.md	name	MDX	3	README.md:57	Projects as case studies: MDX with frontmatter for the audience, stat	
+F0731	README.md	name	GitHub	6	README.md:57	tter for the audience, status, metrics (GitHub stars read at build) and links; generat	
+F0732	README.md	name	Lab	2	README.md:58	from documents the homelab pushes (see Lab)	
+F0733	README.md	name	Graph	1	README.md:61	Open Graph cards: generated at build time for the	
+F0734	README.md	number	100	2	README.md:62	apers, no animation library; Lighthouse 100 on desktop	
+F0735	README.md	name	Lighthouse 100	1	README.md:62	urred wallpapers, no animation library; Lighthouse 100 on desktop	
+F0736	README.md	number	3000	1	README.md:91	Visit http://localhost:3000	
+F0737	README.md	number	3K	1	README.md:113	key (resend.com - free: 100 emails/day, 3K/month)	
+F0738	README.md	name	Resend API	1	README.md:113	Resend API key (resend.com - free: 100 emails/day,	
+F0739	README.md	name	Cloudflare R2 CDN URL	1	README.md:116	Cloudflare R2 CDN URL (e.g., )	
+F0740	README.md	name	URL	5	README.md:119	GitHub profile URL	
+F0741	README.md	name	LinkedIn	2	README.md:120	LinkedIn profile URL	
+F0742	README.md	name	Open Graph	1	README.md:125	duction URL, for feeds, the sitemap and Open Graph	
+F0743	README.md	name	GitHub API	1	README.md:126	Raises the GitHub API limit for the stars and forks on projec	
+F0744	README.md	name	X	1	README.md:130	A social row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok)	
+F0745	README.md	name	YouTube	1	README.md:130	A social row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofet	
+F0746	README.md	name	Instagram	1	README.md:130	cial row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofetch tile onl	
+F0747	README.md	name	TikTok	1	README.md:130	itHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofetch tile only when i	
+F0748	README.md	name	Cloudflare R2	8	README.md:135	This project supports Cloudflare R2 for image hosting:	
+F0749	README.md	name	CDN	5	README.md:137	Without CDN (default):	
+F0750	README.md	name	CLAUDE.md	3	README.md:144	See CLAUDE.md - Image Storage for setup guide	
+F0751	README.md	name	Image Storage	1	README.md:144	See CLAUDE.md - Image Storage for setup guide	
+F0752	README.md	name	Setup	1	README.md:146	Quick Setup:	
+F0753	README.md	name	Deploy	2	README.md:151	Deploy - images automatically load from CDN!	
+F0754	README.md	name	NAS	2	README.md:155	its cost, load, temperatures, GPUs, the NAS and CI runners, with 24 h charts and a	
+F0755	README.md	name	CI	2	README.md:155	, load, temperatures, GPUs, the NAS and CI runners, with 24 h charts and a moving	
+F0756	README.md	number	404	1	README.md:161	is unchanged and the lab routes return 404. The threat map has its own flag: with	
+F0757	README.md	name	R2	2	README.md:169	bundled synthetic documents instead of R2 (local dev, previews, forks); wins over	
+F0758	README.md	name	Object Read	1	README.md:170	server-side only: an Object Read only token for the bucket the documents	
+F0759	README.md	name	Proxmox	1	README.md:181	epository for the homelab itself: three Proxmox hosts, the monitoring stack and the hon	
+F0760	README.md	name	JSON	1	README.md:181	is site. Two small producers there push JSON documents to a private Cloudflare R2 bu	
+F0761	README.md	name	Zod	1	README.md:181	nly token, validates each one against a Zod mirror of its schema, rejects anything	
+F0762	README.md	number	30	1	README.md:199	every 30 s	
+F0763	README.md	name	CPU	1	README.md:199	cost, the electricity rate, each host's CPU, RAM and inlet temperature, GPUs, the N	
+F0764	README.md	name	RAM	1	README.md:199	the electricity rate, each host's CPU, RAM and inlet temperature, GPUs, the NAS, C	
+F0765	README.md	number	5	3	README.md:200	every 5 min	
+F0766	README.md	number	60	1	README.md:203	every 60 s	
+F0767	README.md	name	JSON Schemas	1	README.md:210	The JSON Schemas: labsnap/schemas/ and threatsnap/schema	
+F0768	README.md	number	0002	1	README.md:216	network zones and ingress) and decision 0002 (why the honeypot runs on a cloud VM an	
+F0769	README.md	name	VM	1	README.md:216	0002 (why the honeypot runs on a cloud VM and the analysis stays at home)	
+F0770	README.md	name	SEO	1	README.md:225	): name, bio, the neofetch social rows, SEO, feature flags	
+F0771	README.md	name	Railpack	2	README.md:238	Auto-deployment with Railpack builder:	
+F0772	README.md	name	New Project	1	README.md:240	Visit railway.app → New Project → Deploy from GitHub	
+F0773	README.md	name	Variables	1	README.md:242	Add environment variables in Variables tab:	
+F0774	README.md	name	Dockerfile	1	README.md:251	Zero-config deployment (no Dockerfile needed)	
+F0775	README.md	name	NEXT_PUBLIC	1	README.md:252	Automatic NEXT_PUBLIC_* variable injection	
+F0776	README.md	name	Vercel	2	README.md:262	Add environment variables via Vercel dashboard → Settings → Environment Vari	
+F0777	README.md	name	Settings	1	README.md:262	onment variables via Vercel dashboard → Settings → Environment Variables.	
+F0778	README.md	name	Environment Variables	1	README.md:262	ables via Vercel dashboard → Settings → Environment Variables.	
+F0779	README.md	number	15.5	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language:	
+F0780	README.md	number	5.0	1	README.md:269	uter and Turbopack Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4	
+F0781	README.md	number	16	2	README.md:269	Styling: Tailwind CSS v4 + modular CSS (16 modules in ) Content: Content Collectio	
+F0782	README.md	number	6.1	1	README.md:269	no animation library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API	
+F0783	README.md	number	7	1	README.md:269	io: HTML5 Audio API + Custom analytics (7 event types) CDN: Cloudflare R2 (image	
+F0784	README.md	number	4.1	1	README.md:269	age storage & delivery) Validation: Zod 4.1 (schema validation) State: React Contex	
+F0785	README.md	name	Next.js 15.5	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language:	
+F0786	README.md	name	App Router	1	README.md:269	Framework: Next.js 15.5 with App Router and Turbopack Language: TypeScript 5.0	
+F0787	README.md	name	Turbopack Language	1	README.md:269	ework: Next.js 15.5 with App Router and Turbopack Language: TypeScript 5.0 (strict mode) Styling:	
+F0788	README.md	name	TypeScript 5.0	1	README.md:269	with App Router and Turbopack Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4	
+F0789	README.md	name	Styling	1	README.md:269	Language: TypeScript 5.0 (strict mode) Styling: Tailwind CSS v4 + modular CSS (16 modu	
+F0790	README.md	name	Content	1	README.md:269	d CSS v4 + modular CSS (16 modules in ) Content: Content Collections + MDX (blog & proj	
+F0791	README.md	name	Animation	1	README.md:269	ent Collections + MDX (blog & projects) Animation: CSS transitions and keyframes (no anim	
+F0792	README.md	name	Email	1	README.md:269	ns and keyframes (no animation library) Email: Resend API 6.1.2 + React Email Audio:	
+F0793	README.md	name	Resend API 6.1.2	1	README.md:269	keyframes (no animation library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API +	
+F0794	README.md	name	React Email Audio	1	README.md:269	tion library) Email: Resend API 6.1.2 + React Email Audio: HTML5 Audio API + Custom analytics (7	
+F0795	README.md	name	HTML5 Audio API	1	README.md:269	: Resend API 6.1.2 + React Email Audio: HTML5 Audio API + Custom analytics (7 event types) CDN:	
+F0796	README.md	name	Custom	1	README.md:269	+ React Email Audio: HTML5 Audio API + Custom analytics (7 event types) CDN: Cloudfla	
+F0797	README.md	name	Validation	1	README.md:269	loudflare R2 (image storage & delivery) Validation: Zod 4.1 (schema validation) State: Rea	
+F0798	README.md	name	Zod 4.1	1	README.md:269	(image storage & delivery) Validation: Zod 4.1 (schema validation) State: React Contex	
+F0799	README.md	name	State	1	README.md:269	Validation: Zod 4.1 (schema validation) State: React Context API (Theme, Focus) Lab:	
+F0800	README.md	name	React Context API	1	README.md:269	ion: Zod 4.1 (schema validation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-onl	
+F0801	README.md	name	Theme	1	README.md:269	a validation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-only R2),	
+F0802	README.md	name	Focus	1	README.md:269	ation) State: React Context API (Theme, Focus) Lab: aws4fetch (read-only R2), globe.g	
+F0803	README.md	name	Fonts	1	README.md:269	the threat map, loaded only when shown) Fonts: JetBrains Mono (self-hosted)	
+F0804	README.md	name	JetBrains Mono	1	README.md:269	eat map, loaded only when shown) Fonts: JetBrains Mono (self-hosted)	
+F0805	README.md	name	MDX Content	1	README.md:285	MDX Content: Blog and projects powered by Content C	
+F0806	README.md	name	Content Collections	2	README.md:285	X Content: Blog and projects powered by Content Collections with syntax highlighting	
+F0807	README.md	name	CDN Integration	1	README.md:286	CDN Integration: Cloudflare R2 for optimized image deli	
+F0808	README.md	name	Security	1	README.md:288	Contact Security: layered spam protection (honeypot, rat	
+F0809	README.md	name	System	2	README.md:289	Theme System: CSS variables; preset and wallpaper pe	
+F0810	README.md	name	localStorage	1	README.md:289	iables; preset and wallpaper persist in localStorage on desktop	
+F0811	README.md	name	Architecture	1	README.md:324	CLAUDE.md - Architecture, commands, and development guide	
+F0812	README.md	name	CONTACT_FORM_SPEC.md	1	README.md:325	CONTACT_FORM_SPEC.md - Contact form implementation details	
+F0813	README.md	name	Contact	1	README.md:325	CONTACT_FORM_SPEC.md - Contact form implementation details	
+F0814	README.md	name	CDN_DEPLOYMENT_SPEC.md	1	README.md:326	CDN_DEPLOYMENT_SPEC.md - Cloudflare R2 CDN setup guide	
+F0815	README.md	name	Cloudflare R2 CDN	1	README.md:326	CDN_DEPLOYMENT_SPEC.md - Cloudflare R2 CDN setup guide	
+F0816	README.md	name	RAILWAY_MEMORY_OPTIMIZATION.md	1	README.md:327	RAILWAY_MEMORY_OPTIMIZATION.md - Railway RAM audit, tuning, and option	
+F0817	README.md	name	Railway RAM	1	README.md:327	RAILWAY_MEMORY_OPTIMIZATION.md - Railway RAM audit, tuning, and optional further sav	
+F0818	README.md	number	2025	1	README.md:336	MIT License © 2025 David Leer	
+F0819	README.md	name	MIT License	1	README.md:336	MIT License © 2025 David Leer	
+F0820	README.md	name	David Leer	2	README.md:336	MIT License © 2025 David Leer	
+F0821	README.md	name	Hyprland	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
+F0822	README.md	name	Dynamic	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
+F0823	README.md	name	Wayland	1	README.md:360	Hyprland - Dynamic tiling Wayland compositor	
+F0824	README.md	name	Linux	1	README.md:361	r/unixporn - Linux customization community	
+F0825	README.md	name	Gjerstad	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout de	
+F0826	README.md	name	Portfolio	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout design	
+F0827	README.md	name	Mobile	1	README.md:363	Kyrre Gjerstad's Portfolio (GitHub) - Mobile layout design	
+F0828	README.md	name	Arctic Ice Studio	1	README.md:368	Nord by Arctic Ice Studio	
+F0829	README.md	name	Solarized	1	README.md:369	Solarized by Ethan Schoonover	
+F0830	README.md	name	Ethan Schoonover	1	README.md:369	Solarized by Ethan Schoonover	
+F0831	README.md	name	Twitter	1	README.md:387	Twitter: @dleer_defi	

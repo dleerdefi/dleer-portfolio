@@ -72,7 +72,7 @@ export function codePlace(file, { isMetadata = false } = {}) {
 }
 
 /** The code the inventory reads: visible strings live here */
-export const CODE_ROOTS = ['app', 'components', 'lib', 'config/portfolio.config.ts'];
+export const CODE_ROOTS = ['app', 'components', 'hooks', 'lib', 'config/portfolio.config.ts'];
 
 /** Code with no visible text, or none that a visitor reads */
 export const CODE_SKIP = [

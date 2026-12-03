@@ -70,7 +70,9 @@ Every word a visitor sees follows [docs/VOICE.md](docs/VOICE.md). The review tha
 five phases with checkpoints where David approves, is [docs/COPY_REVIEW.md](docs/COPY_REVIEW.md):
 read it before changing visible text. `scripts/copy/` reads the site's strings the same way every time
 (`collect.mjs`: content files, JSX and props, metadata, form messages, the Railway values), and
-`docs/copy/` holds the inventory, the facts and the baseline. `npm test` prints the lint's counts
+`docs/copy/` holds the inventory, the facts, the baseline and the audit (`AUDIT.md`; `audit.tsv`, every
+string's three answers, from `scripts/copy/audit.mjs`, which keeps an answer while its string is
+unchanged). `npm test` prints the lint's counts
 and passes until the rewrite ends; then it runs with `--strict`. An exception is a
 `copy-lint-ignore <rule>: <reason>` comment on the string's line or the line above.
 

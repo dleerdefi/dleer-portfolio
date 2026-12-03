@@ -1,7 +1,8 @@
 // The visible strings in a .ts or .tsx file, found with the TypeScript parser (already a dev
 // dependency): JSX text, the attributes a visitor reads or hears (alt, aria-label, title,
 // placeholder), props and object fields that hold copy (label, title, description, error, ...),
-// form validation messages, lists of choices, and the feeds' XML titles and descriptions.
+// constants and maps named for copy (COST_NOTE, LABEL, CATEGORY_MEANING), form validation messages,
+// lists of choices, sentences built in template literals, and the feeds' XML titles and descriptions.
 import ts from 'typescript';
 import { decodeEntities } from './text.mjs';
 
@@ -12,8 +13,12 @@ const KEYS = {
   title: 'heading', heading: 'heading', name: 'heading', label: 'label', cta: 'label', button: 'label',
   description: 'text', summary: 'text', intro: 'text', text: 'text', body: 'text', caption: 'text', hint: 'text',
   note: 'text', subtitle: 'text', tagline: 'text', outcome: 'text', footer: 'text', emptyText: 'text',
-  message: 'message', error: 'message', subject: 'subject', alt: 'alt', placeholder: 'placeholder',
+  message: 'message', error: 'message', subject: 'subject', alt: 'alt', placeholder: 'placeholder', job: 'text',
 };
+/** Constants and maps that hold copy (COST_NOTE, LABEL, BEHAVIOR_LABEL, CATEGORY_MEANING), and an email's subject */
+const COPY_VARIABLE = /^(?:[A-Z][A-Z0-9_]*_)?(?:NOTE|LABELS?|MEANING|MESSAGES?|HINT|CAPTION)$|^subject$/;
+/** Calls whose strings a visitor never reads */
+const SILENT_CALLS = /^(?:console\.\w+|Error|TypeError|RangeError|fetch|URL|URLSearchParams|require|import)$/;
 /** Fields that name things in code more often than they hold copy: only read in the template config */
 const CONFIG_ONLY = new Set(['name']);
 const CONFIG_KEYS = { greeting: 'heading', location: 'text', username: 'text', homeDescription: 'text', currentFocus: 'text' };
@@ -92,6 +97,24 @@ function insideClassCall(node) {
   return false;
 }
 
+/** Inside a log line, an error, a URL or an import: text no visitor reads */
+function silent(node) {
+  for (let n = node.parent; n; n = n.parent) {
+    if ((ts.isCallExpression(n) || ts.isNewExpression(n)) && SILENT_CALLS.test(n.expression.getText())) return true;
+    if (ts.isThrowStatement(n) || ts.isImportDeclaration(n)) return true;
+  }
+  return false;
+}
+
+/** The name of the function a node is in (a declaration, or the variable an arrow is assigned to) */
+function functionName(node) {
+  for (let n = node.parent; n; n = n.parent) {
+    if (ts.isFunctionDeclaration(n) || ts.isMethodDeclaration(n)) return n.name?.getText();
+    if (ts.isVariableDeclaration(n)) return n.name.getText();
+  }
+  return undefined;
+}
+
 /** Rows ({ line, kind, text, metadata?, missingAlt? }) for one source file */
 export function extractCode(file, source) {
   const kindOfScript = file.endsWith('.tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
@@ -99,9 +122,11 @@ export function extractCode(file, source) {
   const isConfig = file === 'config/portfolio.config.ts';
   const rows = [];
   const consumed = new Set();
+  const added = new Set();
   const lineOf = (node) => sf.getLineAndCharacterOfPosition(node.getStart(sf)).line + 1;
   const add = (node, kind, text, extra = {}) => {
     const clean = decodeEntities(text).trim();
+    added.add(node);
     if (clean || extra.missingAlt) rows.push({ line: lineOf(node), kind, text: clean, ...extra });
   };
 
@@ -153,11 +178,39 @@ export function extractCode(file, source) {
       const spreads = node.attributes.properties.some((p) => ts.isJsxSpreadAttribute(p));
       if ((tag === 'img' || tag === 'Image') && !hasAlt && !spreads) add(node, 'alt', '', { missingAlt: true });
     }
+    if (ts.isVariableDeclaration(node) && node.initializer && COPY_VARIABLE.test(node.name.getText())) copyVariable(node);
+    if (ts.isReturnStatement(node) && /^validate/.test(functionName(node) ?? '')) {
+      for (const { node: n, text } of resultStrings(node.expression)) if (isCopy(text, 'message')) add(n, 'message', text);
+    }
     if (ts.isPropertyAssignment(node)) property(node);
     if (ts.isCallExpression(node)) zodMessage(node);
     if (ts.isArrayLiteralExpression(node)) choices(node);
     if ((ts.isTemplateExpression(node) || ts.isNoSubstitutionTemplateLiteral(node)) && /<(title|description)>/.test(node.getText())) feedXml(node);
     ts.forEachChild(node, visit);
+    if (ts.isTemplateExpression(node)) builtSentence(node);
+  }
+
+  function copyVariable(node) {
+    const name = node.name.getText();
+    const kind = name === 'subject' ? 'subject' : /LABEL/.test(name) ? 'label' : 'text';
+    let init = node.initializer;
+    while (ts.isAsExpression(init) || ts.isSatisfiesExpression(init) || ts.isParenthesizedExpression(init)) init = init.expression;
+    const values = ts.isObjectLiteralExpression(init)
+      ? init.properties.filter(ts.isPropertyAssignment).flatMap((p) => resultStrings(p.initializer))
+      : resultStrings(init);
+    for (const { node: n, text } of values) {
+      consumed.add(n);
+      if (isCopy(text, kind)) add(n, kind, text);
+    }
+  }
+
+  /** A sentence put together around values (`${n} targets up`), after the walk has read the rest */
+  function builtSentence(node) {
+    if (added.has(node) || consumed.has(node) || insideClassCall(node) || silent(node) || inMetadata(node)) return;
+    const text = templateText(node).replace(/<[^>]+>/g, ' ').trim(); // a tooltip's HTML
+    const bare = text.replace(/\{…\}/g, ' ').replace(/\s+/g, ' ').trim();
+    const sentence = /\s/.test(text) && /^[\p{L}{…]/u.test(text) && (bare.match(/\p{L}{2,}/gu) ?? []).length >= 2;
+    if (sentence && isCopy(bare, 'text')) add(node, 'text', text);
   }
 
   function attribute(node) {
