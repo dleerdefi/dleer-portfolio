@@ -238,6 +238,11 @@ cards leave the covers out so the featured three fit the first screen.
 points: a `blog` polybar workspace, `blog/` in the contents tree and a phone "Writing" section with
 its rail dot. With it off the posts stay at their URLs, in the sitemap (at lower priority), RSS and
 the JSON feed, and behind the home page's `writing →` link, and `/blog` says it is an archive.
+A post with `status: draft` opens only under `npm run dev`: a production build answers 404, leaves
+it out of every list, feed and the sitemap, and drops project links to it until it is published
+(`postVisible()` in `lib/content-index.ts`). With the services flag on, `/blog` lists the services
+page's posts first under their own heading (`writing.blog` in `content/services/construction.mdx`,
+`lib/blog-groups.ts`) and the rest after.
 
 #### MDX Components
 

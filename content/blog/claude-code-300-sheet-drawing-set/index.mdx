@@ -1,0 +1,114 @@
+---
+title: "Getting Claude Code to Read a 300-Sheet Drawing Set"
+slug: "claude-code-300-sheet-drawing-set"
+summary: "AgentCM compiles construction drawings and specs into a repository of plain text, TSV and a read-only Postgres database, so the agent navigates a plan set the way it navigates code."
+date: "2026-12-03"
+tags: ["construction", "agentcm", "claude-code", "agents"]
+status: "draft"
+series: "AgentCM"
+---
+
+<Admonition type="info" title="Two versions">
+This is the technical version. For construction professionals, read
+[Why AI Fails on Construction Drawings, and How to Fix It](/blog/why-ai-fails-on-construction-drawings).
+</Admonition>
+
+Claude Code can work a large codebase without ever loading it. Hand it a 300-sheet drawing set as PDFs and it can't. AgentCM closes that gap. It compiles a construction project folder into `.construction/`, plus a `CLAUDE.md` that tells the agent where to start, and the agent comes back with answers it can cite and you can check: the right sheet, the right schedule row, the right detail.
+
+## Two problems with raw PDFs
+
+**Scale.** A drawing set is hundreds of large, dense sheets that all reference each other. Per Anthropic's PDF support docs, each page goes in as an image capped at 1,568 visual tokens plus 1,500 to 3,000 tokens of text, so one pass over 300 sheets is roughly 0.9 to 1.4 million tokens. That's too much to load per question, so the agent rereads or guesses which sheets matter, and loses the thread on cross-sheet lookups like a callout to its detail or a plan against a schedule 40 sheets away.
+
+**The medium.** Models are far stronger with text than with images, and a drawing encodes its meaning in position and linework. A PDF gives the agent two lossy channels:
+
+- **The image.** A 24 x 36 sheet lands near 1,344 x 896 px, about 37 px per inch. A 3/32-inch note is 3 to 4 px tall.
+- **The text layer.** It comes out in CAD export order with no layout. Schedules flatten into a stream of cells, and scans have no text at all.
+
+Either way, the agent answers just as confidently from a blurred image or a partial read.
+
+<Admonition type="note" title="Image to come">
+One detail at whole-sheet PDF resolution next to the same detail rendered by `crop.sh`.
+</Admonition>
+
+## A drawing set is a codebase with drawn references
+
+Sheets are files, and the sheet index is the file tree. A callout like 5/A-501 is an import. A door tag is a foreign key into the door schedule. A spec section number is a module path. Codebases have the scale problem too, and repos solved it: an index, grep, follow the references. They never had the second problem, because code is already text. AgentCM extracts the drawn structure, has a person confirm it, and writes it out as text to grep, TSV to parse, Markdown to read and SQL to join.
+
+## The pipeline
+
+Everything runs on your machine: an Express server and React client on Node 22, Postgres in Docker and Poppler for PDF work, listening only on 127.0.0.1. The app makes no LLM calls.
+
+1. **Extract.** Text comes from the PDF's own text layer through Poppler, with coordinates, which is exact for CAD exports. Pages with no text layer can go to Google Document AI in your own Google Cloud project, priced per page and sent only when you choose. Otherwise they're marked text-only and fixed by hand on the review canvas, with batch fixes across sheets.
+2. **Index the sheets.** Sheet numbers and titles are proposed from title blocks and the sheet index, then confirmed by a person. Everything else resolves against this index.
+3. **Build vocabularies.** Schedules, legends and abbreviation lists declare the project's identifiers: room numbers, door marks, equipment tags. Detection matches against what the set declares instead of guessing what a tag looks like. That is where the accuracy comes from.
+4. **Calibrate.** What no list declares, mainly callouts and grid bubbles, is learned from a few examples marked on one sheet, then detected across the set. A callout is accepted only if its sheet number resolves in the index, and its view number ties it to the target view, which gives it a kind: detail, section, elevation or enlarged plan.
+5. **Review.** Every detection is a pending card in a review gallery until a person accepts it. [Placeholder: setup and review time on a typical 200 to 300 sheet set.]
+
+<Admonition type="note" title="Image to come">
+The review gallery.
+</Admonition>
+
+## The output: .construction/
+
+<Terminal cmd="tree .construction">{`
+|.construction/
+|├── CLAUDE.md                          # navigation guide; the project's own CLAUDE.md imports it
+|├── INDEX.md                           # every sheet, spec section and schedule
+|├── sheets/<sheet>.{txt,tsv,rows.txt,groups.tsv}
+|├── schedules/<sheet>-<n>.tsv          # one table per schedule, legend or keyed-notes table
+|├── specs/<section>.txt
+|├── tags.tsv, xrefs.tsv, abbreviations.tsv
+|├── CHANGES.md, versions.tsv, history/ # once anything is reissued
+|├── pending.tsv                        # only while AgentCM is behind
+|├── crop.sh, query.sh                  # plus PowerShell versions
+|├── database.yaml, db_schema.yaml
+|└── project.yaml                       # includes contract_version
+`}</Terminal>
+
+Each line of a sheet's `.tsv` is `x y w h source tag how label para view zone text`, with positions from 0 to 1 and the text last, so a whole-cell search anchors on `$`. `tags.tsv` and `xrefs.tsv` are the graph's nodes and edges as flat files. Their `how` column says whether a fact was accepted by a person, came from a confirmed schedule, or was read from text alone, so the agent knows what to trust and what to check.
+
+## How the agent works it
+
+`.construction/CLAUDE.md` sets the order: read `INDEX.md`, check `pending.tsv`, search, read tables and specs, query for joins, crop last.
+
+```bash
+grep -P '^214B\tdoor\t' .construction/tags.tsv
+sh .construction/query.sh "SELECT ... FROM v_room_profile WHERE ..."
+sh .construction/crop.sh A-501 0.62 0.10 0.18 0.14
+```
+
+Every step but the crop reads kilobytes, not the set. The crop solves resolution. `crop.sh` renders at 200 dpi, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolution tier in Anthropic's vision docs, and refuses with exit code 2 below 150 dpi so the agent crops smaller instead of squinting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no more than 4,784 visual tokens per crop. `AGENTCM_CROP_MAX_EDGE` and `AGENTCM_CROP_MAX_PIXELS` lower the limits for models on the standard tier.
+
+<Admonition type="note" title="Image to come">
+A real prompt and the agent's answer, citing a sheet, a schedule row and a crop.
+</Admonition>
+
+## Revisions: version history for a drawing set
+
+A project runs for years, and the set changes the whole way: revisions, ASIs, bulletins. AgentCM keeps history the way version control does for code. Process new files reads only files it hasn't read, and asks before reading copies whose pages match an existing set by text. Once a sheet or spec section is reissued, `versions.tsv` records every version (`sheet rev date status superseded_by issued_by pdf page confirmed`), `CHANGES.md` says what each new version changed, and `history/` keeps the earlier versions' text, so the agent can answer what changed, not just what a sheet says now. The folder isn't watched yet: rescan or reopen the project after adding files.
+
+## Sharing with a team
+
+`.construction/` lives inside the project folder, so it travels with it. Zip it, sync it or share it, and every teammate's Claude Code works from the same index, tables and links. No credentials travel with it, because the reader role's password stays in AgentCM's own data folder. Two scripts still need local pieces: `query.sh` needs the machine running AgentCM's database, and `crop.sh` needs Poppler.
+
+## The contract
+
+`docs/AGENT_CONTRACT.md`, now at version 2, lists every path, column, YAML key, script argument and endpoint an agent or skill may rely on, and a test checks each one against the code. The rules worth knowing:
+
+- `project.yaml` present means AgentCM mode. Check `contract_version`.
+- A missing file means AgentCM hasn't processed that sheet. An empty search means "not in the index", not "doesn't exist".
+- AgentCM is the only writer of `.construction/` outside `skills/`. Skills write back only through `schedules/ingest`, `schedules/reconcile` and `tag-detections/ingest`, and detected tags arrive as pending cards for a person to review.
+- When sources disagree, the drawing beats a person's confirmation, which beats text-only extraction, which beats a skill's own.
+- Adding a file, column or key doesn't change the version. Changing or removing one does.
+
+## Guarantees
+
+- **Local.** The only outside call is optional Document AI in your own Google Cloud project, for pages with no text layer, sent only when you choose.
+- **Small reads.** Claude Code sees only the files it opens for each question, kilobytes rather than the set.
+- **Read-only.** Agents query through a reader role whose password never enters the project folder. The role can read every project in that AgentCM instance, not just the current one.
+- **Human-confirmed.** Tags and callouts are proposals until accepted, and `how` carries that to the agent.
+- **Scoped and reversible.** AgentCM writes `.construction/` and one marked block in `CLAUDE.md`, and touches your PDFs only when asked, after a backup.
+
+## Try it
+
+[Placeholder: link to the waitlist, a walkthrough video or a sample set.] If you build on it, treat the contract as the interface: target a version, read the files, and send corrections back through the endpoints instead of editing them.

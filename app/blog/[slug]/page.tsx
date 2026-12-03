@@ -6,6 +6,7 @@ import { allBlogs } from 'content-collections';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getPortfolioConfig } from '@/config/portfolio.config';
+import { postVisible } from '@/lib/content-index';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import { ReadingProgress } from '@/components/blog/ReadingProgress';
 import { CodeCopyButton } from '@/components/blog/CodeCopyButton';
@@ -22,7 +23,8 @@ import rehypeSlug from 'rehype-slug';
  * A post's narration is public/audio/blog/<slug>.mp3 (a CDN serves a copy of that tree), so the
  * page renders the player itself: found in the browser after load, it pushed the article down
  * (CLS 0.22 on phones; docs/PORTFOLIO_V2_SPEC.md phase 6). A post without a local file keeps the
- * browser's check, for audio kept only on a CDN.
+ * browser's check only when a CDN is set (NEXT_PUBLIC_CDN_URL), for audio kept only there; without
+ * one the local check is the answer, and probing would log a 404 on every post with no narration.
  */
 function hasLocalAudio(slug: string): boolean {
   return fs.existsSync(path.join(process.cwd(), 'public', 'audio', 'blog', `${slug}.mp3`));
@@ -40,7 +42,7 @@ interface BlogPostPageProps {
  */
 export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const blog = allBlogs.find((b) => b.slug === slug);
+  const blog = allBlogs.find((b) => b.slug === slug && postVisible(b.status));
 
   if (!blog) {
     return {
@@ -85,7 +87,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
  */
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
-  const blog = allBlogs.find((b) => b.slug === slug);
+  const blog = allBlogs.find((b) => b.slug === slug && postVisible(b.status));
 
   if (!blog) {
     notFound();
@@ -137,9 +139,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Audio Player */}
           {hasLocalAudio(blog.slug) ? (
             <PostAudio src={getBlogAudioPath(blog.slug)} title={`Listen to "${blog.title}"`} postSlug={blog.slug} className="mb-10" />
-          ) : (
+          ) : process.env.NEXT_PUBLIC_CDN_URL ? (
             <AutoPostAudio slug={blog.slug} title={blog.title} className="mb-10" />
-          )}
+          ) : null}
 
           {/* Title and metadata */}
           <header className="mb-12 pb-8 border-b-2" style={{ borderColor: 'var(--theme-border)' }}>
@@ -265,7 +267,7 @@ export const revalidate = 86400;
  * Enables static generation at build time
  */
 export function generateStaticParams() {
-  return allBlogs.map((blog) => ({
+  return allBlogs.filter((blog) => postVisible(blog.status)).map((blog) => ({
     slug: blog.slug,
   }));
 }

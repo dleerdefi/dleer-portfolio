@@ -44,7 +44,13 @@ export const servicesSchema = z.object({
   steps: z.object({ heading: z.string(), items: z.array(z.object({ title: z.string(), body: z.string() })).min(1) }),
   tutorials: z.object({ heading: z.string(), intro: z.string(), videos: z.array(tutorialSchema).default([]) }),
   /** Published posts carrying this tag are listed, newest first */
-  writing: z.object({ heading: z.string(), intro: z.string(), tag: z.string() }),
+  writing: z.object({
+    heading: z.string(),
+    intro: z.string(),
+    tag: z.string(),
+    /** /blog's two groups while the flag is on: posts with `tag` first, then the rest */
+    blog: z.object({ heading: z.string(), earlier: z.string() }).optional(),
+  }),
   faq: z.object({ heading: z.string(), items: z.array(z.object({ q: z.string(), a: z.string() })) }),
   licensing: z.object({ heading: z.string(), body: z.string() }).optional(),
   inquiry: z.object({ heading: z.string(), intro: z.string() }),
