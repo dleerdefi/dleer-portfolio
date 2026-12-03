@@ -18,10 +18,11 @@ home-016	components/home/sections/PhoneSections.tsx:15	home	buyer	heading	1	Writ
 home-017	components/home/sections/PhoneSections.tsx:29	home	buyer	label	2	all {…} posts →
 home-018	components/home/sections/PhoneSections.tsx:29	home	buyer	label	2	all writing →
 home-019	railway:NEXT_PUBLIC_BIO_INTRO	home	buyer	paragraph	6	I integrate AI with construction management.
-home-020	railway:NEXT_PUBLIC_BIO_SUMMARY	home	buyer	paragraph	58	I started as a commercial construction project engineer, managing $63M in scope and leading 12+ engineers on a hospital campus build. In 2021 I moved into software as a founder and CEO, raising capital and leading product development, then became Chief Product Officer at a consumer AI startup. I've built with AI coding tools since ChatGPT's first release.
+home-020	railway:NEXT_PUBLIC_BIO_SUMMARY	home	buyer	paragraph	42	I started my career in construction management as a project engineer where I managed $63M of scope on a hospital campus. Later, I moved into software development as a founder and CEO, and later Chief Product Officer at a consumer AI startup.
 home-021	railway:NEXT_PUBLIC_GREETING	home	buyer	heading	4	Hi, I'm David Leer
 home-022	railway:NEXT_PUBLIC_LOCATION	home	buyer	text	2	Seattle, WA
-home-023	railway:NEXT_PUBLIC_TITLE	home	buyer	text	3	Founder & Software Engineer
+home-023	railway:NEXT_PUBLIC_PROFILE_ALT	home	buyer	alt	3	David in Tokyo
+home-024	railway:NEXT_PUBLIC_TITLE	home	buyer	text	2	Founder & Engineer
 metadata-001	app/blog/[slug]/page.tsx:49	metadata	buyer	page-title	4	Blog Post Not Found
 metadata-002	app/blog/[slug]/page.tsx:50	metadata	buyer	description	8	The requested blog post could not be found.
 metadata-003	app/blog/page.tsx:12	metadata	buyer	page-title	1	Writing
@@ -41,8 +42,8 @@ metadata-016	app/rss.xml/route.ts:13	metadata	buyer	page-title	2	Portfolio Blog
 metadata-017	app/rss.xml/route.ts:13	metadata	buyer	description	11	Technical articles and insights on software engineering, AI, and web development
 metadata-018	lib/og/card.tsx:84	metadata	buyer	text	1	portfolio
 metadata-019	lib/og/card.tsx:119	metadata	buyer	text	1	portfolio
-metadata-020	railway:NEXT_PUBLIC_SEO_DESCRIPTION	metadata	buyer	description	22	Former construction project engineer building open-source AI tools for drawings, specs and submittals. Training, project setup and custom skills for construction teams.
-metadata-021	railway:NEXT_PUBLIC_SEO_TITLE	metadata	buyer	page-title	6	David Leer | AI for construction documents
+metadata-020	railway:NEXT_PUBLIC_SEO_DESCRIPTION	metadata	buyer	description	20	Former construction project engineer building open-source AI tools for construction management. Training, project setup and custom skills for construction teams.
+metadata-021	railway:NEXT_PUBLIC_SEO_TITLE	metadata	buyer	page-title	3	David Leer | Portfolio
 services-001	components/services/InquiryForm.tsx:104	services	buyer	text	7	Thanks, I'll reply within one business day.
 services-002	components/services/InquiryForm.tsx:107	services	buyer	label	4	Book a 20-minute call
 services-003	components/services/InquiryForm.tsx:120	services	buyer	field-label	3	Website (leave blank)
@@ -65,64 +66,68 @@ services-019	components/services/ServicesView.tsx:49	services	buyer	aria	1	Backg
 services-020	components/services/ServicesView.tsx:105	services	buyer	label	1	← home
 services-021	content/services/construction.mdx:5	services	buyer	page-title	4	AI for construction documents
 services-022	content/services/construction.mdx:6	services	buyer	description	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
-services-023	content/services/construction.mdx:15	services	buyer	list-item	19	Former commercial construction project engineer: $63M of scope and a team of 12+ engineers on a $548M hospital campus.
-services-024	content/services/construction.mdx:16	services	buyer	list-item	14	Author of Construction Skills for Claude Code (MIT) and AgentCM (AGPL-3.0), both open source.
-services-025	content/services/construction.mdx:17	services	buyer	list-item	11	Tested on real, publicly posted bid sets, with the evals published.
-services-026	content/services/construction.mdx:20	services	buyer	heading	2	The tools
-services-027	content/services/construction.mdx:24	services	buyer	heading	4	Ways to work together
-services-028	content/services/construction.mdx:27	services	buyer	heading	2	Project setup
-services-029	content/services/construction.mdx:28	services	buyer	text	8	One live project, AI-ready in about two weeks.
-services-030	content/services/construction.mdx:30	services	buyer	list-item	4	Folder audit and structure
-services-031	content/services/construction.mdx:31	services	buyer	list-item	6	Drawings and specs processed in AgentCM
-services-032	content/services/construction.mdx:32	services	buyer	list-item	6	Construction Skills configured to your templates
-services-033	content/services/construction.mdx:33	services	buyer	list-item	6	A runbook and two team sessions
-services-034	content/services/construction.mdx:34	services	buyer	text	4	Fixed scope, fixed price
-services-035	content/services/construction.mdx:35	services	buyer	label	4	Start with one project
-services-036	content/services/construction.mdx:37	services	buyer	heading	1	Training
-services-037	content/services/construction.mdx:38	services	buyer	text	8	Your team, working with AI on real documents.
-services-038	content/services/construction.mdx:40	services	buyer	list-item	20	A half-day, hands-on workshop for a project team, on your documents or a public bid set, with a follow-up Q&A
-services-039	content/services/construction.mdx:41	services	buyer	list-item	10	A small-group class for project engineers: two live 2-hour sessions
-services-040	content/services/construction.mdx:42	services	buyer	text	3	Remote or on-site
-services-041	content/services/construction.mdx:43	services	buyer	label	3	Ask about training
-services-042	content/services/construction.mdx:45	services	buyer	heading	4	Custom skills and support
-services-043	content/services/construction.mdx:46	services	buyer	text	4	Your procedures, built in.
-services-044	content/services/construction.mdx:48	services	buyer	list-item	11	Skills built on your firm's standards: submittal review, subcontract templates, reports
-services-045	content/services/construction.mdx:49	services	buyer	list-item	3	New projects onboarded
-services-046	content/services/construction.mdx:50	services	buyer	list-item	6	Skills kept current as Claude changes
-services-047	content/services/construction.mdx:51	services	buyer	list-item	6	Monthly office hours for your team
-services-048	content/services/construction.mdx:52	services	buyer	text	7	Scoped per skill, or a monthly retainer
-services-049	content/services/construction.mdx:53	services	buyer	label	4	Talk about your process
-services-050	content/services/construction.mdx:54	services	buyer	paragraph	21	Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call.
-services-051	content/services/construction.mdx:57	services	buyer	heading	4	How an engagement runs
-services-052	content/services/construction.mdx:59	services	buyer	heading	2	Fit call
-services-053	content/services/construction.mdx:59	services	buyer	paragraph	11	20 minutes, free: your projects, your team, what's slowing you down.
-services-054	content/services/construction.mdx:60	services	buyer	heading	1	Scope
-services-055	content/services/construction.mdx:60	services	buyer	paragraph	11	A one-page proposal with a fixed price and a named outcome.
-services-056	content/services/construction.mdx:61	services	buyer	heading	2	The work
-services-057	content/services/construction.mdx:61	services	buyer	paragraph	17	On your computers and your Claude plan, over screen share or on a project copy you approve.
-services-058	content/services/construction.mdx:62	services	buyer	heading	1	Handoff
-services-059	content/services/construction.mdx:62	services	buyer	paragraph	12	A runbook and recorded sessions, so your team runs it without me.
-services-060	content/services/construction.mdx:65	services	buyer	heading	1	Tutorials
-services-061	content/services/construction.mdx:66	services	buyer	paragraph	16	Step-by-step walkthroughs on real, publicly posted bid sets. Start here if you'd rather try it yourself.
-services-062	content/services/construction.mdx:70	services	buyer	heading	1	Writing
-services-063	content/services/construction.mdx:71	services	buyer	paragraph	11	How the tools work, in plain words and in technical detail.
-services-064	content/services/construction.mdx:74	services	buyer	heading	3	Construction and AI
-services-065	content/services/construction.mdx:75	services	buyer	label	2	Earlier writing
-services-066	content/services/construction.mdx:78	services	buyer	heading	1	Questions
-services-067	content/services/construction.mdx:80	services	buyer	text	5	Where do our documents go?
-services-068	content/services/construction.mdx:81	services	buyer	paragraph	40	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic under your firm's Claude plan and its data terms. I work on your machines and don't need copies of your documents. NDA on request.
-services-069	content/services/construction.mdx:82	services	buyer	text	6	Does this replace our project engineers?
-services-070	content/services/construction.mdx:83	services	buyer	paragraph	29	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out. Nothing is sent on its own.
-services-071	content/services/construction.mdx:84	services	buyer	text	9	Do we have to give up Bluebeam or Procore?
-services-072	content/services/construction.mdx:85	services	buyer	paragraph	30	No. You keep marking up in Bluebeam and controlling documents in Procore or ACC. The tools work on the files in your project folder, alongside the software you already use.
-services-073	content/services/construction.mdx:86	services	buyer	text	6	What do we need to start?
-services-074	content/services/construction.mdx:87	services	buyer	paragraph	21	A Claude plan that includes Claude Code, Windows or Mac computers, and your project folder. I'll help you choose the plan.
-services-075	content/services/construction.mdx:88	services	buyer	text	10	If the tools are free, what am I paying for?
-services-076	content/services/construction.mdx:89	services	buyer	paragraph	24	Time and judgment: training your people, setting it up on your projects, building your procedures in, and keeping it working. The software stays free.
-services-077	content/services/construction.mdx:92	services	buyer	heading	2	Commercial licensing
-services-078	content/services/construction.mdx:93	services	buyer	paragraph	33	AgentCM is free under the AGPL-3.0 for firms using it on their own projects. To build it into a product or hosted service without the AGPL's source-sharing terms, ask about a commercial license.
-services-079	content/services/construction.mdx:96	services	buyer	heading	5	Tell me about your project
-services-080	content/services/construction.mdx:97	services	buyer	paragraph	13	A few details help me come prepared. I reply within one business day.
+services-023	content/services/construction.mdx:9	services	buyer	heading	4	AI for construction documents
+services-024	content/services/construction.mdx:10	services	buyer	paragraph	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
+services-025	content/services/construction.mdx:11	services	buyer	label	5	Tell me about your project
+services-026	content/services/construction.mdx:12	services	buyer	label	3	Watch the tutorials
+services-027	content/services/construction.mdx:15	services	buyer	list-item	19	Former commercial construction project engineer: $63M of scope and a team of 12+ engineers on a $548M hospital campus.
+services-028	content/services/construction.mdx:16	services	buyer	list-item	14	Author of Construction Skills for Claude Code (MIT) and AgentCM (AGPL-3.0), both open source.
+services-029	content/services/construction.mdx:17	services	buyer	list-item	11	Tested on real, publicly posted bid sets, with the evals published.
+services-030	content/services/construction.mdx:20	services	buyer	heading	2	The tools
+services-031	content/services/construction.mdx:24	services	buyer	heading	4	Ways to work together
+services-032	content/services/construction.mdx:27	services	buyer	heading	2	Project setup
+services-033	content/services/construction.mdx:28	services	buyer	text	8	One live project, AI-ready in about two weeks.
+services-034	content/services/construction.mdx:30	services	buyer	list-item	4	Folder audit and structure
+services-035	content/services/construction.mdx:31	services	buyer	list-item	6	Drawings and specs processed in AgentCM
+services-036	content/services/construction.mdx:32	services	buyer	list-item	6	Construction Skills configured to your templates
+services-037	content/services/construction.mdx:33	services	buyer	list-item	6	A runbook and two team sessions
+services-038	content/services/construction.mdx:34	services	buyer	text	4	Fixed scope, fixed price
+services-039	content/services/construction.mdx:35	services	buyer	label	4	Start with one project
+services-040	content/services/construction.mdx:37	services	buyer	heading	1	Training
+services-041	content/services/construction.mdx:38	services	buyer	text	8	Your team, working with AI on real documents.
+services-042	content/services/construction.mdx:40	services	buyer	list-item	20	A half-day, hands-on workshop for a project team, on your documents or a public bid set, with a follow-up Q&A
+services-043	content/services/construction.mdx:41	services	buyer	list-item	10	A small-group class for project engineers: two live 2-hour sessions
+services-044	content/services/construction.mdx:42	services	buyer	text	3	Remote or on-site
+services-045	content/services/construction.mdx:43	services	buyer	label	3	Ask about training
+services-046	content/services/construction.mdx:45	services	buyer	heading	4	Custom skills and support
+services-047	content/services/construction.mdx:46	services	buyer	text	4	Your procedures, built in.
+services-048	content/services/construction.mdx:48	services	buyer	list-item	11	Skills built on your firm's standards: submittal review, subcontract templates, reports
+services-049	content/services/construction.mdx:49	services	buyer	list-item	3	New projects onboarded
+services-050	content/services/construction.mdx:50	services	buyer	list-item	6	Skills kept current as Claude changes
+services-051	content/services/construction.mdx:51	services	buyer	list-item	6	Monthly office hours for your team
+services-052	content/services/construction.mdx:52	services	buyer	text	7	Scoped per skill, or a monthly retainer
+services-053	content/services/construction.mdx:53	services	buyer	label	4	Talk about your process
+services-054	content/services/construction.mdx:54	services	buyer	paragraph	21	Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call.
+services-055	content/services/construction.mdx:57	services	buyer	heading	4	How an engagement runs
+services-056	content/services/construction.mdx:59	services	buyer	heading	2	Fit call
+services-057	content/services/construction.mdx:59	services	buyer	paragraph	11	20 minutes, free: your projects, your team, what's slowing you down.
+services-058	content/services/construction.mdx:60	services	buyer	heading	1	Scope
+services-059	content/services/construction.mdx:60	services	buyer	paragraph	11	A one-page proposal with a fixed price and a named outcome.
+services-060	content/services/construction.mdx:61	services	buyer	heading	2	The work
+services-061	content/services/construction.mdx:61	services	buyer	paragraph	17	On your computers and your Claude plan, over screen share or on a project copy you approve.
+services-062	content/services/construction.mdx:62	services	buyer	heading	1	Handoff
+services-063	content/services/construction.mdx:62	services	buyer	paragraph	12	A runbook and recorded sessions, so your team runs it without me.
+services-064	content/services/construction.mdx:65	services	buyer	heading	1	Tutorials
+services-065	content/services/construction.mdx:66	services	buyer	paragraph	16	Step-by-step walkthroughs on real, publicly posted bid sets. Start here if you'd rather try it yourself.
+services-066	content/services/construction.mdx:70	services	buyer	heading	1	Writing
+services-067	content/services/construction.mdx:71	services	buyer	paragraph	11	How the tools work, in plain words and in technical detail.
+services-068	content/services/construction.mdx:74	services	buyer	heading	3	Construction and AI
+services-069	content/services/construction.mdx:75	services	buyer	label	2	Earlier writing
+services-070	content/services/construction.mdx:78	services	buyer	heading	1	Questions
+services-071	content/services/construction.mdx:80	services	buyer	text	5	Where do our documents go?
+services-072	content/services/construction.mdx:81	services	buyer	paragraph	40	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic under your firm's Claude plan and its data terms. I work on your machines and don't need copies of your documents. NDA on request.
+services-073	content/services/construction.mdx:82	services	buyer	text	6	Does this replace our project engineers?
+services-074	content/services/construction.mdx:83	services	buyer	paragraph	29	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out. Nothing is sent on its own.
+services-075	content/services/construction.mdx:84	services	buyer	text	9	Do we have to give up Bluebeam or Procore?
+services-076	content/services/construction.mdx:85	services	buyer	paragraph	30	No. You keep marking up in Bluebeam and controlling documents in Procore or ACC. The tools work on the files in your project folder, alongside the software you already use.
+services-077	content/services/construction.mdx:86	services	buyer	text	6	What do we need to start?
+services-078	content/services/construction.mdx:87	services	buyer	paragraph	21	A Claude plan that includes Claude Code, Windows or Mac computers, and your project folder. I'll help you choose the plan.
+services-079	content/services/construction.mdx:88	services	buyer	text	10	If the tools are free, what am I paying for?
+services-080	content/services/construction.mdx:89	services	buyer	paragraph	24	Time and judgment: training your people, setting it up on your projects, building your procedures in, and keeping it working. The software stays free.
+services-081	content/services/construction.mdx:92	services	buyer	heading	2	Commercial licensing
+services-082	content/services/construction.mdx:93	services	buyer	paragraph	33	AgentCM is free under the AGPL-3.0 for firms using it on their own projects. To build it into a product or hosted service without the AGPL's source-sharing terms, ask about a commercial license.
+services-083	content/services/construction.mdx:96	services	buyer	heading	5	Tell me about your project
+services-084	content/services/construction.mdx:97	services	buyer	paragraph	13	A few details help me come prepared. I reply within one business day.
 construction-projects-001	content/projects/agentcm/index.mdx:2	construction-projects	practitioner	page-title	1	AgentCM
 construction-projects-002	content/projects/agentcm/index.mdx:4	construction-projects	practitioner	description	22	Turns a construction project folder into something Claude Code can navigate like a codebase: every sheet, spec section, schedule and callout indexed.
 construction-projects-003	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	TypeScript

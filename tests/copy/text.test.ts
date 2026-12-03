@@ -24,6 +24,11 @@ describe('words and sentences', () => {
     expect(sentences('St. Michael Medical Center is in Silverdale.')).toHaveLength(1);
   });
 
+  it('reads "No." as a word, and as "number" only before a digit', () => {
+    expect(sentences('No. Every output is a draft.')).toEqual(['No.', 'Every output is a draft.']);
+    expect(sentences('See No. 5 on the list.')).toHaveLength(1);
+  });
+
   it('does not split before a lowercase word or inside a number', () => {
     expect(sentences('Version 4.5 ships. node.js runs it.')).toHaveLength(1);
   });

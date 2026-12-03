@@ -98,8 +98,8 @@ describe('extractBody', () => {
   it('offsets lines past the frontmatter', () => {
     const source = '---\ntitle: AgentCM\nsummary: Reads drawing sets.\ntech: [Node.js]\n---\n\nBody text.\n';
     expect(extractContent('content/projects/x/index.mdx', source)).toEqual([
-      { line: 2, kind: 'page-title', text: 'AgentCM' },
-      { line: 3, kind: 'description', text: 'Reads drawing sets.' },
+      { line: 2, kind: 'page-title', text: 'AgentCM', top: true },
+      { line: 3, kind: 'description', text: 'Reads drawing sets.', top: true },
       { line: 4, kind: 'tag', text: 'Node.js' },
       { line: 7, kind: 'paragraph', text: 'Body text.' },
     ]);

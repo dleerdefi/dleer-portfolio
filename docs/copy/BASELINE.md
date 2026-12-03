@@ -8,10 +8,8 @@ rewrite (docs/COPY_REVIEW.md, phase 1). Phase 5 reruns the same script; these ar
 - **Prose sentences, words a sentence and grade** read the prose rows only (paragraphs, list items, body
   text, descriptions, messages), not headings, labels or table cells. Grade is Flesch-Kincaid, with
   syllables estimated from vowel groups as such tools do.
-- **Railway values** came from the values approved on 2026-12-03 (the about-me in docs/COPY_REVIEW.md and
-  the SEO title and description in the construction funnel spec). Until David pastes the live values to
-  confirm them, the home and metadata rows are what Railway is about to hold, not what it holds.
-  Variables read: NEXT_PUBLIC_GREETING, NEXT_PUBLIC_BIO_INTRO, NEXT_PUBLIC_BIO_SUMMARY, NEXT_PUBLIC_TITLE, NEXT_PUBLIC_LOCATION, NEXT_PUBLIC_PROFILE_ALT (not set when this ran), NEXT_PUBLIC_SEO_TITLE, NEXT_PUBLIC_SEO_DESCRIPTION.
+- **Railway values** are read from the env file given with `--env`, kept outside the repo: here, the live
+  values David pasted when this was generated. Variables read: NEXT_PUBLIC_GREETING, NEXT_PUBLIC_BIO_INTRO, NEXT_PUBLIC_BIO_SUMMARY, NEXT_PUBLIC_TITLE, NEXT_PUBLIC_LOCATION, NEXT_PUBLIC_PROFILE_ALT, NEXT_PUBLIC_SEO_TITLE, NEXT_PUBLIC_SEO_DESCRIPTION.
 - **blog-drafts** are the two AgentCM posts, which go live on December 4; they are counted apart from the
   published posts.
 
@@ -19,18 +17,18 @@ rewrite (docs/COPY_REVIEW.md, phase 1). Phase 5 reruns the same script; these ar
 
 | Surface | Strings | Words | Prose sentences | Words a sentence | Grade |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| home | 23 | 102 | 8 | 8.9 | 7.8 |
-| metadata | 21 | 134 | 13 | 8.3 | 6.8 |
-| services | 80 | 615 | 54 | 9.6 | 4.8 |
+| home | 24 | 88 | 7 | 7.7 | 8.0 |
+| metadata | 21 | 129 | 13 | 8.2 | 7.1 |
+| services | 84 | 655 | 57 | 9.6 | 4.9 |
 | construction-projects | 70 | 720 | 45 | 12.8 | 6.1 |
 | projects | 189 | 1692 | 129 | 11.8 | 9.6 |
 | microcopy | 200 | 536 | 83 | 3.8 | 3.4 |
-| blog | 447 | 3975 | 477 | 7.3 | 7.3 |
+| blog | 447 | 3975 | 481 | 7.2 | 7.3 |
 | blog-drafts | 133 | 3827 | 239 | 14.8 | 6.6 |
 | lab | 211 | 649 | 122 | 3.8 | 2.3 |
 | template-defaults | 18 | 88 | 7 | 9.1 | 9.9 |
 | readme | 221 | 1716 | 112 | 11.3 | 9.2 |
-| **total** | **1613** | **14054** | | | |
+| **total** | **1618** | **14075** | | | |
 
 ## Pages
 
@@ -38,14 +36,14 @@ Grade target: 9 on `/`, `/construction`, `/projects/agentcm`, `/projects/claude-
 
 | Page | Strings | Words | Prose sentences | Words a sentence | Grade | Target |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `/` | 25 | 130 | 10 | 9.3 | 8.3 | 9 |
-| `/blog/ai-productivity-terminal-agents` | 93 | 743 | 105 | 6.0 | 7.0 | 12 |
+| `/` | 26 | 111 | 9 | 8.2 | 9.0 | 9 |
+| `/blog/ai-productivity-terminal-agents` | 93 | 743 | 107 | 5.9 | 6.9 | 12 |
 | `/blog/building-software-like-a-builder` | 86 | 1380 | 165 | 8.0 | 6.3 | 12 |
 | `/blog/claude-code-300-sheet-drawing-set` | 50 | 1376 | 90 | 14.6 | 7.1 | 12 |
-| `/blog/generative-engine-optimization-geo` | 107 | 881 | 96 | 7.6 | 8.4 | 12 |
-| `/blog/local-ai-prepping-2025` | 161 | 971 | 111 | 7.1 | 8.3 | 12 |
+| `/blog/generative-engine-optimization-geo` | 107 | 881 | 97 | 7.5 | 8.4 | 12 |
+| `/blog/local-ai-prepping-2025` | 161 | 971 | 112 | 7.0 | 8.3 | 12 |
 | `/blog/why-ai-fails-on-construction-drawings` | 83 | 2451 | 149 | 14.9 | 6.3 | 12 |
-| `/construction` | 80 | 615 | 54 | 9.6 | 4.8 | 9 |
+| `/construction` | 84 | 655 | 57 | 9.6 | 4.9 | 9 |
 | `/projects/agent-state-machine` | 13 | 91 | 9 | 9.2 | 12.5 | 12 |
 | `/projects/agentcm` | 40 | 452 | 27 | 12.6 | 5.6 | 9 |
 | `/projects/claude-code-construction` | 30 | 268 | 18 | 13.1 | 6.8 | 9 |
@@ -68,19 +66,19 @@ Grade target: 9 on `/`, `/construction`, `/projects/agentcm`, `/projects/claude-
 | Rule | home | metadata | services | construction-projects | projects | microcopy | blog | blog-drafts | lab | template-defaults | readme | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1. Sentence length | 0 | 0 | 0 | 1 | 5 | 0 | 2 | 17 | 1 | 0 | 3 | 29 |
-| 2. Paragraph length | 0 | 0 | 1 | 0 | 1 | 0 | 24 | 23 | 2 | 0 | 1 | 52 |
+| 2. Paragraph length | 0 | 0 | 2 | 0 | 1 | 0 | 28 | 23 | 2 | 0 | 1 | 57 |
 | 3. Filler and hype | 0 | 0 | 0 | 1 | 1 | 1 | 13 | 9 | 0 | 1 | 0 | 26 |
 | 4. Names | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 5. Repetition | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 6. Headings | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 4 |
-| 7. Buttons and link labels | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 6 |
+| 7. Buttons and link labels | 0 | 0 | 3 | 2 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 7 |
 | 8. Page titles and meta descriptions | 0 | 1 | 1 | 1 | 1 | 0 | 2 | 1 | 0 | 0 | 0 | 7 |
 | 9. Image alt text | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 10. Reading grade | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
 
 ## Facts
 
-`docs/copy/facts.tsv` holds 824 facts (250 numbers, 0 dates, 574 names),
+`docs/copy/facts.tsv` holds 817 facts (248 numbers, 0 dates, 569 names),
 each with its page and first location. After a rewrite, `node scripts/copy/inventory.mjs --check-facts` lists any
 fact no longer on its page; one David approves dropping gets "dropped (approved YYYY-MM-DD)" in its status
 column. Claims with no number or name in them are judgment calls and go in the audit (phase 3).

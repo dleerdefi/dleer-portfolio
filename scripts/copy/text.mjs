@@ -33,7 +33,8 @@ export function sentences(text) {
   for (const part of parts) {
     const prev = out[out.length - 1];
     const lastWord = prev?.split(' ').pop()?.replace(/[.]+$/, '').toLowerCase();
-    if (prev && lastWord && ABBREVIATIONS.has(lastWord)) out[out.length - 1] = `${prev} ${part}`;
+    const abbreviation = lastWord && ABBREVIATIONS.has(lastWord) && (lastWord !== 'no' || /^\d/.test(part));
+    if (prev && abbreviation) out[out.length - 1] = `${prev} ${part}`;
     else out.push(part);
   }
   return out.filter((s) => wordCount(s) > 0);

@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { lint } from '../../scripts/copy/rules.mjs';
 
-type Row = { kind: string; text: string; page?: string; missingAlt?: boolean; ignore?: { rules: Set<number>; reason: string } };
+type Row = {
+  kind: string; text: string; page?: string; missingAlt?: boolean; searchOnly?: boolean;
+  ignore?: { rules: Set<number>; reason: string };
+};
 
 let n = 0;
 const row = (r: Row) => {
@@ -71,6 +74,22 @@ describe('rules on a page', () => {
     ]);
     expect(found.map((p: { rule: number }) => p.rule)).toEqual([5]);
     expect(found[0].message).toMatch(/^repeats content\/t\.mdx:/);
+  });
+
+  it('5: leaves out a button that names the heading it leads to', () => {
+    const page = { page: '/construction' };
+    expect(lint([
+      row({ ...page, kind: 'label', text: 'Start with one project' }),
+      row({ ...page, kind: 'heading', text: 'Start with one project' }),
+    ])).toEqual([]);
+  });
+
+  it('5: leaves out search-only text and metadata', () => {
+    const page = { page: '/construction' };
+    expect(lint([
+      row({ ...page, kind: 'description', text: 'I help project teams put AI agents to work.', searchOnly: true }),
+      row({ ...page, kind: 'paragraph', text: 'I help project teams put AI agents to work.' }),
+    ])).toEqual([]);
   });
 
   it('4: wants Construction Skills and project engineer in full first', () => {

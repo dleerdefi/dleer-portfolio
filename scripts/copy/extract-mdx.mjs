@@ -14,11 +14,13 @@ const ATTR_KINDS = { title: 'heading', caption: 'text', alt: 'alt', label: 'labe
 
 /** Frontmatter keys that hold no copy (ids, paths, dates, flags) */
 const SKIP_KEYS = new Set([
-  'slug', 'href', 'url', 'id', 'tag', 'tags', 'projects', 'videos', 'src', 'image', 'hero', 'cover', 'date',
-  'updated', 'release_date', 'status', 'featured', 'featured_rank', 'github', 'demo', 'series', 'type', 'audio',
+  'slug', 'href', 'url', 'id', 'tag', 'tags', 'projects', 'src', 'date', 'updated', 'release_date', 'status',
+  'featured', 'featured_rank', 'github', 'demo', 'series', 'type', 'audio',
 ]);
+/** Keys that are an image path on a project or post, but a block of copy elsewhere (the services hero) */
+const IMAGE_KEYS = new Set(['hero', 'cover', 'image']);
 const KEY_KINDS = {
-  title: 'heading', heading: 'heading', name: 'heading', label: 'label', cta: 'label', secondary: 'label',
+  title: 'heading', heading: 'heading', name: 'heading', label: 'label', cta: 'label', secondary: 'label', primary: 'label',
   earlier: 'label', description: 'description', summary: 'description', tech: 'tag', a: 'paragraph',
   body: 'paragraph', pitch: 'paragraph', intro: 'paragraph', outcome: 'text', footer: 'paragraph',
   format: 'text', q: 'text', audience: 'text', value: 'metric',
@@ -116,13 +118,15 @@ export function extractFrontmatter(data, source) {
     return (i < 0 ? 0 : i) + 1;
   };
   const walk = (value, key, depth, kindHint) => {
-    if (SKIP_KEYS.has(key)) return;
+    if (SKIP_KEYS.has(key) || (IMAGE_KEYS.has(key) && typeof value === 'string')) return;
     if (typeof value === 'number' && key === 'value') value = String(value);
     if (typeof value === 'string') {
       let kind = KEY_KINDS[key] ?? kindHint ?? 'text';
       if (depth === 0 && key === 'title') kind = 'page-title';
       if (key === 'value' && value === 'github') return;
-      if (/\p{L}|\p{N}/u.test(value)) rows.push({ line: lineOf(value, key), kind, text: value.replace(/\s+/g, ' ').trim() });
+      if (/\p{L}|\p{N}/u.test(value)) {
+        rows.push({ line: lineOf(value, key), kind, text: value.replace(/\s+/g, ' ').trim(), ...(depth === 0 ? { top: true } : {}) });
+      }
     } else if (Array.isArray(value)) {
       for (const item of value) walk(item, key, depth + 1, KEY_KINDS[key] ?? 'list-item');
     } else if (value && typeof value === 'object') {

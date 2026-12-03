@@ -15,7 +15,7 @@ export const ROOT = new URL('../../', import.meta.url).pathname;
  * @typedef {{
  *   id: string, file: string, line: number, location: string, surface: string, page: string,
  *   reader: string, kind: string, text: string, words: number, draft?: boolean, metadata?: boolean,
- *   missingAlt?: boolean, ignore?: { rules: Set<number>, reason: string },
+ *   missingAlt?: boolean, searchOnly?: boolean, ignore?: { rules: Set<number>, reason: string },
  * }} CopyRow
  */
 
@@ -91,7 +91,10 @@ export function collect({ envFile } = {}) {
     const source = readFileSync(join(ROOT, file), 'utf8');
     const place = contentPlace(file);
     const draft = file.startsWith('content/blog/') && matter(source).data.status === 'draft';
-    push(file, draft ? { ...place, surface: 'blog-drafts' } : place, extractContent(file, source), source, draft ? { draft: true } : {});
+    // the services page's own title and description show only in search results and link previews
+    const extracted = extractContent(file, source).map(({ top, ...r }) => (
+      place.surface === 'services' && top && ['page-title', 'description'].includes(r.kind) ? { ...r, searchOnly: true } : r));
+    push(file, draft ? { ...place, surface: 'blog-drafts' } : place, extracted, source, draft ? { draft: true } : {});
   }
 
   const code = CODE_ROOTS.flatMap((root) => listFiles(root, (f) => /\.tsx?$/.test(f) && !CODE_SKIP.some((re) => re.test(f))));

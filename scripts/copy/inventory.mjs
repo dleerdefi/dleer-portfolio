@@ -75,10 +75,8 @@ rewrite (docs/COPY_REVIEW.md, phase 1). Phase 5 reruns the same script; these ar
 - **Prose sentences, words a sentence and grade** read the prose rows only (paragraphs, list items, body
   text, descriptions, messages), not headings, labels or table cells. Grade is Flesch-Kincaid, with
   syllables estimated from vowel groups as such tools do.
-- **Railway values** came from the values approved on 2026-12-03 (the about-me in docs/COPY_REVIEW.md and
-  the SEO title and description in the construction funnel spec). Until David pastes the live values to
-  confirm them, the home and metadata rows are what Railway is about to hold, not what it holds.
-  Variables read: ${railway.join(', ')}.
+- **Railway values** are read from the env file given with \`--env\`, kept outside the repo: here, the live
+  values David pasted when this was generated. Variables read: ${railway.join(', ')}.
 - **blog-drafts** are the two AgentCM posts, which go live on December 4; they are counted apart from the
   published posts.
 

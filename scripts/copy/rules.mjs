@@ -65,7 +65,8 @@ function pageProblems(page, rows) {
   if (page.startsWith('/') || page === 'README.md') {
     const seen = new Map();
     for (const row of rows) {
-      if (row.kind === 'tag' || row.kind === 'option') continue;
+      // a button or link names its destination, so it repeats a heading by design
+      if (['tag', 'option', 'label'].includes(row.kind) || row.searchOnly || row.metadata) continue;
       for (const s of sentences(prose(row.text))) {
         const key = normalizeSentence(s);
         if (key.split(' ').length < 4) continue;
