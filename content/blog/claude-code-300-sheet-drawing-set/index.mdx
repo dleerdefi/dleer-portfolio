@@ -2,9 +2,9 @@
 title: "Getting Claude Code to Read a 300-Sheet Drawing Set"
 slug: "claude-code-300-sheet-drawing-set"
 summary: "AgentCM compiles construction drawings and specs into a repository of plain text, TSV and a read-only Postgres database, so the agent navigates a plan set the way it navigates code."
-date: "2026-12-03"
+date: "2026-12-04"
 tags: ["construction", "agentcm", "claude-code", "agents"]
-status: "draft"
+status: "published"
 series: "AgentCM"
 ---
 
@@ -26,10 +26,6 @@ Claude Code can work a large codebase without ever loading it. Hand it a 300-she
 
 Either way, the agent answers just as confidently from a blurred image or a partial read.
 
-<Admonition type="note" title="Image to come">
-One detail at whole-sheet PDF resolution next to the same detail rendered by `crop.sh`.
-</Admonition>
-
 ## A drawing set is a codebase with drawn references
 
 Sheets are files, and the sheet index is the file tree. A callout like 5/A-501 is an import. A door tag is a foreign key into the door schedule. A spec section number is a module path. Codebases have the scale problem too, and repos solved it: an index, grep, follow the references. They never had the second problem, because code is already text. AgentCM extracts the drawn structure, has a person confirm it, and writes it out as text to grep, TSV to parse, Markdown to read and SQL to join.
@@ -42,11 +38,7 @@ Everything runs on your machine: an Express server and React client on Node 22, 
 2. **Index the sheets.** Sheet numbers and titles are proposed from title blocks and the sheet index, then confirmed by a person. Everything else resolves against this index.
 3. **Build vocabularies.** Schedules, legends and abbreviation lists declare the project's identifiers: room numbers, door marks, equipment tags. Detection matches against what the set declares instead of guessing what a tag looks like. That is where the accuracy comes from.
 4. **Calibrate.** What no list declares, mainly callouts and grid bubbles, is learned from a few examples marked on one sheet, then detected across the set. A callout is accepted only if its sheet number resolves in the index, and its view number ties it to the target view, which gives it a kind: detail, section, elevation or enlarged plan.
-5. **Review.** Every detection is a pending card in a review gallery until a person accepts it. [Placeholder: setup and review time on a typical 200 to 300 sheet set.]
-
-<Admonition type="note" title="Image to come">
-The review gallery.
-</Admonition>
+5. **Review.** Every detection is a pending card in a review gallery until a person accepts it.
 
 ## The output: .construction/
 
@@ -79,10 +71,6 @@ sh .construction/crop.sh A-501 0.62 0.10 0.18 0.14
 
 Every step but the crop reads kilobytes, not the set. The crop solves resolution. `crop.sh` renders at 200 dpi, lowered as needed to fit 2,576 px and 3.75 megapixels, the high-resolution tier in Anthropic's vision docs, and refuses with exit code 2 below 150 dpi so the agent crops smaller instead of squinting. A 3/32-inch note comes out 14 to 19 px tall instead of 3 to 4, at no more than 4,784 visual tokens per crop. `AGENTCM_CROP_MAX_EDGE` and `AGENTCM_CROP_MAX_PIXELS` lower the limits for models on the standard tier.
 
-<Admonition type="note" title="Image to come">
-A real prompt and the agent's answer, citing a sheet, a schedule row and a crop.
-</Admonition>
-
 ## Revisions: version history for a drawing set
 
 A project runs for years, and the set changes the whole way: revisions, ASIs, bulletins. AgentCM keeps history the way version control does for code. Process new files reads only files it hasn't read, and asks before reading copies whose pages match an existing set by text. Once a sheet or spec section is reissued, `versions.tsv` records every version (`sheet rev date status superseded_by issued_by pdf page confirmed`), `CHANGES.md` says what each new version changed, and `history/` keeps the earlier versions' text, so the agent can answer what changed, not just what a sheet says now. The folder isn't watched yet: rescan or reopen the project after adding files.
@@ -111,4 +99,4 @@ A project runs for years, and the set changes the whole way: revisions, ASIs, bu
 
 ## Try it
 
-[Placeholder: link to the waitlist, a walkthrough video or a sample set.] If you build on it, treat the contract as the interface: target a version, read the files, and send corrections back through the endpoints instead of editing them.
+The code is linked from the [AgentCM page](/projects/agentcm). If you build on it, treat the contract as the interface: target a version, read the files, and send corrections back through the endpoints instead of editing them.

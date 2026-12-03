@@ -2,9 +2,9 @@
 title: "Why AI Fails on Construction Drawings, and How to Fix It"
 slug: "why-ai-fails-on-construction-drawings"
 summary: "AgentCM turns your plan set and specs into an organized workspace so Claude can actually read them."
-date: "2026-12-03"
+date: "2026-12-04"
 tags: ["construction", "agentcm", "ai", "claude-code"]
-status: "draft"
+status: "published"
 series: "AgentCM"
 ---
 
@@ -33,10 +33,6 @@ A PDF gives AI two ways to see a sheet, and both fall short:
 
 - **The picture is shrunk until the small print disappears.** Ask for a dimension and you may get a number that isn't on the sheet. When Claude reads a PDF, Anthropic's documentation says each page arrives as a small picture plus whatever text the page carries. For a 24 x 36 sheet that works out to about 37 pixels per inch, coarser than any scan you would accept, so a 3/32-inch note is three or four pixels tall.
 - **The words lose their place.** Ask which hardware set goes on door 214B and you may get the one from the next row. You read a sheet by position: the number inside a door tag, the row and column of a schedule, the note beside a detail. Pulled out of the PDF as plain text, the words come out in whatever order the file stores them, with that layout gone. Scanned pages have no text at all.
-
-<Admonition type="note" title="Image to come">
-The same detail side by side, as Claude sees it in a whole-sheet PDF at about 37 pixels per inch, and as an AgentCM crop at full sharpness.
-</Admonition>
 
 Both problems end the same way. Claude answers anyway, from a blurred picture or a partial read, and the wrong answer sounds just as sure as a right one. So you end up checking every answer by hand, which is the work you were trying to skip.
 
@@ -73,11 +69,7 @@ AgentCM reads and extracts text from your drawing sets, uses the schedules, inde
 2. **Name the sheets.** AgentCM pulls every sheet number and title from the title blocks and the sheet index. You confirm them once, so "page 47" becomes A-201.
 3. **Learn the tags from the set's own lists.** The sheet index lists every sheet number and title. The door, finish and equipment schedules list every room and opening, along with the tags tied to each schedule. AgentCM reads these first, so it already knows which room names, door numbers and tags to expect. The schedules say what exists, the drawings show where it is, and AgentCM captures the link between the two.
 4. **Calibrate the callouts.** Some items, like callouts, aren't in any list, so AgentCM has to learn what they look like on the sheet. Highlight a few examples and AgentCM finds the rest across the set, checking each callout's sheet number against the sheet index.
-5. **Review.** AgentCM shows what it found in a review gallery, where you accept, reject or fix each one. Nothing counts until you accept it. [Placeholder: how long setup and review take on a typical 200 to 300 sheet set.] You do this once per project, then only for what's new.
-
-<Admonition type="note" title="Image to come">
-A screenshot of the review gallery.
-</Admonition>
+5. **Review.** AgentCM shows what it found in a review gallery, where you accept, reject or fix each one. Nothing counts until you accept it. You do this once per project, then only for what's new.
 
 The review step is key. Claude's answers are only as good as its map of the set, and here every link on that map was approved by someone who knows the job.
 
@@ -119,10 +111,6 @@ This is where the time comes back. With your set organized, questions that used 
 - **Submittal review prep.** Pull the spec requirements, the schedule entries and the relevant details into one checklist before the submittal arrives.
 - **Onboarding to a project.** A PE joining mid-project can ask Claude to walk the set: what is where, what references what, and which sheets carry the most callouts.
 
-<Admonition type="note" title="Image to come">
-A real prompt and Claude's answer, citing a sheet, a schedule row and a cropped detail.
-</Admonition>
-
 None of this replaces the PE's judgment. It removes the hunting, so that judgment gets spent on the actual question.
 
 ## The bottom line
@@ -131,4 +119,4 @@ Claude is already very good at navigating and contributing to massive software p
 
 The payoff for a Project Engineer is simple. Less time hunting through sheets, faster RFIs and coordination checks, and answers that cite their sources so you can verify them in seconds.
 
-Want to see it on your own set? [Placeholder: link to the waitlist, a two-minute walkthrough video, or a sample drawing set to try it on.]
+Want to try it on your own set? Start at the [AgentCM page](/projects/agentcm).
