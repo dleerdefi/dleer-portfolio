@@ -1,0 +1,134 @@
+---
+title: "Why AI Fails on Construction Drawings, and How to Fix It"
+slug: "why-ai-fails-on-construction-drawings"
+summary: "AgentCM turns your plan set and specs into an organized workspace so Claude can actually read them."
+date: "2026-12-03"
+tags: ["construction", "agentcm", "ai", "claude-code"]
+status: "draft"
+series: "AgentCM"
+---
+
+<Admonition type="info" title="Two versions">
+This is the version for construction professionals. For how it works under the hood, read
+[Getting Claude Code to Read a 300-Sheet Drawing Set](/blog/claude-code-300-sheet-drawing-set).
+</Admonition>
+
+AgentCM gets AI like Claude to give you reliable answers from a real drawing set: the right sheet, the right schedule row and the right detail, with sources you can check. It works by organizing your drawings and specs the way software developers organize their code, so Claude can find its way around a 300-sheet set the way it already finds its way around huge software projects.
+
+Ask any Project Engineer where the day goes and you'll hear some version of the same answer: looking things up. Each answer lives somewhere within a few hundred drawing sheets and a spec book or two, and finding it means flipping, zooming and cross-referencing.
+
+That work looks a lot like a software developer's. Construction docs and code are both a web of references spread across hundreds of files, and both exist to tell someone how to build something. On a drawing, a callout on a floor plan sends you to a detail and a door tag sends you to a row in the door schedule. In code, a line in one file relies on something defined in another, which relies on a third. Nobody reads either one cover to cover. You follow the references.
+
+Since AI already finds its way around massive software projects, you'd expect it to handle these lookups easily. But anyone who has handed Claude or ChatGPT a set of drawing PDFs knows that getting quick, reliable answers is often a nightmare.
+
+## Why AI struggles with plans
+
+Drawing sets give AI two problems. The first is scale. Every drawing sheet is large and packed with information, a set contains hundreds of them, and they all point at each other. Like a human, AI can only take in so much at once. Reading a 300-sheet set even once is slow, burns through your usage and is often more than Claude can hold at one time.
+
+So for each question it either rereads far more than it needs or guesses which sheets matter, and it loses the thread across sheets. Ask it to follow a callout to its detail, or check a plan against a schedule 40 sheets later, and it comes back with the wrong answer or none at all.
+
+The second problem is AI's alone. Unlike a human, AI models like Claude and ChatGPT are far stronger with text than with pictures. Hand one a spec section and it reads, searches and cross-references it well. Hand it a sheet and it struggles, because a drawing carries its meaning in position and linework, not sentences. You see that at a glance. AI often doesn't.
+
+A PDF gives AI two ways to see a sheet, and both fall short:
+
+- **The picture is shrunk until the small print disappears.** Ask for a dimension and you may get a number that isn't on the sheet. When Claude reads a PDF, Anthropic's documentation says each page arrives as a small picture plus whatever text the page carries. For a 24 x 36 sheet that works out to about 37 pixels per inch, coarser than any scan you would accept, so a 3/32-inch note is three or four pixels tall.
+- **The words lose their place.** Ask which hardware set goes on door 214B and you may get the one from the next row. You read a sheet by position: the number inside a door tag, the row and column of a schedule, the note beside a detail. Pulled out of the PDF as plain text, the words come out in whatever order the file stores them, with that layout gone. Scanned pages have no text at all.
+
+<Admonition type="note" title="Image to come">
+The same detail side by side, as Claude sees it in a whole-sheet PDF at about 37 pixels per inch, and as an AgentCM crop at full sharpness.
+</Admonition>
+
+Both problems end the same way. Claude answers anyway, from a blurred picture or a partial read, and the wrong answer sounds just as sure as a right one. So you end up checking every answer by hand, which is the work you were trying to skip.
+
+## The fix: organize your drawings like a software project
+
+Software has the first problem too, and solved it long ago. A large software project has thousands of files, far too many to read at once, so developers keep them in an organized folder called a code repository: plain text files with an index, where every reference points to something that really exists. Claude Code is built to work in one. Asked about a big project, it never reads every file. It checks the index, searches for a name, opens the two or three files that matter and follows the references from there.
+
+Claude Code is Anthropic's version of Claude that works directly inside a folder on your computer. You can open it from the Claude desktop app and ask it questions in plain English, with no coding required. It comes with Claude's paid plans.
+
+Software never had the second problem, though, because code is all text, which AI reads best. A drawing set's structure is visual, so in a PDF, AI has to follow it with its weakest skill.
+
+AgentCM writes it down. It turns the visual structure of your drawings into organized text that Claude can work in like any software project, with an index, searchable text, real tables and a link for every reference. Open Claude Code in your project folder and it already knows where to start.
+
+## What AgentCM is
+
+AgentCM is an app that runs on your own computer. You point it at your project folder, with its drawing sets, specs and everything else. It processes every drawing page, works with you to confirm what's on them, and writes the results into a folder that lives inside your project folder. That folder is the construction version of a code repository.
+
+Apart from optional text recognition for scanned pages, covered below, AgentCM runs no AI to do this. Its whole job is to prepare your construction docs so the AI you already use can do real work with them.
+
+## Your drawings stay on your computer
+
+Owner NDAs, company IT policies and confidential bid sets make plenty of PMs and PEs wary of uploading drawings to yet another online service. AgentCM is built for that.
+
+- **It prepares your set locally.** AgentCM runs on your own computer and doesn't upload your project files to do its work. Your PDFs stay where they are.
+- **One optional exception.** If your set has scanned pages with no text, you can turn on Google's text recognition, set up in your own Google Cloud account. Only those pages are sent, and only when you choose to send them.
+- **Claude sees only what it opens.** When you ask a question, Claude reads the few small files it needs to answer, not your whole set.
+- **Claude's database access is read-only.** It can look up project data but not change it, and the password never sits in your project folder.
+
+## How it works
+
+AgentCM reads and extracts text from your drawing sets, uses the schedules, indexes and lists to know what to look for, and asks you to confirm what it found. It takes five steps.
+
+1. **Read the pages.** Most drawings are exported from CAD software, so the text can be pulled straight from the PDF along with where it sits on the sheet. This is fast, free and exact. Scanned PDFs can use the optional text recognition above. Without it, those pages are still read for whatever text they have and flagged as partial, so you can fix them right inside the app.
+2. **Name the sheets.** AgentCM pulls every sheet number and title from the title blocks and the sheet index. You confirm them once, so "page 47" becomes A-201.
+3. **Learn the tags from the set's own lists.** The sheet index lists every sheet number and title. The door, finish and equipment schedules list every room and opening, along with the tags tied to each schedule. AgentCM reads these first, so it already knows which room names, door numbers and tags to expect. The schedules say what exists, the drawings show where it is, and AgentCM captures the link between the two.
+4. **Calibrate the callouts.** Some items, like callouts, aren't in any list, so AgentCM has to learn what they look like on the sheet. Highlight a few examples and AgentCM finds the rest across the set, checking each callout's sheet number against the sheet index.
+5. **Review.** AgentCM shows what it found in a review gallery, where you accept, reject or fix each one. Nothing counts until you accept it. [Placeholder: how long setup and review take on a typical 200 to 300 sheet set.] You do this once per project, then only for what's new.
+
+<Admonition type="note" title="Image to come">
+A screenshot of the review gallery.
+</Admonition>
+
+The review step is key. Claude's answers are only as good as its map of the set, and here every link on that map was approved by someone who knows the job.
+
+## What Claude finds in your project folder
+
+When AgentCM finishes, your project folder holds an organized workspace Claude knows how to use. AgentCM also adds a plain-text instruction sheet, CLAUDE.md, that Claude reads first whenever it opens the folder. It sets the ground rules for your project: start at the index, search the text, check the tables, and look at the drawing last.
+
+| What AgentCM builds in your project folder | What Claude uses it for |
+|---|---|
+| A master project index | One starting point: every sheet, schedule and spec section |
+| Searchable text for every sheet | Finding a door number, room tag or keynote across 300 sheets in seconds, knowing where each sits on the sheet |
+| Clean schedule and legend tables | Reading door, finish and equipment schedules row by row and column by column, without mixing up neighboring rows |
+| Callout and tag links | Following a floor plan callout to its detail, or a door tag to its schedule row |
+| A file for each spec section | Pulling up Section 08 71 00 on its own instead of the whole project manual |
+| A revision history | Seeing what changed on a sheet in each reissue, with the earlier versions kept |
+| A sharp detail cropper | Zooming into the actual linework of a detail at full sharpness instead of squinting at a shrunken sheet |
+| A read-only project database | Whole-set checks in one pass, like flagging every door missing a hardware set |
+
+That takes care of the first problem, scale. Claude no longer burns through your usage reading an entire plan set to answer one question. Instead, it reads the index, runs an instant keyword search across the whole set and pulls the schedule rows it needs. The results are faster, cheaper and easier to review.
+
+It takes care of the second problem too. Claude works in text, its strongest skill, and looks at the drawing only when it has to. Then it crops just that area at full sharpness instead of shrinking the whole sheet.
+
+## Built for change
+
+A drawing set, like a software project, is constantly changing. A project can run for years, and the construction documents keep moving the whole way: revisions, ASIs, bulletins, RFI responses and change directives. Software developers handle this by keeping every version of their code, so nothing is lost. AgentCM does the same for your construction docs.
+
+When a new revision comes in, add it to your project folder and process the new files. AgentCM reads only what's new, and a reissued sheet never wipes out the old one. Its database keeps every version of every sheet and spec section, what each reissue changed and the earlier versions' text, so Claude can tell you what changed on A-201, not just what it says today.
+
+And because the workspace lives in the project folder, a team that shares that folder works from the same organized set, each person in their own Claude session.
+
+## What a PE can hand off
+
+This is where the time comes back. With your set organized, questions that used to take twenty minutes of sheet-flipping become one prompt.
+
+- **Cross-sheet questions.** "Room 214 is shown on A-102. What finishes does the schedule call for, and which details are referenced for that room?" Claude finds the room tag, reads the finish schedule row, and follows the callouts linked to that room.
+- **Drafting RFIs.** "The door schedule lists 214B as a 3'-0" pair but the plan shows a single leaf. Draft an RFI citing both." Claude finds both sources, cites sheet and location, and crops the area so you can check it yourself before you send.
+- **Coordination checks.** "List every door on the second floor whose hardware set is missing from the hardware schedule." Claude checks every door against the hardware schedule in one pass, a job that is tedious by hand.
+- **Spec lookups.** "What does Division 08 require for fire-rated door frames, and which doors on this project are rated?" The spec section is its own file; the rated doors come from the schedule.
+- **Submittal review prep.** Pull the spec requirements, the schedule entries and the relevant details into one checklist before the submittal arrives.
+- **Onboarding to a project.** A PE joining mid-project can ask Claude to walk the set: what is where, what references what, and which sheets carry the most callouts.
+
+<Admonition type="note" title="Image to come">
+A real prompt and Claude's answer, citing a sheet, a schedule row and a cropped detail.
+</Admonition>
+
+None of this replaces the PE's judgment. It removes the hunting, so that judgment gets spent on the actual question.
+
+## The bottom line
+
+Claude is already very good at navigating and contributing to massive software projects. A drawing set gives it two problems: too much to read, in a format it reads poorly. AgentCM solves both. It organizes your drawings and specs the way developers organize code, with an index, searchable text, real tables and a link for every reference, so Claude can work on your set the way it works on software. You set it up once per project, and it stays current as the set changes.
+
+The payoff for a Project Engineer is simple. Less time hunting through sheets, faster RFIs and coordination checks, and answers that cite their sources so you can verify them in seconds.
+
+Want to see it on your own set? [Placeholder: link to the waitlist, a two-minute walkthrough video, or a sample drawing set to try it on.]

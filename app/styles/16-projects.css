@@ -73,6 +73,9 @@
 .list-foot { margin-top: 1.5rem; font-size: 0.8rem; color: rgba(var(--theme-text-rgb), 0.72); }
 .list-note { margin: -1rem 0 1.75rem; font-size: 0.9rem; color: rgba(var(--theme-text-rgb), 0.72); }
 .list-note a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.list-group + .list-group { margin-top: 2.5rem; }
+.list-group-title { margin: 0 0 1rem; color: var(--accent-text); font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.list-group-title + .list-note { margin-top: -0.5rem; }
 /* Key hints only where there is a keyboard to press them with (U9) */
 .key-hints { display: none; font-size: 0.75rem; color: rgba(var(--theme-text-rgb), 0.72); }
 @media (hover: hover) and (pointer: fine) { .key-hints { display: inline; } }

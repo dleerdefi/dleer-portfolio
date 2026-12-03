@@ -28,8 +28,22 @@ export function projectSummaries(today?: string): ProjectSummary[] {
     ...(p.coverText ? { coverText: p.coverText } : {}),
     ...(p.audience ? { audience: p.audience } : {}),
     metrics: p.metrics,
-    links: p.links.filter((l) => linkAvailable(l.url)),
+    links: p.links.filter((l) => linkAvailable(l.url) && postLinkAvailable(l.url)),
   }));
+}
+
+/**
+ * Whether a post can be opened: published ones always; drafts only outside a production build,
+ * so `npm run dev` previews them and the deployed site answers 404.
+ */
+export const postVisible = (status: string) => status === 'published' || process.env.NODE_ENV !== 'production';
+
+/** A project link to a post (`/blog/<slug>`) stays only while that post can be opened. */
+function postLinkAvailable(url: string): boolean {
+  const slug = url.match(/^\/blog\/([^/?#]+)/)?.[1];
+  if (!slug) return true;
+  const post = allBlogs.find((b) => b.slug === slug);
+  return !!post && postVisible(post.status);
 }
 
 /** Published posts, in content-collections order, without their MDX or HTML. */
