@@ -24,7 +24,8 @@ David reads the top ten and approves or rejects each fact proposed for dropping.
   - The narration goes: the four MP3s leave `public/audio/blog/` in the blog PR. On dleer.ai the
     player reads them from the CDN, so they also have to leave the R2 bucket (David).
 - **The first screen (Railway values, approved 2026-12-03).**
-  - `NEXT_PUBLIC_TITLE`: "Founder & Software Engineer".
+  - `NEXT_PUBLIC_TITLE`: "Founder & Software Engineer". Kept after group 1's blind reviewers asked
+    "founder of what?" (2026-12-03).
   - `NEXT_PUBLIC_BIO_SUMMARY`: "I started my career as a construction project engineer, managing $63M
     of scope on a hospital campus. I then moved into software as a founder and CEO, and later became
     Chief Product Officer at a consumer AI startup. Now I build open-source AI tools that read
@@ -45,8 +46,8 @@ David reads the top ten and approves or rejects each fact proposed for dropping.
     rates, timings and setup times go.
   - peak-ai-agent-stack: 18,000+ messages, in 2025.
   - play-to-airdrop: over 36,000 people took part, in 2025. The page's "50K+" is wrong.
-  - rin-streams: no batch length was given, so "30-second" goes. Whether it is still in
-    development is still open.
+  - rin-streams: no batch length was given, so "30-second" goes. It is no longer in active
+    development, so its "development" chip goes with the ended-project status (below).
   - rinai-multimodal-vtuber: "24/7" goes. In 2025 it streamed unattended for 3+ hours at a time.
   - token-economy-simulator: "$300M+ in token economies" is right. No years and no accuracy rate.
     The "10+ foundations" count was not confirmed, so it goes.
@@ -301,7 +302,7 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
   (template-defaults-011).
 - The repo has no LICENSE file.
 - A project that has ended shows a "production" chip: Kinsu, which is no longer live, and the
-  ConsumerFi-era projects. The schema has no status for it (`lib/content-schema.ts`).
+  ConsumerFi-era projects. rin-streams, no longer in active development, shows "development". The schema has no status for it (`lib/content-schema.ts`).
 - On a phone the home page's first screen shows no next step. At 390 x 844 the section rail
   (770 to 816 px) covered the "Work with me" button (748 to 795 px) with the old bio. The approved
   bio is 16 words longer and puts the button at 823 px, just below the screen. No bio short enough
