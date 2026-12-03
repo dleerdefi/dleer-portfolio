@@ -52,27 +52,27 @@ services-007	components/services/InquiryForm.tsx:126	services	buyer	label	1	Emai
 services-008	components/services/InquiryForm.tsx:128	services	buyer	label	1	Company
 services-009	components/services/InquiryForm.tsx:130	services	buyer	label	2	Your role
 services-010	components/services/InquiryForm.tsx:131	services	buyer	label	2	Company type
-services-011	components/services/InquiryForm.tsx:133	services	buyer	label	5	What are you interested in?
-services-012	components/services/InquiryForm.tsx:133	services	buyer	text	4	Choose all that apply.
-services-013	components/services/InquiryForm.tsx:134	services	buyer	label	1	Timeline
-services-014	components/services/InquiryForm.tsx:135	services	buyer	label	1	Message
-services-015	components/services/InquiryForm.tsx:135	services	buyer	placeholder	8	Your projects, your team, what's slowing you down
-services-016	components/services/InquiryForm.tsx:136	services	buyer	label	7	Email me about new tutorials and releases
-services-017	components/services/InquiryForm.tsx:140	services	buyer	label	1	Sending…
-services-018	components/services/InquiryForm.tsx:140	services	buyer	label	1	Send
+services-011	components/services/InquiryForm.tsx:134	services	buyer	label	5	What are you interested in?
+services-012	components/services/InquiryForm.tsx:134	services	buyer	text	4	Choose all that apply.
+services-013	components/services/InquiryForm.tsx:135	services	buyer	label	1	Timeline
+services-014	components/services/InquiryForm.tsx:136	services	buyer	label	1	Message
+services-015	components/services/InquiryForm.tsx:136	services	buyer	placeholder	8	Your projects, your team, what's slowing you down
+services-016	components/services/InquiryForm.tsx:138	services	buyer	label	6	Email me about tutorials and releases
+services-017	components/services/InquiryForm.tsx:142	services	buyer	label	1	Sending…
+services-018	components/services/InquiryForm.tsx:142	services	buyer	label	1	Send
 services-019	components/services/LiteYouTube.tsx:22	services	buyer	aria	1	Play: {…}
 services-020	components/services/LiteYouTube.tsx:32	services	buyer	text	1	· {…} min
-services-021	components/services/ServicesView.tsx:49	services	buyer	aria	1	Background
+services-021	components/services/ServicesView.tsx:49	services	buyer	aria	2	Track record
 services-022	components/services/ServicesView.tsx:105	services	buyer	label	1	← home
 services-023	content/services/construction.mdx:5	services	buyer	page-title	4	AI for construction documents
-services-024	content/services/construction.mdx:6	services	buyer	description	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
+services-024	content/services/construction.mdx:6	services	buyer	description	26	I help project teams put AI agents to work on drawings, specs and submittals, with open-source tools I built after years as a construction project engineer.
 services-025	content/services/construction.mdx:9	services	buyer	heading	4	AI for construction documents
-services-026	content/services/construction.mdx:10	services	buyer	paragraph	28	I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built after years as a commercial construction project engineer.
-services-027	content/services/construction.mdx:11	services	buyer	label	5	Tell me about your project
-services-028	content/services/construction.mdx:12	services	buyer	label	3	Watch the tutorials
-services-029	content/services/construction.mdx:15	services	buyer	list-item	19	Former commercial construction project engineer: $63M of scope and a team of 12+ engineers on a $548M hospital campus.
+services-026	content/services/construction.mdx:10	services	buyer	paragraph	23	I'm David Leer. I help project teams put AI agents to work on their drawings, specs and submittals, with open-source tools I built.
+services-027	content/services/construction.mdx:11	services	buyer	label	3	Describe your project
+services-028	content/services/construction.mdx:12	services	buyer	label	4	See how it works
+services-029	content/services/construction.mdx:15	services	buyer	list-item	21	Former commercial construction project engineer: managed $63M of scope and led a team of 12+ engineers on a $548M hospital campus.
 services-030	content/services/construction.mdx:16	services	buyer	list-item	14	Author of Construction Skills for Claude Code (MIT) and AgentCM (AGPL-3.0), both open source.
-services-031	content/services/construction.mdx:17	services	buyer	list-item	11	Tested on real, publicly posted bid sets, with the evals published.
+services-031	content/services/construction.mdx:17	services	buyer	list-item	10	Tested on real public bid sets, with the results published.
 services-032	content/services/construction.mdx:20	services	buyer	heading	2	The tools
 services-033	content/services/construction.mdx:24	services	buyer	heading	4	Ways to work together
 services-034	content/services/construction.mdx:27	services	buyer	heading	2	Project setup
@@ -90,34 +90,34 @@ services-045	content/services/construction.mdx:41	services	buyer	list-item	10	A 
 services-046	content/services/construction.mdx:42	services	buyer	text	3	Remote or on-site
 services-047	content/services/construction.mdx:43	services	buyer	label	3	Ask about training
 services-048	content/services/construction.mdx:45	services	buyer	heading	4	Custom skills and support
-services-049	content/services/construction.mdx:46	services	buyer	text	4	Your procedures, built in.
+services-049	content/services/construction.mdx:46	services	buyer	text	6	Your procedures, built into the skills.
 services-050	content/services/construction.mdx:48	services	buyer	list-item	11	Skills built on your firm's standards: submittal review, subcontract templates, reports
 services-051	content/services/construction.mdx:49	services	buyer	list-item	3	New projects onboarded
 services-052	content/services/construction.mdx:50	services	buyer	list-item	6	Skills kept current as Claude changes
 services-053	content/services/construction.mdx:51	services	buyer	list-item	6	Monthly office hours for your team
 services-054	content/services/construction.mdx:52	services	buyer	text	7	Scoped per skill, or a monthly retainer
 services-055	content/services/construction.mdx:53	services	buyer	label	4	Talk about your process
-services-056	content/services/construction.mdx:54	services	buyer	paragraph	21	Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call.
+services-056	content/services/construction.mdx:54	services	buyer	paragraph	12	Or start with a 90-minute 1:1 working session on your own project.
 services-057	content/services/construction.mdx:57	services	buyer	heading	4	How an engagement runs
 services-058	content/services/construction.mdx:59	services	buyer	heading	2	Fit call
 services-059	content/services/construction.mdx:59	services	buyer	paragraph	11	20 minutes, free: your projects, your team, what's slowing you down.
 services-060	content/services/construction.mdx:60	services	buyer	heading	1	Scope
 services-061	content/services/construction.mdx:60	services	buyer	paragraph	11	A one-page proposal with a fixed price and a named outcome.
 services-062	content/services/construction.mdx:61	services	buyer	heading	2	The work
-services-063	content/services/construction.mdx:61	services	buyer	paragraph	17	On your computers and your Claude plan, over screen share or on a project copy you approve.
+services-063	content/services/construction.mdx:61	services	buyer	paragraph	10	On your computers and your Claude plan, over screen share.
 services-064	content/services/construction.mdx:62	services	buyer	heading	1	Handoff
 services-065	content/services/construction.mdx:62	services	buyer	paragraph	12	A runbook and recorded sessions, so your team runs it without me.
 services-066	content/services/construction.mdx:65	services	buyer	heading	1	Tutorials
-services-067	content/services/construction.mdx:66	services	buyer	paragraph	16	Step-by-step walkthroughs on real, publicly posted bid sets. Start here if you'd rather try it yourself.
+services-067	content/services/construction.mdx:66	services	buyer	paragraph	10	Step-by-step walkthroughs. Start here if you'd rather try it yourself.
 services-068	content/services/construction.mdx:70	services	buyer	heading	1	Writing
 services-069	content/services/construction.mdx:71	services	buyer	paragraph	11	How the tools work, in plain words and in technical detail.
 services-070	content/services/construction.mdx:74	services	buyer	heading	3	Construction and AI
 services-071	content/services/construction.mdx:75	services	buyer	label	2	Earlier writing
 services-072	content/services/construction.mdx:78	services	buyer	heading	1	Questions
 services-073	content/services/construction.mdx:80	services	buyer	text	5	Where do our documents go?
-services-074	content/services/construction.mdx:81	services	buyer	paragraph	40	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic under your firm's Claude plan and its data terms. I work on your machines and don't need copies of your documents. NDA on request.
+services-074	content/services/construction.mdx:81	services	buyer	paragraph	46	AgentCM runs on your own computer. Claude Code sends the text it works with to Anthropic, under your firm's Claude plan and its data terms. I work on your machines, need no copy of your documents unless you approve one, and sign an NDA on request.
 services-075	content/services/construction.mdx:82	services	buyer	text	6	Does this replace our project engineers?
-services-076	content/services/construction.mdx:83	services	buyer	paragraph	29	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out. Nothing is sent on its own.
+services-076	content/services/construction.mdx:83	services	buyer	paragraph	30	No. Every output is a draft: a submittal log, a bid tab, an RFI. Your PE reviews it and decides what goes out, and nothing is sent on its own.
 services-077	content/services/construction.mdx:84	services	buyer	text	9	Do we have to give up Bluebeam or Procore?
 services-078	content/services/construction.mdx:85	services	buyer	paragraph	30	No. You keep marking up in Bluebeam and controlling documents in Procore or ACC. The tools work on the files in your project folder, alongside the software you already use.
 services-079	content/services/construction.mdx:86	services	buyer	text	6	What do we need to start?
@@ -127,77 +127,77 @@ services-082	content/services/construction.mdx:89	services	buyer	paragraph	24	Ti
 services-083	content/services/construction.mdx:92	services	buyer	heading	2	Commercial licensing
 services-084	content/services/construction.mdx:93	services	buyer	paragraph	33	AgentCM is free under the AGPL-3.0 for firms using it on their own projects. To build it into a product or hosted service without the AGPL's source-sharing terms, ask about a commercial license.
 services-085	content/services/construction.mdx:96	services	buyer	heading	5	Tell me about your project
-services-086	content/services/construction.mdx:97	services	buyer	paragraph	13	A few details help me come prepared. I reply within one business day.
+services-086	content/services/construction.mdx:97	services	buyer	paragraph	12	These details help me come prepared. I reply within one business day.
 construction-projects-001	content/projects/agentcm/index.mdx:2	construction-projects	practitioner	page-title	1	AgentCM
-construction-projects-002	content/projects/agentcm/index.mdx:4	construction-projects	practitioner	description	22	Turns a construction project folder into something Claude Code can navigate like a codebase: every sheet, spec section, schedule and callout indexed.
+construction-projects-002	content/projects/agentcm/index.mdx:4	construction-projects	practitioner	description	26	Indexes every sheet and spec section in a construction project folder, plus the schedules and callouts you confirm, so you can ask about the whole set.
 construction-projects-003	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	TypeScript
 construction-projects-004	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	React
 construction-projects-005	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	PostgreSQL
 construction-projects-006	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	1	Poppler
 construction-projects-007	content/projects/agentcm/index.mdx:7	construction-projects	practitioner	tag	2	Claude Code
-construction-projects-008	content/projects/agentcm/index.mdx:11	construction-projects	practitioner	text	10	project teams who want Claude Code to read their drawings
-construction-projects-009	content/projects/agentcm/index.mdx:13	construction-projects	practitioner	label	3	Training and setup
-construction-projects-010	content/projects/agentcm/index.mdx:14	construction-projects	practitioner	label	12	Read: Why AI Fails on Construction Drawings, and How to Fix It
-construction-projects-011	content/projects/agentcm/index.mdx:15	construction-projects	practitioner	label	10	Read: Getting Claude Code to Read a 300-Sheet Drawing Set
-construction-projects-012	content/projects/agentcm/index.mdx:18	construction-projects	practitioner	heading	2	The problem
-construction-projects-013	content/projects/agentcm/index.mdx:20	construction-projects	practitioner	paragraph	58	Drawings are hard for AI. A drawing set is hundreds of pages of linework, tags and callouts that point to other sheets. Claude Code moves through thousands of code files in seconds, but hand it a 96-page bid set and it can't tell what's on sheet A-2.01, where detail 5/A7.10 points, or which rooms the door schedule covers.
-construction-projects-014	content/projects/agentcm/index.mdx:25	construction-projects	practitioner	heading	3	What it does
-construction-projects-015	content/projects/agentcm/index.mdx:27	construction-projects	practitioner	paragraph	26	AgentCM turns your drawings and specs into an organized index that sits next to your files. Claude Code reads it the way it reads a codebase.
-construction-projects-016	content/projects/agentcm/index.mdx:45	construction-projects	practitioner	heading	3	How it works
-construction-projects-017	content/projects/agentcm/index.mdx:47	construction-projects	practitioner	list-item	15	Open your project folder. AgentCM lists and sorts every file: drawings, specs, RFIs, submittals, schedules.
-construction-projects-018	content/projects/agentcm/index.mdx:49	construction-projects	practitioner	list-item	27	Extract the text. It reads the text already in each PDF; only scanned pages need OCR. You confirm the sheet numbers it reads from the title blocks.
-construction-projects-019	content/projects/agentcm/index.mdx:51	construction-projects	practitioner	list-item	18	Fix what's off. Correct text right on the drawing, and apply one fix to many sheets at once.
-construction-projects-020	content/projects/agentcm/index.mdx:53	construction-projects	practitioner	list-item	32	Teach it your tags. Mark a few room tags, door tags, callouts or grid bubbles on one sheet. It finds the rest across the set, and you accept or reject each one.
-construction-projects-021	content/projects/agentcm/index.mdx:55	construction-projects	practitioner	list-item	20	Ask. What you accepted becomes rooms, callout links, views, notes, grid lines and schedules that Claude Code can look up.
-construction-projects-022	content/projects/agentcm/index.mdx:58	construction-projects	practitioner	heading	4	What you can ask
-construction-projects-023	content/projects/agentcm/index.mdx:60	construction-projects	practitioner	table-cell	2	You ask
-construction-projects-024	content/projects/agentcm/index.mdx:60	construction-projects	practitioner	table-cell	2	Answered from
-construction-projects-025	content/projects/agentcm/index.mdx:62	construction-projects	practitioner	table-cell	4	"List all architectural sheets"
-construction-projects-026	content/projects/agentcm/index.mdx:62	construction-projects	practitioner	table-cell	3	the sheet index
-construction-projects-027	content/projects/agentcm/index.mdx:63	construction-projects	practitioner	table-cell	5	"Where does detail 5/A7.10 point?"
-construction-projects-028	content/projects/agentcm/index.mdx:63	construction-projects	practitioner	table-cell	7	the confirmed callouts and their target sheets
-construction-projects-029	content/projects/agentcm/index.mdx:64	construction-projects	practitioner	table-cell	6	"What finishes does room 101 get?"
-construction-projects-030	content/projects/agentcm/index.mdx:64	construction-projects	practitioner	table-cell	8	the room's profile and its linked schedule rows
-construction-projects-031	content/projects/agentcm/index.mdx:65	construction-projects	practitioner	table-cell	4	"Show the door schedule"
-construction-projects-032	content/projects/agentcm/index.mdx:65	construction-projects	practitioner	table-cell	6	the schedule, read from the drawing
-construction-projects-033	content/projects/agentcm/index.mdx:66	construction-projects	practitioner	table-cell	9	"What does spec 07 92 00 say about sealants?"
-construction-projects-034	content/projects/agentcm/index.mdx:66	construction-projects	practitioner	table-cell	7	that section's text, from the project manual
-construction-projects-035	content/projects/agentcm/index.mdx:68	construction-projects	practitioner	heading	3	What it isn't
-construction-projects-036	content/projects/agentcm/index.mdx:70	construction-projects	practitioner	paragraph	25	A replacement for your tools. Keep marking up in Bluebeam and controlling documents in Procore. AgentCM is the bridge between your documents and Claude Code.
+construction-projects-008	content/projects/agentcm/index.mdx:11	construction-projects	practitioner	text	13	project teams who want Claude Code, Anthropic's AI assistant, to read their drawings
+construction-projects-009	content/projects/agentcm/index.mdx:13	construction-projects	practitioner	label	3	Work with me
+construction-projects-010	content/projects/agentcm/index.mdx:15	construction-projects	practitioner	label	12	Read: Why AI Fails on Construction Drawings, and How to Fix It
+construction-projects-011	content/projects/agentcm/index.mdx:17	construction-projects	practitioner	label	10	Read: Getting Claude Code to Read a 300-Sheet Drawing Set
+construction-projects-012	content/projects/agentcm/index.mdx:20	construction-projects	practitioner	heading	2	The problem
+construction-projects-013	content/projects/agentcm/index.mdx:22	construction-projects	practitioner	paragraph	58	Drawings are hard for AI: a drawing set is hundreds of pages of linework, tags and callouts that point to other sheets. Claude Code moves through thousands of code files in seconds. Hand it a 96-page bid set, though, and it can't tell what's on sheet A-2.01, where detail 5/A7.10 points, or which rooms the door schedule covers.
+construction-projects-014	content/projects/agentcm/index.mdx:26	construction-projects	practitioner	heading	3	What it does
+construction-projects-015	content/projects/agentcm/index.mdx:28	construction-projects	practitioner	paragraph	15	AgentCM writes its index into a `.construction/` folder beside your files. Claude Code starts there.
+construction-projects-016	content/projects/agentcm/index.mdx:46	construction-projects	practitioner	heading	3	How it works
+construction-projects-017	content/projects/agentcm/index.mdx:48	construction-projects	practitioner	list-item	15	Open your project folder. AgentCM lists and sorts every file: drawings, specs, RFIs, submittals, schedules.
+construction-projects-018	content/projects/agentcm/index.mdx:50	construction-projects	practitioner	list-item	27	Extract the text. It reads the text already in each PDF; only scanned pages need OCR. You confirm the sheet numbers it reads from the title blocks.
+construction-projects-019	content/projects/agentcm/index.mdx:52	construction-projects	practitioner	list-item	18	Fix what's off. Correct text right on the drawing, and apply one fix to many sheets at once.
+construction-projects-020	content/projects/agentcm/index.mdx:54	construction-projects	practitioner	list-item	32	Teach it your tags. Mark a few room tags, door tags, callouts or grid bubbles on one sheet. It finds the rest across the set, and you accept or reject each one.
+construction-projects-021	content/projects/agentcm/index.mdx:56	construction-projects	practitioner	list-item	20	Ask. What you accepted becomes rooms, callout links, views, notes, grid lines and schedules that Claude Code can look up.
+construction-projects-022	content/projects/agentcm/index.mdx:59	construction-projects	practitioner	heading	4	What you can ask
+construction-projects-023	content/projects/agentcm/index.mdx:61	construction-projects	practitioner	table-cell	2	You ask
+construction-projects-024	content/projects/agentcm/index.mdx:61	construction-projects	practitioner	table-cell	2	Answered from
+construction-projects-025	content/projects/agentcm/index.mdx:63	construction-projects	practitioner	table-cell	4	"List all architectural sheets"
+construction-projects-026	content/projects/agentcm/index.mdx:63	construction-projects	practitioner	table-cell	3	the sheet index
+construction-projects-027	content/projects/agentcm/index.mdx:64	construction-projects	practitioner	table-cell	5	"Where does detail 5/A7.10 point?"
+construction-projects-028	content/projects/agentcm/index.mdx:64	construction-projects	practitioner	table-cell	7	the confirmed callouts and their target sheets
+construction-projects-029	content/projects/agentcm/index.mdx:65	construction-projects	practitioner	table-cell	6	"What finishes does room 101 get?"
+construction-projects-030	content/projects/agentcm/index.mdx:65	construction-projects	practitioner	table-cell	8	the room's profile and its linked schedule rows
+construction-projects-031	content/projects/agentcm/index.mdx:66	construction-projects	practitioner	table-cell	4	"Show the door schedule"
+construction-projects-032	content/projects/agentcm/index.mdx:66	construction-projects	practitioner	table-cell	6	the schedule, read from the drawing
+construction-projects-033	content/projects/agentcm/index.mdx:67	construction-projects	practitioner	table-cell	9	"What does spec 07 92 00 say about sealants?"
+construction-projects-034	content/projects/agentcm/index.mdx:67	construction-projects	practitioner	table-cell	7	that section's text, from the project manual
+construction-projects-035	content/projects/agentcm/index.mdx:69	construction-projects	practitioner	heading	3	What it isn't
+construction-projects-036	content/projects/agentcm/index.mdx:71	construction-projects	practitioner	paragraph	15	A replacement for your tools. Keep marking up in Bluebeam and controlling documents in Procore.
 construction-projects-037	content/projects/agentcm/index.mdx:73	construction-projects	practitioner	heading	3	How it's built
-construction-projects-038	content/projects/agentcm/index.mdx:75	construction-projects	practitioner	paragraph	55	Everything runs on your computer: a local web app, a PostgreSQL database in Docker, and Poppler to read the pages. OCR for scanned pages is the only outside service, and it's optional. Your files stay where they are and change only when you ask, and a project with months of history onboards as it is.
-construction-projects-039	content/projects/agentcm/index.mdx:80	construction-projects	practitioner	paragraph	22	Everything in `.construction/` is a written contract the test suite checks, so Claude Code and the Construction Skills can rely on it.
-construction-projects-040	content/projects/agentcm/index.mdx:83	construction-projects	practitioner	paragraph	9	Open source under the AGPL-3.0, with commercial licenses available.
-construction-projects-041	content/projects/claude-code-construction/index.mdx:2	construction-projects	practitioner	page-title	5	Construction Skills for Claude Code
-construction-projects-042	content/projects/claude-code-construction/index.mdx:4	construction-projects	practitioner	description	24	Free, open-source skills that give Claude Code a project engineer's know-how: split drawings and specs, extract schedules, build submittal logs, level bids, draft RFIs.
-construction-projects-043	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	2	Claude Code
-construction-projects-044	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	Python
-construction-projects-045	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	PyMuPDF
-construction-projects-046	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	pdfplumber
-construction-projects-047	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	openpyxl
-construction-projects-048	content/projects/claude-code-construction/index.mdx:12	construction-projects	practitioner	text	5	project engineers and project managers
-construction-projects-049	content/projects/claude-code-construction/index.mdx:14	construction-projects	practitioner	label	1	skills
-construction-projects-050	content/projects/claude-code-construction/index.mdx:14	construction-projects	practitioner	metric	1	14
-construction-projects-051	content/projects/claude-code-construction/index.mdx:15	construction-projects	practitioner	label	1	stars
-construction-projects-052	content/projects/claude-code-construction/index.mdx:16	construction-projects	practitioner	label	1	forks
-construction-projects-053	content/projects/claude-code-construction/index.mdx:18	construction-projects	practitioner	label	1	GitHub
-construction-projects-054	content/projects/claude-code-construction/index.mdx:19	construction-projects	practitioner	label	1	Install
-construction-projects-055	content/projects/claude-code-construction/index.mdx:20	construction-projects	practitioner	label	1	Evals
-construction-projects-056	content/projects/claude-code-construction/index.mdx:21	construction-projects	practitioner	label	3	Training and setup
-construction-projects-057	content/projects/claude-code-construction/index.mdx:24	construction-projects	practitioner	heading	2	The problem
-construction-projects-058	content/projects/claude-code-construction/index.mdx:26	construction-projects	practitioner	paragraph	36	A project engineer's week is document work: splitting a 300-page drawing set, breaking out spec sections, retyping schedules into Excel, building the submittal register, leveling bids. None of it is hard. All of it is slow.
-construction-projects-059	content/projects/claude-code-construction/index.mdx:30	construction-projects	practitioner	paragraph	43	Claude Code is Anthropic's AI assistant that works with the files on your computer, not just in a chat window. It can do this work once it knows how construction documents fit together. These skills teach it, written by a former project engineer.
-construction-projects-060	content/projects/claude-code-construction/index.mdx:34	construction-projects	practitioner	heading	2	What's included
-construction-projects-061	content/projects/claude-code-construction/index.mdx:36	construction-projects	practitioner	paragraph	9	Fourteen skills, in the order a project uses them:
-construction-projects-062	content/projects/claude-code-construction/index.mdx:56	construction-projects	practitioner	paragraph	28	Everything they produce is a draft for you to review: workbooks, Word documents and PDFs, saved in your project folder. Nothing is sent, signed or approved for you.
-construction-projects-063	content/projects/claude-code-construction/index.mdx:59	construction-projects	practitioner	heading	1	Install
-construction-projects-064	content/projects/claude-code-construction/index.mdx:61	construction-projects	practitioner	paragraph	10	Two commands in Claude Code, on Windows, macOS or Linux:
-construction-projects-065	content/projects/claude-code-construction/index.mdx:68	construction-projects	practitioner	paragraph	7	Then run `/construction:project-setup` in your project folder.
-construction-projects-066	content/projects/claude-code-construction/index.mdx:70	construction-projects	practitioner	heading	4	Tested on real documents
-construction-projects-067	content/projects/claude-code-construction/index.mdx:72	construction-projects	practitioner	paragraph	39	Every skill has a test case on the public plans and specs of Sanibel Fire and Rescue Station 172, so anyone can rerun them. The eval suite lists what each case checks and where the skills are still weak.
-construction-projects-068	content/projects/claude-code-construction/index.mdx:76	construction-projects	practitioner	heading	3	Works with AgentCM
-construction-projects-069	content/projects/claude-code-construction/index.mdx:78	construction-projects	practitioner	paragraph	28	On a project processed by AgentCM, the skills read its index instead of splitting sheets again, and send their findings back. Without AgentCM, they work from the PDFs.
-construction-projects-070	content/projects/claude-code-construction/index.mdx:81	construction-projects	practitioner	paragraph	6	Free and open source, MIT license.
+construction-projects-038	content/projects/agentcm/index.mdx:75	construction-projects	practitioner	paragraph	49	Everything runs on your computer: a local web app, a PostgreSQL database in Docker, and Poppler to read the pages. OCR for scanned pages is the only outside service, and it's optional. Your files change only when you ask, and a project already months in opens as it is.
+construction-projects-039	content/projects/agentcm/index.mdx:79	construction-projects	practitioner	paragraph	25	Every file in `.construction/` follows a documented format that AgentCM's tests check, so Claude Code and Construction Skills for Claude Code can rely on it.
+construction-projects-040	content/projects/agentcm/index.mdx:82	construction-projects	practitioner	paragraph	9	Open source under the AGPL-3.0, with commercial licenses available.
+construction-projects-041	content/projects/agentcm/index.mdx:84	construction-projects	practitioner	paragraph	9	Need help on a live project? Work with me.
+construction-projects-042	content/projects/claude-code-construction/index.mdx:2	construction-projects	practitioner	page-title	5	Construction Skills for Claude Code
+construction-projects-043	content/projects/claude-code-construction/index.mdx:4	construction-projects	practitioner	description	21	Free, open-source skills for Claude Code that split drawings and specs, extract schedules, build submittal logs, level bids and draft RFIs.
+construction-projects-044	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	2	Claude Code
+construction-projects-045	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	Python
+construction-projects-046	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	PyMuPDF
+construction-projects-047	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	pdfplumber
+construction-projects-048	content/projects/claude-code-construction/index.mdx:8	construction-projects	practitioner	tag	1	openpyxl
+construction-projects-049	content/projects/claude-code-construction/index.mdx:12	construction-projects	practitioner	text	5	project engineers and project managers
+construction-projects-050	content/projects/claude-code-construction/index.mdx:14	construction-projects	practitioner	label	1	skills
+construction-projects-051	content/projects/claude-code-construction/index.mdx:14	construction-projects	practitioner	metric	1	14
+construction-projects-052	content/projects/claude-code-construction/index.mdx:15	construction-projects	practitioner	label	1	stars
+construction-projects-053	content/projects/claude-code-construction/index.mdx:16	construction-projects	practitioner	label	1	forks
+construction-projects-054	content/projects/claude-code-construction/index.mdx:18	construction-projects	practitioner	label	1	GitHub
+construction-projects-055	content/projects/claude-code-construction/index.mdx:19	construction-projects	practitioner	label	1	Install
+construction-projects-056	content/projects/claude-code-construction/index.mdx:20	construction-projects	practitioner	label	1	Tests
+construction-projects-057	content/projects/claude-code-construction/index.mdx:21	construction-projects	practitioner	label	3	Work with me
+construction-projects-058	content/projects/claude-code-construction/index.mdx:24	construction-projects	practitioner	heading	2	The problem
+construction-projects-059	content/projects/claude-code-construction/index.mdx:26	construction-projects	practitioner	paragraph	36	A project engineer's week is document work: splitting a 300-page drawing set, breaking out spec sections, retyping schedules into Excel, building the submittal log, leveling bids. None of it is hard. All of it is slow.
+construction-projects-060	content/projects/claude-code-construction/index.mdx:30	construction-projects	practitioner	paragraph	57	Claude Code is Anthropic's AI assistant that works with the files on your computer, not only in a chat window. It can do this work once it knows how construction documents fit together. I wrote these skills to teach it: each is a set of instructions for one task, drawn from my years as a project engineer.
+construction-projects-061	content/projects/claude-code-construction/index.mdx:35	construction-projects	practitioner	heading	2	What's included
+construction-projects-062	content/projects/claude-code-construction/index.mdx:37	construction-projects	practitioner	paragraph	9	Fourteen skills, in the order a project uses them:
+construction-projects-063	content/projects/claude-code-construction/index.mdx:57	construction-projects	practitioner	paragraph	28	Everything they produce is a draft for you to review: workbooks, Word documents and PDFs, saved in your project folder. Nothing is sent, signed or approved for you.
+construction-projects-064	content/projects/claude-code-construction/index.mdx:60	construction-projects	practitioner	heading	4	Tested on real documents
+construction-projects-065	content/projects/claude-code-construction/index.mdx:62	construction-projects	practitioner	paragraph	40	Every skill has a test case on the public plans and specs of Sanibel Fire and Rescue Station 172, so anyone can rerun the tests. The published results list what each case checks and where the skills are still weak.
+construction-projects-066	content/projects/claude-code-construction/index.mdx:66	construction-projects	practitioner	heading	3	Works with AgentCM
+construction-projects-067	content/projects/claude-code-construction/index.mdx:68	construction-projects	practitioner	paragraph	30	On a project processed by AgentCM, the skills read its index instead of splitting sheets again, and send their findings back to AgentCM. Without AgentCM, they work from the PDFs.
+construction-projects-068	content/projects/claude-code-construction/index.mdx:71	construction-projects	practitioner	heading	1	Install
+construction-projects-069	content/projects/claude-code-construction/index.mdx:73	construction-projects	practitioner	paragraph	15	Install them with two commands in Claude Code, on Windows, macOS or Linux (MIT license):
+construction-projects-070	content/projects/claude-code-construction/index.mdx:80	construction-projects	practitioner	paragraph	7	Then run `/construction:project-setup` in your project folder.
 projects-001	content/projects/agent-state-machine/index.mdx:2	projects	peer	page-title	3	Agent State Machine
 projects-002	content/projects/agent-state-machine/index.mdx:4	projects	peer	description	8	Hierarchical state machine with multi-tool integration and GraphRAG
 projects-003	content/projects/agent-state-machine/index.mdx:8	projects	peer	tag	1	Python

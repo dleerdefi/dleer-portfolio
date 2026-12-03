@@ -1,7 +1,7 @@
 ---
 title: "Construction Skills for Claude Code"
 slug: "claude-code-construction"
-summary: "Free, open-source skills that give Claude Code a project engineer's know-how: split drawings and specs, extract schedules, build submittal logs, level bids, draft RFIs."
+summary: "Free, open-source skills for Claude Code that split drawings and specs, extract schedules, build submittal logs, level bids and draft RFIs."
 date: "2026-03-26"
 updated: "2026-10-12"
 tags: ["construction", "claude-code", "ai", "agents", "open-source"]
@@ -17,19 +17,20 @@ metrics:
 links:
   - { label: "GitHub", url: "https://github.com/dleerdefi/claude-code-construction" }
   - { label: "Install", url: "https://github.com/dleerdefi/claude-code-construction#setup" }
-  - { label: "Evals", url: "https://github.com/dleerdefi/claude-code-construction/blob/main/evals/plugin/README.md" }
-  - { label: "Training and setup", url: "/construction" }
+  - { label: "Tests", url: "https://github.com/dleerdefi/claude-code-construction/blob/main/evals/plugin/README.md" }
+  - { label: "Work with me", url: "/construction" }
 ---
 
 ## The problem
 
 A project engineer's week is document work: splitting a 300-page drawing set, breaking out spec
-sections, retyping schedules into Excel, building the submittal register, leveling bids. None of
+sections, retyping schedules into Excel, building the submittal log, leveling bids. None of
 it is hard. All of it is slow.
 
-Claude Code is Anthropic's AI assistant that works with the files on your computer, not just in a
-chat window. It can do this work once it knows how construction documents fit together. These
-skills teach it, written by a former project engineer.
+Claude Code is Anthropic's AI assistant that works with the files on your computer, not only in a
+chat window. It can do this work once it knows how construction documents fit together. I wrote
+these skills to teach it: each is a set of instructions for one task, drawn from my years as a
+project engineer.
 
 ## What's included
 
@@ -41,24 +42,35 @@ construction/
 ├── sheet-splitter           one PDF per drawing sheet
 ├── spec-splitter            one file per spec section
 ├── schedule-extractor       schedules to Excel and back
-├── submittal-log-generator  a register from every section
+├── submittal-log-generator  a log from every spec section
 ├── bid-tabulator            bids leveled side by side
 ├── bid-evaluator            scope gaps, risk, a recommendation
 ├── subcontract-writer       from your firm's template
-├── code-researcher          the codes that apply
+├── code-researcher          the building codes that apply
 ├── tag-audit-and-takeoff    count tags across sheets
-├── submittal-review         against specs, drawings and code
+├── submittal-review         against specs, drawings and codes
 ├── pe-review                a project engineer's second look
 ├── rfi-drafter              RFIs from the issues found
-└── construction-guide       the rules Claude follows
+└── construction-guide       the rules Claude Code follows
 </Terminal>
 
 Everything they produce is a draft for you to review: workbooks, Word documents and PDFs, saved in
 your project folder. Nothing is sent, signed or approved for you.
 
+## Tested on real documents
+
+Every skill has a test case on the public plans and specs of Sanibel Fire and Rescue Station 172,
+so anyone can rerun the tests. The published results list what each case checks and where the skills are
+still weak.
+
+## Works with AgentCM
+
+On a project processed by [AgentCM](/projects/agentcm), the skills read its index instead of
+splitting sheets again, and send their findings back to AgentCM. Without AgentCM, they work from the PDFs.
+
 ## Install
 
-Two commands in Claude Code, on Windows, macOS or Linux:
+Install them with two commands in Claude Code, on Windows, macOS or Linux (MIT license):
 
 ```
 /plugin marketplace add dleerdefi/claude-code-construction
@@ -66,16 +78,3 @@ Two commands in Claude Code, on Windows, macOS or Linux:
 ```
 
 Then run `/construction:project-setup` in your project folder.
-
-## Tested on real documents
-
-Every skill has a test case on the public plans and specs of Sanibel Fire and Rescue Station 172,
-so anyone can rerun them. The eval suite lists what each case checks and where the skills are still
-weak.
-
-## Works with AgentCM
-
-On a project processed by [AgentCM](/projects/agentcm), the skills read its index instead of
-splitting sheets again, and send their findings back. Without AgentCM, they work from the PDFs.
-
-Free and open source, MIT license.

@@ -1,31 +1,32 @@
 ---
 title: "AgentCM"
 slug: "agentcm"
-summary: "Turns a construction project folder into something Claude Code can navigate like a codebase: every sheet, spec section, schedule and callout indexed."
+summary: "Indexes every sheet and spec section in a construction project folder, plus the schedules and callouts you confirm, so you can ask about the whole set."
 date: "2026-10-16"
 tags: ["construction", "claude-code", "ai", "agents", "open-source"]
 tech: ["TypeScript", "React", "PostgreSQL", "Poppler", "Claude Code"]
 status: "coming-soon"
 release_date: "2026-12-04"
 featured_rank: 1
-audience: "project teams who want Claude Code to read their drawings"
+audience: "project teams who want Claude Code, Anthropic's AI assistant, to read their drawings"
 links:
-  - { label: "Training and setup", url: "/construction" }
+  - { label: "Work with me", url: "/construction" }
+  # copy-lint-ignore 7: the label is the post's title, the destination's name
   - { label: "Read: Why AI Fails on Construction Drawings, and How to Fix It", url: "/blog/why-ai-fails-on-construction-drawings" }
+  # copy-lint-ignore 7: the label is the post's title, the destination's name
   - { label: "Read: Getting Claude Code to Read a 300-Sheet Drawing Set", url: "/blog/claude-code-300-sheet-drawing-set" }
 ---
 
 ## The problem
 
-Drawings are hard for AI. A drawing set is hundreds of pages of linework, tags and callouts that
-point to other sheets. Claude Code moves through thousands of code files in seconds, but hand it a
-96-page bid set and it can't tell what's on sheet A-2.01, where detail 5/A7.10 points, or which
-rooms the door schedule covers.
+Drawings are hard for AI: a drawing set is hundreds of pages of linework, tags and callouts that
+point to other sheets. Claude Code moves through thousands of code files in seconds. Hand it a 96-page bid set, though, and it can't tell what's on sheet A-2.01, where
+detail 5/A7.10 points, or which rooms the door schedule covers.
 
 ## What it does
 
-AgentCM turns your drawings and specs into an organized index that sits next to your files.
-Claude Code reads it the way it reads a codebase.
+AgentCM writes its index into a `.construction/` folder beside your files. Claude Code starts
+there.
 
 <Terminal cmd="your project, after AgentCM">{`
 |your-project/
@@ -68,16 +69,16 @@ Claude Code reads it the way it reads a codebase.
 ## What it isn't
 
 A replacement for your tools. Keep marking up in Bluebeam and controlling documents in Procore.
-AgentCM is the bridge between your documents and Claude Code.
 
 ## How it's built
 
 Everything runs on your computer: a local web app, a PostgreSQL database in Docker, and Poppler to
 read the pages. OCR for scanned pages is the only outside service, and it's optional. Your files
-stay where they are and change only when you ask, and a project with months of history onboards
-as it is.
+change only when you ask, and a project already months in opens as it is.
 
-Everything in `.construction/` is a written contract the test suite checks, so Claude Code and the
-[Construction Skills](/projects/claude-code-construction) can rely on it.
+Every file in `.construction/` follows a documented format that AgentCM's tests check, so Claude
+Code and [Construction Skills for Claude Code](/projects/claude-code-construction) can rely on it.
 
 Open source under the AGPL-3.0, with commercial licenses available.
+
+Need help on a live project? [Work with me](/construction).
