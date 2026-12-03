@@ -5,8 +5,6 @@ export interface PersonalInfo {
   username: string;
   greeting?: string;  // Personalized greeting (e.g., "Hi, I'm David Leer")
   title: string;
-  subtitle: string;
-  email: string;
   contactEmail: string;  // Email for contact form submissions
   location: string;
   profilePhoto?: {
@@ -16,9 +14,6 @@ export interface PersonalInfo {
     // The home view's pitch (one line) and bio (two or three sentences)
     intro?: string;
     summary?: string;
-    // Legacy fields
-    short: string;
-    long: string;
     homeDescription?: string;
     currentFocus?: string;
   };
