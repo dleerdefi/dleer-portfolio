@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { getPortfolioConfig } from "@/config/portfolio.config";
 import { Providers } from "@/components/providers/Providers";
+import { VisitSource } from "@/components/services/VisitSource";
 
 // Get configuration at build time
 const config = getPortfolioConfig();
@@ -65,6 +66,8 @@ export default function RootLayout({
       </head>
       <body className="font-mono antialiased bg-term-bg text-term-text min-h-screen">
         <Providers>
+          {/* Where the visit came from, for the /construction inquiry (lib/forms/source.ts) */}
+          {process.env.NEXT_PUBLIC_FEATURE_SERVICES === 'true' && <VisitSource />}
           <main className="relative">
             {children}
           </main>

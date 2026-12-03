@@ -1,44 +1,26 @@
 import { Resend } from 'resend';
 import { NextRequest, NextResponse } from 'next/server';
-
-// In-memory rate limiting store (resets on server restart/redeploy)
-const rateLimitStore = new Map<string, { count: number; resetTime: number }>();
+import { clientIp, EMAIL_PATTERN, escapeHtml, honeypotTripped, rateLimited, tooFast } from '@/lib/forms/spam';
 
 /**
  * Contact form API endpoint
- * Handles form submissions with multi-layer spam protection:
+ * Handles form submissions with multi-layer spam protection (lib/forms/spam.ts, shared with
+ * /api/inquiry):
  * 1. Rate limiting (3 requests per 10 minutes per IP)
  * 2. Honeypot validation (hidden field must be empty)
  * 3. Time-based validation (reject submissions < 3 seconds)
  * 4. Server-side validation (email format, message length)
- * 5. Resend API integration for email delivery
+ * 5. Resend API integration for email delivery, every typed field escaped in the HTML
  */
 export async function POST(req: NextRequest) {
   try {
     // LAYER 1: Rate Limiting
-    // Extract IP address from headers
-    const ip = req.headers.get('x-forwarded-for') ||
-               req.headers.get('x-real-ip') ||
-               'unknown';
-
-    const now = Date.now();
-    const rateLimit = rateLimitStore.get(ip);
-
-    // Check if IP is within rate limit window
-    if (rateLimit && now < rateLimit.resetTime) {
-      if (rateLimit.count >= 3) {
-        return NextResponse.json(
-          { error: 'Rate limit exceeded. Please try again later.' },
-          { status: 429 }
-        );
-      }
-      rateLimit.count++;
-    } else {
-      // New window or expired window - reset counter
-      rateLimitStore.set(ip, {
-        count: 1,
-        resetTime: now + 10 * 60 * 1000  // 10 minutes from now
-      });
+    const ip = clientIp(req.headers);
+    if (rateLimited('contact', ip)) {
+      return NextResponse.json(
+        { error: 'Rate limit exceeded. Please try again later.' },
+        { status: 429 }
+      );
     }
 
     // Parse request body
@@ -47,7 +29,7 @@ export async function POST(req: NextRequest) {
 
     // LAYER 2: Honeypot Validation
     // If honeypot field has any value, it's a bot
-    if (website && website.trim() !== '') {
+    if (honeypotTripped(website)) {
       if (process.env.NODE_ENV !== 'production') {
         console.log('Honeypot triggered by IP:', ip);
       }
@@ -59,13 +41,9 @@ export async function POST(req: NextRequest) {
 
     // LAYER 3: Time-Based Validation
     // Reject submissions that are too fast (< 3 seconds)
-    const formRenderTime = new Date(timestamp).getTime();
-    const submissionTime = Date.now();
-    const timeDiff = submissionTime - formRenderTime;
-
-    if (timeDiff < 3000) {  // Less than 3 seconds
+    if (tooFast(timestamp)) {
       if (process.env.NODE_ENV !== 'production') {
-        console.log('Submission too fast from IP:', ip, 'Time:', timeDiff, 'ms');
+        console.log('Submission too fast from IP:', ip);
       }
       return NextResponse.json(
         { error: 'Submission too fast. Please take your time.' },
@@ -75,7 +53,7 @@ export async function POST(req: NextRequest) {
 
     // LAYER 4: Server-Side Validation
     // Validate required fields
-    if (!name || !email || !message) {
+    if (typeof name !== 'string' || typeof email !== 'string' || typeof message !== 'string' || !name || !email || !message) {
       return NextResponse.json(
         {
           error: 'All fields are required',
@@ -97,8 +75,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Validate email format with specific feedback
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
+    if (!EMAIL_PATTERN.test(email)) {
       let specificError = 'Please enter a valid email address';
       if (!email.includes('@')) {
         specificError = 'Email must include @ symbol';
@@ -137,6 +114,8 @@ export async function POST(req: NextRequest) {
 
     // LAYER 5: Send Email via Resend
     const resend = new Resend(process.env.RESEND_API_KEY);
+    const safeName = escapeHtml(name);
+    const safeEmail = escapeHtml(email);
 
 
     // Send email using Resend API
@@ -146,7 +125,7 @@ export async function POST(req: NextRequest) {
       from: process.env.RESEND_FROM_EMAIL || `noreply@${process.env.NEXT_PUBLIC_DOMAIN || 'dleer.com'}`,
       to: process.env.NEXT_PUBLIC_CONTACT_EMAIL!,
       replyTo: email,  // Allow direct reply to sender
-      subject: `Portfolio Contact: ${name}`,
+      subject: `Portfolio Contact: ${name.replace(/[\r\n]+/g, ' ')}`,
       html: `
         <!DOCTYPE html>
         <html>
@@ -161,13 +140,13 @@ export async function POST(req: NextRequest) {
 
             <div style="background: #f9f9f9; padding: 30px; border-radius: 0 0 10px 10px; border: 1px solid #ddd; border-top: none;">
               <div style="background: white; padding: 20px; border-radius: 5px; margin-bottom: 20px;">
-                <p style="margin: 0 0 10px 0;"><strong style="color: #667eea;">From:</strong> ${name}</p>
-                <p style="margin: 0;"><strong style="color: #667eea;">Email:</strong> <a href="mailto:${email}" style="color: #764ba2; text-decoration: none;">${email}</a></p>
+                <p style="margin: 0 0 10px 0;"><strong style="color: #667eea;">From:</strong> ${safeName}</p>
+                <p style="margin: 0;"><strong style="color: #667eea;">Email:</strong> <a href="mailto:${safeEmail}" style="color: #764ba2; text-decoration: none;">${safeEmail}</a></p>
               </div>
 
               <div style="background: white; padding: 20px; border-radius: 5px;">
                 <p style="margin: 0 0 10px 0;"><strong style="color: #667eea;">Message:</strong></p>
-                <p style="margin: 0; white-space: pre-wrap; color: #555;">${message.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>
+                <p style="margin: 0; white-space: pre-wrap; color: #555;">${escapeHtml(message)}</p>
               </div>
 
               <p style="margin-top: 20px; font-size: 12px; color: #999; text-align: center;">
