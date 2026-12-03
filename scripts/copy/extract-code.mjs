@@ -255,8 +255,9 @@ export function extractCode(file, source) {
 
   function feedXml(node) {
     const text = templateText(node);
-    for (const m of text.matchAll(/<(title|description)>([^<{]+)<\/\1>/g)) {
-      add(node, m[1] === 'title' ? 'page-title' : 'description', m[2], { metadata: true });
+    for (const m of text.matchAll(/<(title|description)>(?:<!\[CDATA\[)?([^<]+?)(?:\]\]>)?<\/\1>/g)) {
+      if (!/\p{L}/u.test(m[2].replace(/\{…\}/g, ''))) continue; // an item's {…}, filled from a post
+      add(node, m[1] === 'title' ? 'page-title' : 'description', m[2].trim(), { metadata: true });
     }
   }
 

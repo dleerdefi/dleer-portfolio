@@ -85,6 +85,18 @@ describe('extractCode', () => {
       'text: {…} targets up',
     ]);
   });
+
+  it("reads the feeds' own titles and descriptions, CDATA included, and not their items'", () => {
+    const source = [
+      'const rss = `<channel><title><![CDATA[${name} | Writing]]></title>',
+      '<description>Posts on AI.</description>',
+      '<item><title><![CDATA[${post.title}]]></title><description>${post.summary}</description></item>`;',
+    ].join('\n');
+    expect(pick(extractCode('app/rss.xml/route.ts', source))).toEqual([
+      'page-title: {…} | Writing',
+      'description: Posts on AI.',
+    ]);
+  });
 });
 
 describe('extractBody', () => {
