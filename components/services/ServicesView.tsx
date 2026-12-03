@@ -46,7 +46,7 @@ export function ServicesView({
       </header>
 
       {page.proof.length > 0 && (
-        <ul className="services-proof" aria-label="Background">
+        <ul className="services-proof" aria-label="Track record">
           {page.proof.map((item) => (
             <li key={item}>{item}</li>
           ))}

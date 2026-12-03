@@ -130,10 +130,12 @@ export function InquiryForm({ bookingUrl }: { bookingUrl?: string }) {
         <SelectField label="Your role" value={values.role} options={ROLES} onChange={(v) => set('role', v)} error={errors.role} required disabled={sending} />
         <SelectField label="Company type" value={values.companyType} options={COMPANY_TYPES} onChange={(v) => set('companyType', v)} error={errors.companyType} required disabled={sending} />
       </div>
+      {/* copy-lint-ignore 7: a fieldset's legend, not a button */}
       <CheckboxGroup label="What are you interested in?" hint="Choose all that apply." values={values.interests} options={INTERESTS} onChange={(v) => set('interests', v)} error={errors.interests} required disabled={sending} />
       <SelectField label="Timeline" value={values.timeline} options={TIMELINES} onChange={(v) => set('timeline', v)} error={errors.timeline} required disabled={sending} />
       <FormField label="Message" type="textarea" value={values.message} onChange={(v) => set('message', v)} onBlur={blur('message')} error={errors.message} required rows={5} maxLength={MESSAGE_MAX} showCharCount disabled={sending} placeholder="Your projects, your team, what's slowing you down" />
-      <Checkbox label="Email me about new tutorials and releases" checked={values.updates} onChange={(v) => set('updates', v)} disabled={sending} />
+      {/* copy-lint-ignore 7: a checkbox's label, not a button */}
+      <Checkbox label="Email me about tutorials and releases" checked={values.updates} onChange={(v) => set('updates', v)} disabled={sending} />
 
       <p className="services-actions">
         <button type="submit" className="services-button" disabled={sending} aria-disabled={sending}>
