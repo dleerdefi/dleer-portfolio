@@ -120,7 +120,12 @@ Create `.env.local` from template and configure:
 | `NEXT_PUBLIC_LINKEDIN_URL` | Optional | LinkedIn profile URL |
 | `NEXT_PUBLIC_TWITTER_URL` | Optional | Twitter/X profile URL |
 | `NEXT_PUBLIC_BIO_INTRO`, `NEXT_PUBLIC_BIO_SUMMARY` | Recommended | The one-line pitch and the short bio on the home page |
+| `NEXT_PUBLIC_SEO_TITLE`, `NEXT_PUBLIC_SEO_DESCRIPTION` | Recommended | The browser tab, search results and link previews |
+| `NEXT_PUBLIC_SEO_KEYWORDS` | Optional | Comma-separated keywords, replacing the default list |
+| `NEXT_PUBLIC_SITE_URL` | Recommended | The production URL, for feeds, the sitemap and Open Graph |
+| `GITHUB_TOKEN` | Optional | Raises the GitHub API limit for the stars and forks on project cards |
 | `NEXT_PUBLIC_FEATURE_BLOG` | Optional | `false` keeps the blog as an archive, out of the navigation |
+| `NEXT_PUBLIC_FEATURE_SERVICES` | Optional | `true` turns on a services page with an inquiry form (`/construction` here; its words are in `content/services/`) |
 
 A social row (GitHub, X, LinkedIn, YouTube, Instagram, TikTok) shows in the neofetch tile only when its URL is set.
 See [.env.example](.env.example) for the complete list.
