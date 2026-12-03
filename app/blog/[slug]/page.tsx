@@ -45,10 +45,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   const blog = allBlogs.find((b) => b.slug === slug && postVisible(b.status));
 
   if (!blog) {
-    return {
-      title: 'Blog Post Not Found',
-      description: 'The requested blog post could not be found.',
-    };
+    return { title: 'Post not found' };
   }
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';

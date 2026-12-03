@@ -39,7 +39,7 @@ export function HomeView({ featured, others }: { featured: ProjectSummary[]; oth
         {others.length > 0 && <MoreProjectsCard projects={others} />}
       </div>
 
-      <nav className="home-links" aria-label="More">
+      <nav className="home-links" aria-label="More pages">
         <Link href="/projects">all projects →</Link>
         <Link href="/blog">writing →</Link>
       </nav>

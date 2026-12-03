@@ -33,10 +33,7 @@ export async function generateMetadata({ params }: ProjectDetailPageProps): Prom
   const project = allProjects.find((p) => p.slug === slug);
 
   if (!project) {
-    return {
-      title: 'Project Not Found',
-      description: 'The requested project could not be found.',
-    };
+    return { title: 'Project not found' };
   }
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';

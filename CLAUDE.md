@@ -27,8 +27,13 @@ npm run typecheck
 # Linting (the ESLint CLI with eslint.config.mjs; `next lint` is deprecated)
 npm run lint
 
-# Unit tests (Vitest, tests/lab)
+# Unit tests (Vitest, tests/), then the copy lint's counts by rule
 npm test
+
+# The copy review: every visible string to docs/copy/inventory.tsv (--facts, --check-facts,
+# --baseline; --env <file> for the Railway values) and the writing rules' findings
+npm run copy:inventory
+npm run copy:lint
 
 # The lab with bundled demo data (no credentials needed); add
 # NEXT_PUBLIC_FEATURE_LAB_THREATS=true for the threat map
@@ -58,6 +63,18 @@ spec for the next version of the site: performance budgets, the one-DOM home lay
 case studies, the blog receding, the lab promoted. Read it before any layout, performance or
 projects work; its phases are one PR each. `docs/audit/audit-shots.mjs` produces the before and
 after numbers every phase PR shows.
+
+## Copy (`docs/VOICE.md`)
+
+Every word a visitor sees follows [docs/VOICE.md](docs/VOICE.md). The review that applies it, in
+five phases with checkpoints where David approves, is [docs/COPY_REVIEW.md](docs/COPY_REVIEW.md):
+read it before changing visible text. `scripts/copy/` reads the site's strings the same way every time
+(`collect.mjs`: content files, JSX and props, metadata, form messages, the Railway values), and
+`docs/copy/` holds the inventory, the facts, the baseline and the audit (`AUDIT.md`; `audit.tsv`, every
+string's three answers, from `scripts/copy/audit.mjs`, which keeps an answer while its string is
+unchanged). `npm test` prints the lint's counts
+and passes until the rewrite ends; then it runs with `--strict`. An exception is a
+`copy-lint-ignore <rule>: <reason>` comment on the string's line or the line above.
 
 ## Lab (`~/lab`)
 

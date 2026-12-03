@@ -27,7 +27,7 @@ export function HeroPhoto({ alt }: { alt: string }) {
       type="button"
       className="hero-photo"
       aria-pressed={detect}
-      title="Toggle RF-DETR object detection"
+      title="Show what the RF-DETR object detector finds"
       onPointerEnter={() => setWarm(true)}
       onFocus={() => setWarm(true)}
       onClick={() => {
