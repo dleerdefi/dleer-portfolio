@@ -303,6 +303,9 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
 - The repo has no LICENSE file.
 - A project that has ended shows a "production" chip: Kinsu, which is no longer live, and the
   ConsumerFi-era projects. rin-streams, no longer in active development, shows "development". The schema has no status for it (`lib/content-schema.ts`).
+- `/construction` puts the commercial licensing section between the questions and the form, so a
+  buyer reads license terms just before the next step. Move it below the form
+  (`components/services/ServicesView.tsx`).
 - On a phone the home page's first screen shows no next step. At 390 x 844 the section rail
   (770 to 816 px) covered the "Work with me" button (748 to 795 px) with the old bio. The approved
   bio is 16 words longer and puts the button at 823 px, just below the screen. No bio short enough
