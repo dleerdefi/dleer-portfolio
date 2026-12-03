@@ -3,6 +3,11 @@
 Phase 3 of [the copy review](../COPY_REVIEW.md), 2026-12-03. It changes no visible text. Checkpoint 2:
 David reads the top ten and approves or rejects each fact proposed for dropping.
 
+**David's decisions so far (Checkpoint 2):**
+
+- The hard-coded `[DLEER]` in the polybar stays.
+- The hard-coded electricity rate in `COST_NOTE` stays.
+
 **How it was made.** `node scripts/copy/audit.mjs --env <file> --judgments <dir>` writes
 [audit.tsv](audit.tsv): every string in the inventory (1,688), in the order visitors see it. For each
 string the script records:
@@ -114,8 +119,8 @@ They are in the order visitors meet them.
 9. **The lab names one thing several ways.**
    - "honeypot" and "honeynet" (lab-028, -209, -211); "events" and "attacks" (lab-158, -163).
    - "the 24 h charts above" are below on phones (lab-083).
-   - The cost note hard-codes $0.2056/kWh, while the hover text uses the rate the homelab publishes
-     (lab-226, -227).
+   - The two cost notes word the same thing two ways: "taxes" in one, "tax" in the other (lab-226,
+     -227). The hard-coded rate stays (David).
 10. **The README is out of date.** Nineteen of its strings are not true today:
     - versions and a module count are wrong (readme-003, -006, -180, -182: 17 stylesheets, not
       16);
@@ -148,7 +153,6 @@ Found in the audit:
   - The "free 20-minute call" in the auto-reply is the page's "fit call" (microcopy-199, services-058).
 - **Facts that disagree.**
   - The README says 16 CSS modules; the dleer-portfolio project page and CLAUDE.md say 17.
-  - The lab's two cost notes use different rates.
   - The local-AI post gives one Mac two limits.
 - **The same claim on several pages.** The 4.5:1 contrast claim is on both the README and the
   dleer-portfolio project page. That is fine for two readers.
@@ -207,8 +211,7 @@ page's frontmatter takes their place, read from GitHub daily.
 5. **The drafts' next step.** Each draft ends with a placeholder offering a waitlist, a walkthrough
    or a sample set. Which one? The audit suggests the AgentCM page.
 6. **The lab.**
-   - Is $0.2056/kWh still PSE's rate, or should both notes use the rate the homelab publishes?
-   - Which word do visitors get: honeypot or honeynet?
+   - Which word do visitors get: honeypot or honeynet? (The rate stays hard-coded: David.)
 7. **The contact form's success message.** What should it promise: a reply within one business day,
    as `/construction` does?
 8. **The README.**
@@ -237,7 +240,6 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
 
 - `app/api/contact/route.ts:183` sends Resend's `error.message` to the visitor. It should send only
   the fallback message.
-- `components/layout/Polybar.tsx:63` hard-codes `[DLEER]`, so every fork shows David's name.
 - The contact route falls back to sending from `noreply@dleer.com`, a domain that is not the site's.
 - `app/layout.tsx` sets no title template, so a subpage's tab reads "Projects" with no name after it.
 - `hooks/useContactFormValidation.ts` writes each message twice, in `validateX` and in
@@ -245,7 +247,6 @@ Each one goes in the report and needs its own PR. The rewrite PRs change text on
 - The Open Graph card cuts the template's default description at 110 characters
   (template-defaults-011).
 - The repo has no LICENSE file.
-- The lab's cost note hard-codes a rate that the homelab already publishes (`lib/lab/names.ts`).
 
 ## What changed in the tooling
 

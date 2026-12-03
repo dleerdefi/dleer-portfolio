@@ -477,7 +477,7 @@ microcopy-085	components/layout/Polybar.tsx:41	microcopy	components/layout/Polyb
 microcopy-086	components/layout/Polybar.tsx:42	microcopy	components/layout/Polybar.tsx	all	label	1					yes	no	yes		blog
 microcopy-087	components/layout/Polybar.tsx:43	microcopy	components/layout/Polybar.tsx	all	label	3					yes	no	yes		work with me
 microcopy-088	components/layout/Polybar.tsx:44	microcopy	components/layout/Polybar.tsx	all	label	1					yes	no	yes		contact
-microcopy-089	components/layout/Polybar.tsx:62	microcopy	components/layout/Polybar.tsx	all	text	1					yes	no	yes	hard-coded in Polybar.tsx, so template users see David's name; the site's one name is dleer.ai	[DLEER]
+microcopy-089	components/layout/Polybar.tsx:62	microcopy	components/layout/Polybar.tsx	all	text	1					yes	no	yes	David, Checkpoint 2: the hard-coded [DLEER] stays	[DLEER]
 microcopy-090	components/layout/Polybar.tsx:65	microcopy	components/layout/Polybar.tsx	all	text	1					cut	no	yes	a decorative word beside the brand; tells the visitor nothing	portfolio
 microcopy-091	components/layout/Polybar.tsx:68	microcopy	components/layout/Polybar.tsx	all	aria	1					yes	no	yes	screen readers hear 'Workspaces navigation', a window-manager term, for the main nav; a plain name helps	Workspaces
 microcopy-092	components/layout/Polybar.tsx:91	microcopy	components/layout/Polybar.tsx	all	aria	2					yes	no	yes	aria-label on a plain span is ignored by most screen readers; a time element would carry it	Local time
@@ -1305,7 +1305,7 @@ lab-096	components/lab/telemetry/TelemetryPage.tsx:88	lab	components/lab/telemet
 lab-097	components/lab/telemetry/TelemetryPage.tsx:94	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	3					yes	no	yes		last 24 h
 lab-098	components/lab/telemetry/TelemetryPage.tsx:98	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	2					yes	no	yes		hosts up
 lab-099	components/lab/telemetry/TelemetryPage.tsx:103	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	5					yes	no	yes		lab power, last 24 h
-lab-100	components/lab/telemetry/TelemetryPage.tsx:154	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	3					yes	no	check: is PSE's $0.2056/kWh in COST_NOTE (lib/lab/names.ts) still the rate?	the tooltip uses the homelab's published rate, this a hard-coded one; they can disagree	* ≈ $ per 24 h: {…}.
+lab-100	components/lab/telemetry/TelemetryPage.tsx:154	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	3					yes	no	yes	David, Checkpoint 2: the rate stays hard-coded in COST_NOTE	* ≈ $ per 24 h: {…}.
 lab-101	components/lab/telemetry/TelemetryPage.tsx:165	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	7					yes	no	yes		❯ honeypot: {…} events in 24 h from {…} countries
 lab-102	components/lab/telemetry/TelemetryPage.tsx:172	lab	components/lab/telemetry/TelemetryPage.tsx	peer	label	1					yes	no	yes		~/lab/threats →
 lab-103	components/lab/telemetry/TelemetryPage.tsx:191	lab	components/lab/telemetry/TelemetryPage.tsx	peer	text	8				a status	yes	no	yes	a chart's text for screen readers; keep	Lab power, last 24 hours: between {…} and {…}, latest {…}
@@ -1322,7 +1322,7 @@ lab-113	components/lab/telemetry/TelemetryPhone.tsx:79	lab	components/lab/teleme
 lab-114	components/lab/telemetry/TelemetryPhone.tsx:102	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	aria	1					yes	no	yes		GPUs
 lab-115	components/lab/telemetry/TelemetryPhone.tsx:110	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	text	2					yes	no	yes		enc {…} · dec {…}
 lab-116	components/lab/telemetry/TelemetryPhone.tsx:110	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	tooltip	4					move	no	yes	phone view: a title never shows on touch; explain enc/dec where phone readers see it, or drop it	video encoder / decoder load
-lab-117	components/lab/telemetry/TelemetryPhone.tsx:132	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	text	3					yes	no	check: same rate as lab-100	see lab-100	* ≈ $ per 24 h: {…}.
+lab-117	components/lab/telemetry/TelemetryPhone.tsx:132	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	text	3					yes	no	yes	see lab-100	* ≈ $ per 24 h: {…}.
 lab-118	components/lab/telemetry/TelemetryPhone.tsx:139	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	text	2					yes	no	yes		honeypot · {…} events
 lab-119	components/lab/telemetry/TelemetryPhone.tsx:140	lab	components/lab/telemetry/TelemetryPhone.tsx	peer	label	1					yes	no	yes		threats →
 lab-120	components/lab/telemetry/TelemetryTables.tsx:22	lab	components/lab/telemetry/TelemetryTables.tsx	peer	table-cell	1					yes	no	yes		host
@@ -1431,8 +1431,8 @@ lab-222	lib/lab/format.ts:119	lab	lib/lab/format.ts	peer	text	3					yes	no	yes		
 lab-223	lib/lab/names.ts:7	lab	lib/lab/names.ts	peer	text	2					yes	no	yes		NAS · media
 lab-224	lib/lab/names.ts:8	lab	lib/lab/names.ts	peer	text	2					yes	no	yes		GPU · inference
 lab-225	lib/lab/names.ts:9	lab	lib/lab/names.ts	peer	text	2					yes	no	yes		apps · CI
-lab-226	lib/lab/names.ts:13	lab	lib/lab/names.ts	peer	text	12				a year, a version	yes	yes: lab-227	check: $0.2056/kWh is hard-coded, while the hover text uses the rate the homelab publishes	'taxes' here, 'tax' in lab-227	Puget Sound Energy residential rate, $0.2056/kWh; excludes the basic charge and taxes
-lab-227	lib/lab/names.ts:17	lab	lib/lab/names.ts	peer	text	18					yes	yes: lab-226	yes	the same note in two wordings; one note, with the published rate, for both	Current draw × Puget Sound Energy's residential rate (${…}/kWh, Schedule 7 plus riders; excludes the basic charge and tax).
+lab-226	lib/lab/names.ts:13	lab	lib/lab/names.ts	peer	text	12				a year, a version	yes	yes: lab-227	yes	David, Checkpoint 2: the rate stays hard-coded; 'taxes' here, 'tax' in lab-227	Puget Sound Energy residential rate, $0.2056/kWh; excludes the basic charge and taxes
+lab-227	lib/lab/names.ts:17	lab	lib/lab/names.ts	peer	text	18					yes	yes: lab-226	yes	keeps the published rate; match lab-226's wording ('taxes')	Current draw × Puget Sound Energy's residential rate (${…}/kWh, Schedule 7 plus riders; excludes the basic charge and tax).
 lab-228	lib/lab/names.ts:36	lab	lib/lab/names.ts	peer	text	17					yes	no	yes	the legend's hover text	a probe of a port where nothing listens, or a connection that never tried to log in
 lab-229	lib/lab/names.ts:37	lab	lib/lab/names.ts	peer	text	5					yes	no	yes	the legend's hover text	failed SSH or Telnet logins
 lab-230	lib/lab/names.ts:38	lab	lib/lab/names.ts	peer	text	16					yes	no	yes	the legend's hover text	an HTTP request matching an exploit or scanner rule, or a hit on a decoy path
