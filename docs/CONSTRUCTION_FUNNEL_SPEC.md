@@ -280,7 +280,7 @@ RESEND_SEGMENT_UPDATES=<segment id>
 |---|---|
 | 3 | Hide the prices. The offers carry no `price`; the offers footer drops "is $400" and reads "Not ready for a project? Book a 90-minute 1:1 working session on your own project, or a free 20-minute fit call." |
 | 4 | AgentCM launches 2026-12-04. The public repo URL comes later; the GitHub link is added then |
-| 5 | Featured order: AgentCM 1, Construction Skills 2, homelab 3, LLM security toolkit 4 |
+| 5 | Featured order: AgentCM 1, Construction Skills 2, this site (`dleer-portfolio`, a new project page) 3, homelab 4, LLM security toolkit 5 (2026-12-03) |
 | 6 | Hold both posts as drafts until AgentCM is public |
 | 7 | David provides the images; the posts keep their image notes until then |
 | 8 | Keep "I reply within one business day" |
