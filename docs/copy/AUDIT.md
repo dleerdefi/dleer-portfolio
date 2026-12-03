@@ -23,11 +23,27 @@ David reads the top ten and approves or rejects each fact proposed for dropping.
   - The prepper post stays at its URL.
   - The narration goes: the four MP3s leave `public/audio/blog/` in the blog PR. On dleer.ai the
     player reads them from the CDN, so they also have to leave the R2 bucket (David).
-- **Still open:**
-  - the title, the bio and the SEO title and description (proposed, not yet approved);
-  - the numbers on the project pages;
-  - the facts proposed for dropping;
-  - the LICENSE file.
+- **The first screen (Railway values, approved 2026-12-03).**
+  - `NEXT_PUBLIC_TITLE`: "Founder & Software Engineer".
+  - `NEXT_PUBLIC_BIO_SUMMARY`: "I started my career as a construction project engineer, managing $63M
+    of scope on a hospital campus. I then moved into software as a founder and CEO, and later became
+    Chief Product Officer at a consumer AI startup. Now I build open-source AI tools that read
+    drawing sets and specs, and help construction teams put them to work."
+  - `NEXT_PUBLIC_SEO_TITLE`: "David Leer | AI for construction management".
+  - `NEXT_PUBLIC_SEO_DESCRIPTION`: "Former construction project engineer, now building open-source AI
+    tools that read drawings, specs and submittals. See the projects, or work with me."
+- **Every fact proposed for dropping** in the table below is approved for dropping (2026-12-03).
+  The rewrite PR that removes a fact marks it `dropped (approved 2026-12-03)` in `facts.tsv`.
+- **The project numbers.**
+  - Today's numbers stand.
+  - Where David gave no year, the sentence goes without one.
+  - The homelab drops its R730 inference clause unless David names the projects that use it.
+- **The LICENSE file.** Yes: MIT for the code, plus a line that the posts, project write-ups,
+  photos and audio are David's and forks replace them. It gets its own PR (licensing words: David
+  reviews them there).
+- **The launch.** The AgentCM posts and the GitHub link merge on December 4:
+  [dleerdefi/dleer-portfolio#35](https://github.com/dleerdefi/dleer-portfolio/pull/35). The image
+  boxes come out, and the setup-time sentences are cut until a measured time exists.
 
 **How it was made.** `node scripts/copy/audit.mjs --env <file> --judgments <dir>` writes
 [audit.tsv](audit.tsv): every string in the inventory (1,688), in the order visitors see it. For each
