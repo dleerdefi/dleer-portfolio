@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { allBlogs, allProjects } from 'content-collections';
 import { labEnabled, labThreatsEnabled } from '@/lib/lab/flag';
+import { servicesEnabled } from '@/lib/services';
 
 /**
  * Dynamic sitemap generation for SEO
@@ -60,5 +61,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       : []),
   ];
 
-  return [...staticPages, ...blogPages, ...projectPages, ...labPages];
+  // The services page, only with its flag on
+  const servicePages: MetadataRoute.Sitemap = servicesEnabled()
+    ? [{ url: `${siteUrl}/construction`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 }]
+    : [];
+
+  return [...staticPages, ...servicePages, ...blogPages, ...projectPages, ...labPages];
 }

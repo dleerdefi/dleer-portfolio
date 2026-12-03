@@ -32,6 +32,21 @@ export function WritingSection({ posts, total }: { posts: PostSummary[]; total: 
   );
 }
 
+/** The services page's door on phones (NEXT_PUBLIC_FEATURE_SERVICES): its title, pitch and a link. */
+export function WorkSection({ title, pitch, link }: { title: string; pitch: string; link: string }) {
+  return (
+    <section id="section-work" className="phone-section" aria-labelledby="work-title">
+      <h2 id="work-title" className="section-title">
+        {title}
+      </h2>
+      <p className="work-pitch">{pitch}</p>
+      <p className="section-link">
+        <Link href="/construction">{link} →</Link>
+      </p>
+    </section>
+  );
+}
+
 export function ContactSection() {
   return (
     <section id="section-contact" className="phone-section" aria-labelledby="contact-title">

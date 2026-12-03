@@ -6,6 +6,7 @@ const LABELS: Record<string, string> = {
   top: 'top',
   home: 'featured',
   lab: 'lab',
+  work: 'work',
   writing: 'writing',
   contact: 'contact',
 };

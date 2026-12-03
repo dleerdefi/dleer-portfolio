@@ -1,0 +1,77 @@
+/* ================================================= */
+/* Services page (/construction)                     */
+/* ================================================= */
+/* A plain professional page inside the frame:       */
+/* readable body size, one column on phones, real    */
+/* links for every button. Words: content/services.  */
+/* ================================================= */
+
+.services { max-width: 880px; margin: 0 auto; padding: 48px 24px 56px; color: var(--theme-text); font-size: 1.05rem; line-height: 1.65; }
+.services h1 { margin: 0; color: var(--accent-text); font-size: clamp(2rem, 1.5rem + 2.5vw, 2.75rem); font-weight: 700; line-height: 1.15; }
+.services h2 { margin: 0 0 1rem; color: var(--accent-text); font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+.services h3 { margin: 0; color: var(--theme-text); font-size: 1.15rem; font-weight: 700; }
+.services p { margin: 0 0 1rem; }
+.services-dim { color: rgba(var(--theme-text-rgb), 0.72); }
+.services-pitch { margin: 1rem 0 0 !important; font-size: 1.2rem; line-height: 1.55; max-width: 44rem; }
+
+/* Buttons are links: the primary in the accent, the quiet one outlined */
+.services-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.75rem 0 0; }
+.services-button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.55rem 1.1rem;
+  background: var(--accent-text); color: var(--theme-bg); font-weight: 700; text-decoration: none;
+  border: 2px solid var(--accent-text); transition: filter 150ms ease, background-color 150ms ease;
+}
+.services-button:is(:hover, :focus-visible) { filter: brightness(1.12); color: var(--theme-bg); }
+.services-button--quiet { background: transparent; color: var(--accent-text); border-color: rgba(var(--accent-color-rgb), 0.6); }
+.services-button--quiet:is(:hover, :focus-visible) { filter: none; background: rgba(var(--accent-color-rgb), 0.12); color: var(--accent-text); }
+
+.services-proof { list-style: none; display: grid; gap: 0.75rem; margin: 2.5rem 0 0; padding: 0; }
+.services-proof li { padding: 0.75rem 1rem; border-left: 3px solid var(--accent-color); background: rgba(var(--accent-color-rgb), 0.06); }
+@media (min-width: 900px) { .services-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.services-section { margin-top: 3.5rem; scroll-margin-top: 24px; }
+
+.offer-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.offer { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.25rem; border: 1px solid rgba(var(--accent-color-rgb), 0.35); background: rgba(var(--theme-surface-rgb), 0.6); }
+.offer p { margin: 0; }
+.offer-outcome { color: var(--accent-text); }
+.offer ul { margin: 0; padding-left: 1.1rem; }
+.offer li { margin: 0.2rem 0; }
+.offer-price { font-weight: 700; }
+.offer .services-button { margin-top: auto; align-self: flex-start; }
+.services-footer { margin-top: 1.25rem !important; color: rgba(var(--theme-text-rgb), 0.72); }
+
+.steps { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.75rem; }
+
+.tutorial-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.lite-yt { margin: 0; }
+.lite-yt figcaption { margin-top: 0.5rem; font-size: 0.95rem; }
+.lite-yt-frame { position: relative; aspect-ratio: 16 / 9; background: var(--theme-bg); border: 1px solid var(--theme-border); }
+.lite-yt-frame iframe, .lite-yt-play, .lite-yt-play img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lite-yt-play { padding: 0; background: none; cursor: pointer; }
+.lite-yt-play img { object-fit: cover; }
+.lite-yt-icon {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center;
+  width: 64px; height: 44px; background: rgba(var(--theme-bg-rgb), 0.85); color: var(--accent-text); font-size: 1.25rem;
+}
+
+.faq details { border-top: 1px solid var(--theme-border); }
+.faq details:last-child { border-bottom: 1px solid var(--theme-border); }
+.faq summary { min-height: 44px; display: flex; align-items: center; padding: 0.6rem 0; font-weight: 700; cursor: pointer; list-style: none; gap: 1rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; margin-left: auto; color: var(--accent-text); font-weight: 400; }
+.faq details[open] summary::after { content: '−'; }
+.faq details p { margin: 0 0 1rem; }
+
+.services-inquiry { padding: 1.5rem; border: 1px solid rgba(var(--accent-color-rgb), 0.45); }
+.services-back { margin-top: 3rem; }
+/* The home page's phone section that leads here */
+.work-pitch { margin: 0; line-height: 1.6; }
+.services-back a { color: var(--accent-text); text-decoration: none; }
+.services-back a:is(:hover, :focus-visible) { text-decoration: underline; }
+
+@media (max-width: 1023px) {
+  .services { padding: 32px 18px 48px; font-size: 1rem; }
+  .services-back a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { .services-button { transition: none; } }

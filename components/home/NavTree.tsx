@@ -155,6 +155,16 @@ export default function NavTree({
           </li>
         )}
         {features.blog && <LinkDir name="blog" href="/blog" entries={posts} more={morePosts} />}
+        {features.services && (
+          <li>
+            <Link href="/construction" className="nav-entry">
+              <span className="tree-branch" aria-hidden="true">
+                ├──
+              </span>{' '}
+              work with me →
+            </Link>
+          </li>
+        )}
         <ViewEntry branch="└──" label="contact" active={is('contact')} onSelect={view({ type: 'contact' })} />
       </ul>
     </nav>

@@ -6,6 +6,7 @@ import rehypeSlug from 'rehype-slug';
 import rehypeHighlight from 'rehype-highlight';
 import { z } from 'zod';
 import { projectSchema } from './lib/content-schema';
+import { servicesSchema } from './lib/services-schema';
 import { extractCoverText } from './lib/cover-text';
 
 /**
@@ -89,6 +90,17 @@ const projects = defineCollection({
   },
 });
 
+/**
+ * Services pages (content/services/<slug>.mdx): the words of /construction, all in frontmatter
+ * (lib/services-schema.ts), so the page is content, not code
+ */
+const services = defineCollection({
+  name: 'services',
+  directory: 'content/services',
+  include: '**/*.mdx',
+  schema: servicesSchema,
+});
+
 export default defineConfig({
-  collections: [blog, projects],
+  collections: [blog, projects, services],
 });

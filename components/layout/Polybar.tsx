@@ -40,6 +40,7 @@ const Polybar: React.FC<PolybarProps> = ({ onNavigate }) => {
     { id: 'projects', label: 'projects' },
     ...(features.lab ? [{ id: 'lab', label: 'lab' }] : []),
     ...(features.blog ? [{ id: 'blog', label: 'blog' }] : []),
+    ...(features.services ? [{ id: 'work', label: 'work with me' }] : []),
     { id: 'contact', label: 'contact' },
   ];
 

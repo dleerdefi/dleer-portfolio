@@ -26,6 +26,12 @@ export function HomeShell({ hasLab, sectionIds, children }: { hasLab: boolean; s
   const { focusedTile, activeContent, setFocusedTile, handleContentNavigation, handlePolybarNavigation } = useFocus();
   const phone = usePhoneScroll(sectionIds, !isDesktop);
 
+  // A link to /#section-contact (from /construction) lands on the contact form: on phones the
+  // browser scrolls to the section; on desktop, where the stage holds the form, open it there
+  useEffect(() => {
+    if (isDesktop && window.location.hash === '#section-contact') handleContentNavigation({ type: 'contact' });
+  }, [isDesktop, handleContentNavigation]);
+
   useEffect(() => {
     if (!isDesktop) return;
     const onKey = (e: KeyboardEvent) => {
@@ -54,9 +60,10 @@ export function HomeShell({ hasLab, sectionIds, children }: { hasLab: boolean; s
     return () => window.removeEventListener('keydown', onKey);
   }, [isDesktop, focusedTile, activeContent.type, setFocusedTile, handleContentNavigation]);
 
-  // blog is a page; the rest switch the stage
+  // blog and work with me are pages; the rest switch the stage
   const onPolybar = (section: string) => {
     if (section === 'blog') router.push('/blog');
+    else if (section === 'work') router.push('/construction');
     else handlePolybarNavigation(section);
   };
 

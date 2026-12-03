@@ -197,5 +197,6 @@ export interface PortfolioConfig {
     contact?: boolean;
     neofetch?: boolean;
     lab?: boolean;
+    services?: boolean;
   };
 }
