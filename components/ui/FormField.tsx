@@ -19,6 +19,8 @@ interface FormFieldProps {
   showCharCount?: boolean;
   disabled?: boolean;
   className?: string;
+  /** Overrides the default (`name` for text, `email` for email), e.g. `organization` */
+  autoComplete?: string;
 }
 
 /**
@@ -44,7 +46,8 @@ export const FormField: React.FC<FormFieldProps> = ({
   maxLength,
   showCharCount = false,
   disabled = false,
-  className = ''
+  className = '',
+  autoComplete
 }) => {
   const [isFocused, setIsFocused] = useState(false);
   const fieldId = useId();
@@ -139,7 +142,7 @@ export const FormField: React.FC<FormFieldProps> = ({
           aria-describedby={ariaDescribedBy}
           inputMode={type === 'email' ? 'email' : undefined}
           autoComplete={
-            type === 'text' ? 'name' : type === 'email' ? 'email' : undefined
+            autoComplete ?? (type === 'text' ? 'name' : type === 'email' ? 'email' : undefined)
           }
           className="w-full rounded px-3 py-2 transition-all"
           style={{ ...baseInputStyles, fontSize: INPUT_SIZE }}

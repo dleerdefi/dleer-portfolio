@@ -1,8 +1,8 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { EscKeyHandler } from '@/components/blog/EscKeyHandler';
 import { FramedPageLayout } from '@/components/layout/FramedPageLayout';
+import { InquiryForm } from '@/components/services/InquiryForm';
 import { ServicesView } from '@/components/services/ServicesView';
 import { postSummaries, projectSummaries } from '@/lib/content-index';
 import { withGitHubStats } from '@/lib/github';
@@ -44,13 +44,7 @@ export default async function ConstructionPage() {
           page={page}
           projects={projects}
           posts={posts}
-          inquiry={
-            <p className="services-actions">
-              <Link className="services-button" href="/#section-contact">
-                Send me a message
-              </Link>
-            </p>
-          }
+          inquiry={<InquiryForm bookingUrl={process.env.NEXT_PUBLIC_BOOKING_URL || undefined} />}
         />
       </FramedPageLayout>
     </>

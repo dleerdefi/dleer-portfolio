@@ -12,7 +12,7 @@ import { Faq, Licensing, Offers, Steps } from './ServicesSections';
  * docs/CONSTRUCTION_FUNNEL_SPEC.md (PR A): hero, proof, the tools, the offers, how an engagement
  * runs, tutorials, writing, questions, licensing and the inquiry. Tutorials and Writing are left
  * out while they have nothing to show, and the hero's second button points at whichever shows.
- * `inquiry` is the form (or, until there is one, a way to reach the contact form).
+ * `inquiry` is the form (components/services/InquiryForm.tsx).
  */
 export function ServicesView({
   page,
